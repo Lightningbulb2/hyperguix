@@ -449,8 +449,8 @@ engine.  @command{materialcraft-cli} evaluates graphs and exports maps from
 the command line."))
 
 (define-public anicraft
-  (craft-app "anicraft" "0.2.1" "d0beaf253274948b55ee9e1107749f9491bff880"
-             "04kcmlbzyvw8biihlxg1ix9wdqfy6q8fgc01m8z1xqhj4mpajbnv"
+  (craft-app "anicraft" "0.3.0" "e2e8a68d6791d088553fb295d6820f2eb72015b7"
+             "0njrk0m9ir4gr5dh20byz17yf4h4xsv3yhx0xzajsw3ahsnb6596"
              #:cargo-inputs anicraft-cargo-inputs
              #:git-crates anicraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
