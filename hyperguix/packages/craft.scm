@@ -287,8 +287,8 @@ Illustrator files, and exports PNG, JPEG and WebP.  @command{vectorcraft-cli}
 runs batch jobs without a window."))
 
 (define-public designcraft
-  (craft-app "designcraft" "0.21.1" "7470feae15b824534c842b7888952e63f6493003"
-             "0r3ggw9gfhyhx7big6ssf270j2jdy9kxn5xqbl62vkxf8430dq6y"
+  (craft-app "designcraft" "0.22.0" "d1cedf0989c950dabd1204e6e343b40510f42feb"
+             "0r8lmkgjfq7ms1f5c2gcij6n6y7wf5cj0hqi27n4bvcqpb8laa8j"
              #:cargo-inputs designcraft-cargo-inputs
              #:git-crates designcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
