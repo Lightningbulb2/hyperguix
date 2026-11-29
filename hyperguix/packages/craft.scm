@@ -483,8 +483,8 @@ result against the original and refines it.  @command{craft-anything-cli}
 does the same from the command line and includes an MCP server."))
 
 (define-public craft-launcher
-  (craft-app "craft-launcher" "0.20.3" "a40055347e0e28f80adb7d9c066f46d6af1fe737"
-             "12yx99bmwcyn6vvbxdhynzi54ihi85bw930nwn6jy0dsbmnha1r3"
+  (craft-app "craft-launcher" "0.20.5" "af76a3358040d9de2d36b5b1250fbdac2a69ccb8"
+             "0j3jncfzkzndpbdlaj0bgi9mibnhp4a2ycdmn5nq4z1cnbh12dvf"
              #:cargo-inputs craft-launcher-cargo-inputs
              #:git-crates craft-launcher-git-crates
              #:binaries '("artcraft-launcher")
