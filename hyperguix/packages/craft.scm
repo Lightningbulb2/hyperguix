@@ -337,8 +337,8 @@ PDF.  @command{wordcraft-cli} converts, inspects and renders documents from
 the command line."))
 
 (define-public gridcraft
-  (craft-app "gridcraft" "0.19.1" "476448d7d9f3a5f8e93fcf7d98b47fd52293fe7f"
-             "1k1csrp90aljgrwhp2799hdw9yrvbna64v7sdzzbyw417y723ngx"
+  (craft-app "gridcraft" "0.20.0" "fc9fd456b70041e7beced6d295085b83349c3ea3"
+             "0z31snp7xhfc9dbgw1j3947ycbga7v86xxby86m9nlvy513fmm5c"
              #:cargo-inputs gridcraft-cargo-inputs
              #:git-crates gridcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
