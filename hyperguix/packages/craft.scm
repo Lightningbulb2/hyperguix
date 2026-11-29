@@ -254,8 +254,8 @@ and containers.  @command{filmcraft-cli} renders and converts projects from
 the command line."))
 
 (define-public lightcraft
-  (craft-app "lightcraft" "0.21.1" "361e3bc0c838ffe5e5cea515b1fe5b71951989c6"
-             "1ikj0kp5460nx0ishlvsqhfnxs2sizl5ad8l1cav3md1cq58jans"
+  (craft-app "lightcraft" "0.22.0" "84fad67b66816941bd8b35adf86f60ec5155413c"
+             "15z3sd1chvlq6fa2kxz3mjqvl3cafmgm34hx08pgjsb54k5x59hh"
              #:cargo-inputs lightcraft-cargo-inputs
              #:git-crates lightcraft-git-crates
              ;; As in upstream's release builds: open HEIC/HEIF photos.
