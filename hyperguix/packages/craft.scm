@@ -353,8 +353,8 @@ and TSV, and imports XLS, XLSB and ODS data.  @command{gridcraft-cli}
 inspects, converts and evaluates workbooks from the command line."))
 
 (define-public soundcraft
-  (craft-app "soundcraft" "0.20.1" "a52bbdccbe15342f44e0de1906bf71a621e7a68f"
-             "0k3yn0r3l17qyl7kq4mmpf7s8lj6b5sq8szn71y0wn8a71d3bv21"
+  (craft-app "soundcraft" "0.21.0" "8e700934fd37f74377b21d8625329ac517012e54"
+             "04qlcj743wpqzvzx807v5li8is3gmbjyhnwiqkqghcx4cyawlzh7"
              #:cargo-inputs soundcraft-cargo-inputs
              #:git-crates soundcraft-git-crates
              ;; cpal (audio input and output).
