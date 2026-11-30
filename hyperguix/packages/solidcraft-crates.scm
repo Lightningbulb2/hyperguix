@@ -16,6 +16,7 @@
      ("accesskit_windows" "0.35.2" "1z1hqi20ih71mrmyzpd27lrk4sbmsk5awnh5l01576d91nwni1j9")
      ("accesskit_winit" "0.34.2" "1k6v90z0gh9j2jrn8pjk56ll8z8yl5v8dr7vi0qg03sjgd1v8jnd")
      ("addr2line" "0.26.1" "0ymjl1lj3zwc5c5zbjr21c7jzpklj8l04irn76fnf3lzj9vpycar")
+     ("addr2line" "0.27.1" "1m192k4g1n77m8vwm8iqs6ppf8vbn9k5n03lyyqif5pbj1w1frz5")
      ("adler2" "2.0.1" "1ymy18s9hs7ya1pjc9864l30wk8p2qfqdi7mhhcc5nfakxbij09j")
      ("aead" "0.5.2" "1c32aviraqag7926xcb9sybdm36v5vh9gnxpn4pxdwjc50zl28ni")
      ("aes" "0.8.4" "1853796anlwp4kqim0s6wm1srl4ib621nm0cl2h3c8klsjkgfsdi")
@@ -52,6 +53,7 @@
      ("atspi-common" "0.13.0" "0ggn55dgk2wz18spjx00gfkyfg747z8rlhhn6009h33lamqn3i90")
      ("atspi-proxies" "0.13.0" "1z690hglzw3rzv6xckxxgfvc086a69mbdslni44b8gpdhy3y8c12")
      ("autocfg" "1.5.1" "0lqasy5i30flcgih1b50kvsk6z32g09r1q4ql7q81pj6228jy0zj")
+     ("backtrace" "0.3.77" "0kyjvr93ss0dj7qhbf63n4h37m7s887i711np0vqaa7k2w125x22")
      ("base16ct" "0.2.0" "1kylrjhdzk7qpknrvlphw8ywdnvvg39dizw9622w3wk5xba04zsc")
      ("base64" "0.22.1" "1imqzgh7bxcikp5vx3shqvw9j09g9ly0xr0jma0q66i52r7jbcvj")
      ("base64" "0.23.1" "19cdw4vh3d8qndbxjmbf6ddvmpicyddg704b4fjxjlchz7ncs1xc")
@@ -97,6 +99,7 @@
      ("cap-primitives" "4.0.3" "060bjj8vfi57hnnvl0hgxkcwrcyd0vllgsx8s40lgx6jkxr78pwb")
      ("cap-std" "4.0.3" "1f4idhxrdhyipha795w6fz4sc583q3nc4yl0fvicz8ng8bi7iv61")
      ("cast5" "0.11.1" "04crg8dj6lxbp3lmdc3filsahxcyvccvhm0gx40g1k5i7mkpvc16")
+     ("castaway" "0.2.4" "0nn5his5f8q20nkyg1nwb40xc19a08yaj4y76a8q2y3mdsmm3ify")
      ("cavalier_contours" "0.9.0" "0lgadyapk3jqin3fzi2hinjb3lql9022pwb56pcy9ib9m4w61q45")
      ("cbc" "0.1.2" "19l9y9ccv1ffg6876hshd123f2f8v7zbkc4nkckqycxf8fajmd96")
      ("cc" "1.6.0" "0c3n82hdi355xa6z9x4zgnpjwsh1szkkcs0zl8q8nl5ggk874j7p")
@@ -118,9 +121,12 @@
      ("color" "0.3.3" "1kwkg01x234a3b4a1mdkw2q57cqa2xym2v6p0hcjp68ngbmwbirf")
      ("color_quant" "1.1.0" "12q1n427h2bbmmm1mnglr57jaz2dj9apk0plcxw7nwqiai7qjyrx")
      ("combine" "4.6.8" "0ppwzwdmszpan9ybx1myc6ldg5zih2sazf9idckdxrh9gn9j1hyg")
+     ("compact_str" "0.10.0" "05i4pld14qqp6q9mj3q6ksa0wl12cvddlb4b02bqpd9vqc4dmz3r")
      ("concurrent-queue" "2.5.0" "0wrr3mzq2ijdkxwndhf79k952cp4zkz35ray8hvsxl96xrx1k82c")
      ("const-oid" "0.10.2" "0p7m286mp8aai4sa72g7ji6qm0d4ns8wg4i4b2hj9p9615zm3vx6")
      ("const-oid" "0.9.6" "1y0jnqaq7p2wvspnx7qj76m7hjcqpz73qzvr9l2p9n2s51vr6if2")
+     ("const-random" "0.1.20" "0b4mdv2n8nmp4agyjxhhw1cmw4xhf50si38d6g86ywcwwyrlp3fk")
+     ("const-random-macro" "0.1.18" "0mw4zaw3b7bddg4fnifn83am39w0d24dymwxxlzwnj7wx68v8syn")
      ("convert_case" "0.10.0" "1fff1x78mp2c233g68my0ag0zrmjdbym8bfyahjbfy4cxza5hd33")
      ("core-foundation" "0.10.1" "1xjns6dqf36rni2x9f47b65grxwdm20kwdg9lhmzdrrkwadcv9mj")
      ("core-foundation" "0.9.4" "13zvbbj07yk3b61b8fhwfzhy35535a583irf23vlcg59j7h9bqci")
@@ -248,6 +254,7 @@
      ("ghash" "0.5.1" "1wbg4vdgzwhkpkclz1g6bs4r5x984w5gnlsj4q5wnafb5hva9n7h")
      ("gif" "0.14.2" "0n81js7vlb9bwrjb765sicza3k0vrihjddrgm2mvpbfr272gr37f")
      ("gimli" "0.33.0" "0v0jgyxdakhn8z74dvm9l38a0bwvfhrc9b3wiigq0ncmz11z1xqb")
+     ("gimli" "0.34.0" "047xmabk4x75a2i47m860d7z9p8bryrbz5jk7di1iia9ngqclcqh")
      ("gl_generator" "0.14.0" "0k8j1hmfnff312gy7x1aqjzcm8zxid7ij7dlb8prljib7b1dz58s")
      ("glifo" "0.3.0" "1gk1csdzdf5qp4b2ay9pcywpk93pz2v22jp3ngd4pq1xwb0jcai8")
      ("glow" "0.17.0" "1dddw6wh5lm4apn1w6ikgh92w00n33pgwy6gndmwqr1k90f8w0r9")
@@ -354,6 +361,7 @@
      ("ndk-sys" "0.6.0+11769913" "0wx8r6pji20if4xs04g73gxl98nmjrfc73z0v6w1ypv6a4qdlv7f")
      ("nix" "0.29.0" "0ikvn7s9r2lrfdm3mx1h7nbfjvcc6s9vxdzw7j5xfkd2qdnp9qki")
      ("nix" "0.31.3" "0gbwnjfny9rq9hl5bz4ry520n9rnfknna4bg88n66f7zx3yx486g")
+     ("no-std-compat" "0.4.1" "132vrf710zsdp40yp1z3kgc2ss8pi0z4gmihsz3y7hl4dpd56f5r")
      ("nohash-hasher" "0.2.0" "0lf4p6k01w4wm7zn4grnihzj8s7zd5qczjmzng7wviwxawih5x9b")
      ("nom" "8.0.0" "01cl5xng9d0gxf26h39m0l8lprgpa00fcc75ps1yzgbib1vn35yz")
      ("ntapi" "0.4.3" "1bl0d73avwla7laa4pkqvzvifjbs0avg65w01zxjydgx3likbcy3")
@@ -397,6 +405,7 @@
      ("objc2-uniform-type-identifiers" "0.2.2" "1ziv4wkbxcaw015ypg0q49ycl7m14l3x56mpq2k1rznv92bmzyj4")
      ("objc2-user-notifications" "0.2.2" "1cscv2w3vxzaslz101ddv0z9ycrrs4ayikk4my4qd3im8bvcpkvn")
      ("object" "0.39.1" "16vkcaamik55jd9f04g73hvgsm5w636gb4w06x3nafvsih4nqnif")
+     ("object" "0.40.0" "170br99f2pl58gaadjmpxbmpwj3zi5jjvq3nc4wx9l5rc41rl8nx")
      ("ocb3" "0.1.0" "1nyyj0rx870iv24ad8j2x55qlabald1pazkpslyq8727dhky15n1")
      ("once_cell" "1.21.4" "0l1v676wf71kjg2khch4dphwh1jp3291ffiymr2mvy1kxd5kwz4z")
      ("opaque-debug" "0.3.1" "10b3w0kydz5jf1ydyli5nv10gdfp97xh79bgz327d273bs46b3f0")
@@ -487,6 +496,8 @@
      ("rfc6979" "0.4.0" "1chw95jgcfrysyzsq6a10b1j5qb7bagkx8h0wda4lv25in02mpgq")
      ("rfd" "0.17.2" "0802ahz8x97a0yyryavd3payf4gwibydwz9mzzhk8sn1f6nzxni0")
      ("rgb" "0.8.53" "1i0c55whln68zs6f5qqrkbg1mzai0p3qk1mwkwzdgr9i3dw4pcs7")
+     ("rhai" "1.27.0" "0qwi9p9f4ifqzx8wyzhvy5xjaqqsa7bmwhkycd16bvhb9iw5p4n3")
+     ("rhai_codegen" "3.3.0" "09m8aw38z8l33xqam9c4a8dgz27bqlsdd0km05di9f54nknn35ix")
      ("ring" "0.17.14" "1dw32gv19ccq4hsx3ribhpdzri1vnrlcfqb2vj41xn4l49n9ws54")
      ("ripemd" "0.1.3" "17xh5yl9wjjj2v18rh3m8ajlmdjg1yj13l6r9rj3mnbss4i444mx")
      ("robust" "1.2.0" "0fcqw67hgs1k9parr6rbkhzkjbd1my9n44fb1v7sv80wp65yw9sf")
@@ -554,6 +565,7 @@
      ("slab" "0.4.12" "1xcwik6s6zbd3lf51kkrcicdq2j4c1fw0yjdai2apy9467i0sy8c")
      ("slotmap" "1.1.1" "0f20xf53zaysx9ydzkwwqm6hsjyb8lj2j6amhg57iln3jcy8rmdx")
      ("smallvec" "1.16.2" "13iai5hhwyp8z0pbn8r11q4j5956jaxhcbvvf2drm17f1q7myfgr")
+     ("smartstring" "1.0.1" "0agf4x0jz79r30aqibyfjm1h9hrjdh0harcqcvb2vapv7rijrdrz")
      ("smed-client" "0.1.0" "1gmpbnnkdqh3xjpwvg5l7x2h4r88zijv7lbm1v2p5py3mzqca60a")
      ("smithay-client-toolkit" "0.19.2" "05h05hg4dn3v6br5jbdbs5nalk076a64s7fn6i01nqzby2hxwmrl")
      ("smithay-client-toolkit" "0.20.0" "1h2cacmsh9zpw6sgmap49zx7cqhksfwas91mm40i5cz2ylwdl4h5")
@@ -562,6 +574,7 @@
      ("snafu" "0.9.2" "1dx44pj4nid04lv64rjbhwihz3bd4arqg637df97pfwa0c2bcp74")
      ("snafu-derive" "0.9.2" "0whyc1bp26laq8sczsfkr13cq6kccrnij0rvbv7xgw08000mjzr8")
      ("spade" "2.15.1" "1yn7z3034nw7ihzqa37kzvzkmjcy9w3mnqzmhjqh16rlv6gkk6cn")
+     ("spin" "0.5.2" "0b84m6dbzrwf2kxylnw82d3dr8w06av7rfkr8s85fb5f43rwyqvf")
      ("spin" "0.9.9" "03psal0vh1xdxp7agphw09p7kf50v3bj1zshijq1s5bkdd7jcqrp")
      ("spirv" "0.4.0+sdk-1.4.341.0" "0kvlfqliwrrbdca9cpvwy43avimxkmzx4gjbmy34rn7b22liwmyr")
      ("spki" "0.7.3" "17fj8k5fmx4w9mp27l970clrh5qa7r5sjdvbsln987xhb34dc7nr")
@@ -583,11 +596,13 @@
      ("target-lexicon" "0.13.5" "1jm6lmf9hsn7ri2d6v9gg6fy24lylhskh6pbxh71f82wdxd97dmd")
      ("tempfile" "3.27.0" "1gblhnyfjsbg9wjg194n89wrzah7jy3yzgnyzhp56f3v9jd7wj9j")
      ("termcolor" "1.4.1" "0mappjh3fj3p2nmrg4y7qv94rchwi9mzmgmfflr8p2awdj7lyy86")
+     ("thin-vec" "0.2.21" "0gm6kc1z58h5gaw2ad5pbvkpbm6gprkf4dwx757lmjrqhyxbk96n")
      ("thiserror" "1.0.69" "0lizjay08agcr5hs9yfzzj6axs53a2rgx070a1dsi3jpkcrzbamn")
      ("thiserror" "2.0.21" "17hq1lh5dyr3bkc7zzjrbrp4qgkvhc48kgq1n5fdxkindaw2rr89")
      ("thiserror-impl" "1.0.69" "1h84fmn2nai41cxbhk6pqf46bxqq1b344v8yz089w1chzi76rvjg")
      ("thiserror-impl" "2.0.21" "0945n8agp7kg6n6b35yyjb4g5xv2q22vrw15h6jj1nw76a99flgy")
      ("tiff" "0.11.3" "0lmw68ic77sixk17r4rl2vsv00rqhja3yj2h9p5bcd9x6krylgxn")
+     ("tiny-keccak" "2.0.2" "0dq2x0hjffmixgyf6xv9wgsbcxkd65ld0wrfqmagji8a829kg79c")
      ("tiny-skia" "0.12.0" "1sliba6ghl038ig7r4wds7aq9v5x1swmdqxh1xipylpmm9gfxzs7")
      ("tiny-skia-path" "0.12.0" "1fgfzl0mzf2vfcqk3817wxynhmvcza05jg2r0rysdk5c7xf3djpd")
      ("tinystr" "0.8.4" "0hzncw8rgk4syla79qscfml46jm7ll1zdp7kdacc42cj8n8prqmi")
@@ -798,8 +813,8 @@
      28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
      52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
      76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99
-     100 101 102 103 104 105 106 107 108 109 110 111 113 112 114 116 115 117
-     118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135
+     100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 117 116
+     118 119 120 122 121 123 124 125 126 127 128 129 130 131 132 133 134 135
      136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153
      154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171
      172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189
@@ -810,15 +825,15 @@
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
-     316 317 318 319 320 322 321 323 324 325 326 327 328 329 330 331 332 333
+     316 317 318 319 320 321 322 323 324 325 326 327 329 328 330 331 332 333
      334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
      388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405
      406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
-     442 443 444 445 446 447 448 449 450 452 451 453 455 454 456 457 458 459
-     460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
+     442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
+     461 460 462 464 463 465 466 467 468 469 470 471 472 473 474 475 476 477
      478 479 480 481 482 483 484 485 486 487 488 489 490 491 492 493 494 495
      496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
      514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
@@ -835,6 +850,7 @@
      712 713 714 715 716 717 718 719 720 721 722 723 724 725 726 727 728 729
      730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
-     766 767 768 769 770 771 772 773 774 775 776 777 778)))
+     766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
+     784 785 786 787 788 789 790 791 792 793)))
 
 (define solidcraft-git-crates '())
