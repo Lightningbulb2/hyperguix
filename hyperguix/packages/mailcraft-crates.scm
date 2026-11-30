@@ -716,7 +716,7 @@
 (define %git-checkouts
   (vector
    ;; winit-1477b12-checkout
-   (git-checkout "winit" "https://github.com/UCS-Care-Group/winit"
+   (git-checkout "winit" "https://github.com/UCSLabs/winit"
                  "1477b126a8c3d3d2add446c93492454ba833074d"
                  "0flfbsawq1kh3cbr5rw6d3pki1daq35z6j9hgikqymv0nx9xmfkr")))
 
@@ -765,5 +765,5 @@
 (define mailcraft-git-crates
   (git-crate-selection
    %git-checkouts
-   '(("dpi" "0.1.1" "git+https://github.com/UCS-Care-Group/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "dpi")
-     ("winit" "0.30.13" "git+https://github.com/UCS-Care-Group/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "."))))
+   '(("dpi" "0.1.1" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "dpi")
+     ("winit" "0.30.13" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "."))))
