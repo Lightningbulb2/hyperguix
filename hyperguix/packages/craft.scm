@@ -383,8 +383,8 @@ hatches and blocks, and reading and writing DXF and DWG drawings.
 the command line."))
 
 (define-public figcraft
-  (craft-app "figcraft" "0.18.1" "4acc293c2ec941ac1400837ee7e3ab51780399f8"
-             "1bxhkivs1x7wh99byais9dz0jqps4iigkbcd644kggb1q6ar4s9g"
+  (craft-app "figcraft" "0.19.0" "929ccc1e7596bedc6f93b7b1496ec045648ecfc7"
+             "0s40a4aaqlvvrvxacnj72n43pw3yw9rx81jpxnviqpc30zavfqsl"
              #:cargo-inputs figcraft-cargo-inputs
              #:git-crates figcraft-git-crates
              ;; Up to 0.16 its path code used isolate_lowest_one (Rust 1.97);
