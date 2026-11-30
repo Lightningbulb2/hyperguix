@@ -303,8 +303,8 @@ and PDF/A-2b), EPUB, PPTX and PNG.  @command{designcraft-cli} converts and
 exports documents from the command line."))
 
 (define-public pdfcraft
-  (craft-app "pdfcraft" "0.22.0" "ac140f809d554981a5276d748e6193fcf4d4bdfa"
-             "0s37aq5vmr2inh0b02ad67g8cljppm21zqhbgnclf1ncfg8p3zga"
+  (craft-app "pdfcraft" "0.23.0" "1a9af03b0756077909455741bfb8534655007cce"
+             "0nh1dmaf7gkdm9g6cccwa867wsbpf08cc54rmcbn98hxi1c1bphb"
              #:cargo-inputs pdfcraft-cargo-inputs
              #:git-crates pdfcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
