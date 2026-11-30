@@ -272,8 +272,8 @@ vignette and grain.  It opens camera raw files, JPEG, PNG, TIFF, WebP and
 HEIC/HEIF.  @command{lightcraft-cli} renders photos without a window."))
 
 (define-public vectorcraft
-  (craft-app "vectorcraft" "0.24.1" "f4922aa7ac99a4f6d56fc68a83a44945207ec610"
-             "0xwl3rpa71ihk1hv5cz9h8gaggxil0mdjk5qbf4wzkil6v1ax9vp"
+  (craft-app "vectorcraft" "0.25.1" "89be1ce0f3f7a5c8bda5c024457295dd5c496261"
+             "0bcg98z6l0cr2img71qny41zznxspxl7ida6aczkbchkvd1q7zjn"
              #:cargo-inputs vectorcraft-cargo-inputs
              #:git-crates vectorcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
