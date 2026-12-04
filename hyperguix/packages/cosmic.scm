@@ -120,6 +120,11 @@ at cosmic-wallpapers."
   #~(add-after 'unpack 'use-store-backgrounds
       (lambda _
         (substitute* '#$files
+          ;; COSMIC 1.12's defaults, which cosmic-wallpapers doesn't have yet
+          ;; (they are on its branch `bundle-wallpapers'): use the previous
+          ;; default.
+          (("system76-cosmic-(dark|light)\\.png")
+           "orion_nebula_nasa_heic0601a.jpg")
           (("/usr/share/backgrounds/cosmic/") #$%cosmic-default-backgrounds)))))
 
 (define* (cosmic-component name commit hash
@@ -604,7 +609,9 @@ tiling, time, workspaces, input sources and accessibility."))
                     #:extra-inputs (list dav1d)
                     #:extra-phases
                     (list (use-store-backgrounds '("config/src/lib.rs"
-                                                   "data/v1/all")))
+                                                   "data/v1/all"
+                                                   "data/dark/v1/all"
+                                                   "data/light/v1/all")))
                     #:license license:mpl2.0
                     #:synopsis "Wallpaper service of the COSMIC desktop"
                     #:description
