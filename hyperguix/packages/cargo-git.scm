@@ -177,6 +177,10 @@ own, and justfiles and Makefiles that run `cargo' get the wrapper too."
                 (cargo (which "cargo")))
            (unless (or (not cargo) (string=? cargo wrapper))
              (mkdir-p dir)
+             ;; In a suite every member runs this phase with the same
+             ;; TMPDIR, and the previous member's wrapper is read-only.
+             (when (file-exists? wrapper)
+               (delete-file wrapper))
              (call-with-output-file wrapper
                (lambda (port)
                  (display

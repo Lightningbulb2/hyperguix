@@ -814,7 +814,6 @@ both are set in the operating-system declaration."))
                     #:git-crates xdg-desktop-portal-cosmic-git-crates
                     #:extra-inputs (list gstreamer pipewire)
                     #:extra-native-inputs (list clang)
-                    #:build-recipe "build"
                     #:extra-phases
                     (list (use-store-backgrounds '("src/screenshot.rs"
                                                    "src/widget/screenshot.rs")))
