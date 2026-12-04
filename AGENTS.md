@@ -77,7 +77,8 @@ Support modules:
 
 - **Generated** (never edit by hand): `cosmic-crates.scm`, `craft-crates.scm`,
   `ladybird-crates.scm`, `rust-crates.scm`, `node-deps.scm`,
-  `r2modman-deps.scm`, `solidcraft-crates.scm`, `codecanvas-crates.scm`.
+  `r2modman-deps.scm`, `solidcraft-crates.scm`, `codecanvas-crates.scm`,
+  `unsloth-crates.scm`, `unsloth-npm.scm`.
 - `cargo-suite.scm` builds several cargo packages in one derivation that
   shares their compiled dependencies. COSMIC's components are always one
   suite (`cosmic-suite`: they move together). The Craft apps are separate
@@ -135,11 +136,13 @@ version changed).
   generators need PyYAML, the COSMIC LFS sources git-lfs).
 - What an update is, by kind of package:
   - **Release tags** (Craft suite, SolidCraft, MailCraft, Isocast, Pandora,
-    scrcpy, scrcpy-gui, FAForever, r2modman, Ladybird): newest tag; version, commit,
+    scrcpy, scrcpy-gui, FAForever, r2modman, Ladybird, Unsloth): newest tag; version, commit,
     hash; dependency modules regenerated (crates, npm, pnpm); scrcpy's
     prebuilt server re-hashed.
   - **A branch** (CodeCanvas `main`, AskBash `main`, GuixManager `main`):
     every new head.
+  - **Discord's update manifest** (Discord Phoenix, `discord`): the newest
+    build and its hash. Alpha builds can expire, so don't let it lag.
   - **A whole release** (COSMIC, `atomic`): all components move to the same
     `epoch-X.Y.Z` tag in one commit, once every component has the tag.
 - **Guards**, each of which turns the update into a failure instead of a
@@ -200,6 +203,9 @@ python3 contrib/update-lockfile-deps.py hyperguix/packages \
 # r2modman (pnpm-lock.yaml; also takes the pnpm version as a 5th argument):
 python3 contrib/pnpm-lock-to-guix.py "hyperguix packages r2modman-deps" \
         hyperguix/packages/r2modman-deps.scm r2modman path/to/pnpm-lock.yaml
+# Unsloth's interface (package-lock.json):
+python3 contrib/npm-lock-to-guix.py "hyperguix packages unsloth-npm" \
+        hyperguix/packages/unsloth-npm.scm unsloth path/to/package-lock.json
 ```
 
 The generators need git, network access and `guix hash`; set

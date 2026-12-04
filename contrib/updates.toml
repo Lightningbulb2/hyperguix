@@ -30,6 +30,8 @@
 #           lists the package's .deb; the newest version there is taken,
 #           with the hash the index gives.  `apt-package' is the package's
 #           name in the index (default: PACKAGE).  For binary packages.
+#   discord  instead of `url': a Discord update manifest (JSON), which names
+#           the newest build and its hash
 #   tags    regular expression a release tag must match, with the version
 #           as group 1 (default: ^v?(\d+(?:\.\d+)+)$, i.e. no pre-releases)
 #   branch  follow the head of this branch instead of release tags
@@ -190,6 +192,14 @@ apt = "https://downloads.claude.ai/claude-desktop/apt/stable/dists/stable/main/b
 builds = ["claude-desktop"]
 
 
+# Discord Phoenix: an alpha build from Discord's CDN.
+[group.discord-phoenix]
+file = "hyperguix/packages/discord-phoenix.scm"
+pin = '\(name "{name}"\)\s+\(version "(?P<version>[^"]+)"\).*?\(base32 "(?P<hash>[0-9a-z]{52})"'
+
+[group.discord-phoenix.packages.discord-phoenix]
+discord = "https://updates.discord.com/distributions/phoenix/manifests/latest?channel=development&platform=linux&arch=x64"
+
 [group.pandora-launcher]
 file = "hyperguix/packages/pandora-launcher.scm"
 # The module fetches the tag "v" + version, so there is no commit to pin.
@@ -228,6 +238,22 @@ pin = '\(define-public {name}\s+\(let \(\(commit "(?P<commit>[0-9a-f]{40})"\).*?
 # The module pins the helper programs these scripts download.
 unchanged = ["scripts/ensure-faf-uid.mjs", "scripts/ensure-faf-pioneer.mjs", "scripts/ensure-java-ice-adapter.mjs", "scripts/ensure-exp-java-ice-adapter.mjs"]
 unchanged-hint = "move faf-uid-binary, faf-pioneer-binary and the ICE adapters in faforever.scm to the versions the scripts name, then update the package by hand"
+
+[group.unsloth]
+file = "hyperguix/packages/unsloth.scm"
+crates = "hyperguix/packages/unsloth-crates.scm"
+module = "hyperguix packages unsloth-crates"
+# The module fetches the tag "v" + version, so there is no commit to pin.
+pin = '\(name "{name}"\)\s+\(version "(?P<version>[^"]+)"\).*?\(base32 "(?P<hash>[0-9a-z]{52})"'
+generate = [
+  ["{python}", "contrib/npm-lock-to-guix.py", "hyperguix packages unsloth-npm", "hyperguix/packages/unsloth-npm.scm", "unsloth", "{src:unsloth}/studio/frontend/package-lock.json"],
+]
+generated = ["hyperguix/packages/unsloth-npm.scm"]
+
+[group.unsloth.packages.unsloth]
+url = "https://github.com/unslothai/unsloth"
+tags = '^v(\d+\.\d+\.\d+-beta)$'
+lock = "studio/src-tauri/Cargo.lock"
 
 [group.r2modman]
 file = "hyperguix/packages/r2modman.scm"

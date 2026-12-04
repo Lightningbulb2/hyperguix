@@ -116,6 +116,20 @@ def apt_newest(index_url, package_name):
     return version, nix_b32(bytes.fromhex(found[version]))
 
 
+def discord_newest(manifest_url):
+    """The newest build in Discord's update manifest at MANIFEST_URL, as
+    (version, sha256 as Guix writes it)."""
+    request = urllib.request.Request(manifest_url,
+                                     headers={"User-Agent": "curl/8"})
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            full = json.load(response)["full"]
+        return (".".join(map(str, full["host_version"])),
+                nix_b32(bytes.fromhex(full["package_sha256"])))
+    except (OSError, ValueError, KeyError) as error:
+        raise Skip(f"could not read {manifest_url}: {error!r}")
+
+
 def download_hash(url):
     """The sha256 of the file at URL, as Guix writes it."""
     request = urllib.request.Request(url, headers={"User-Agent": "curl/8"})
@@ -260,6 +274,11 @@ def version_in(tree, path):
 # ---------------------------------------------------------------------------
 # The manifest.
 
+def upstream_url(package):
+    return next((package[key] for key in ("url", "apt", "discord")
+                 if key in package), None)
+
+
 def package_file(group, package):
     return package.get("file") or group["file"]
 
@@ -327,9 +346,12 @@ def target(group, package, name, force_version=None):
     """Return what NAME should move to, as a dict, or None when it is
     already there.  FORCE_VERSION asks for that release, not the newest."""
     _, old_version, old_commit = pinned(group, package, name)
-    if "apt" in package:
-        version, sha256 = apt_newest(package["apt"],
-                                     package.get("apt-package", name))
+    if "apt" in package or "discord" in package:
+        if "apt" in package:
+            version, sha256 = apt_newest(package["apt"],
+                                         package.get("apt-package", name))
+        else:
+            version, sha256 = discord_newest(package["discord"])
         if version == old_version:
             return None
         if version_key(version) < version_key(old_version):
@@ -448,8 +470,8 @@ def apply(group, package, name, tgt):
     """Rewrite NAME's pins for the update TGT.  Return (notes, README
     changes); raise Skip, leaving files half-changed, if it can't be done."""
     file = package_file(group, package)
-    if "apt" in package:
-        # A binary package: the version and the hash of its .deb, which the
+    if "apt" in package or "discord" in package:
+        # A binary package: its version and the hash of the file, which the
         # index gives; there is no source tree to check.
         match = current_pin(group, package, name)
         write(file, replace_groups(read(file), match,
@@ -577,7 +599,7 @@ def update_package(group, name, package, check_only):
     tgt = target(group, package, name)
     if tgt is None:
         return None
-    result = {"name": name, "url": package.get("url", package.get("apt")),
+    result = {"name": name, "url": upstream_url(package),
               "old": tgt["old"],
               "new": tgt["new"], "old_commit": tgt["old_commit"],
               "commit": tgt["commit"], "notes": [],
@@ -747,7 +769,7 @@ def main():
             if not options.check:
                 subprocess.run(["git", "-C", ROOT, "checkout", "--", *files],
                                check=True)
-            url = (package.get("url", package.get("apt", "")) if package
+            url = (upstream_url(package) or "" if package
                    else group.get("url", ""))
             failed.append({"name": name, "reason": str(reason), "url": url})
             print(f"{name}: FAILED: {reason}", file=sys.stderr)
