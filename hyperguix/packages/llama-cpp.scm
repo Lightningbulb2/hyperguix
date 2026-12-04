@@ -1,6 +1,6 @@
 ;;; hyperguix --- llama.cpp, newer than Guix's
 ;;;
-;;; Guix's llama-cpp (0.7.0) is built against its separate ggml package, which
+;;; Guix's llama-cpp is built against its separate ggml package, which
 ;;; would have to move in step with every llama.cpp release.  This one builds
 ;;; the ggml that llama.cpp carries in its own tree instead, with the backends
 ;;; Guix's ggml enables: Vulkan (NVIDIA, AMD and Intel GPUs through the
@@ -63,7 +63,8 @@
                 "-DGGML_BLAS_VENDOR=OpenBLAS"))
        ((#:phases phases)
         #~(modify-phases #$phases
-            (replace 'get-ui
+            (delete 'get-ui)            ;in Guix's recipe until llama-cpp 1.1
+            (add-after 'unpack 'get-ui
               (lambda _
                 (with-directory-excursion "tools/ui"
                   (invoke "tar" "xf" #$(this-package-input "ui.tar.gz"))
