@@ -66,8 +66,8 @@
 
 ;; Ladybird's releases (alpha since 2026.47.7) are tagged on release/YYYY.WW
 ;; branches cut from master; the tag is annotated, so the commit is pinned.
-(define %ladybird-version "2026.49.0")
-(define %ladybird-commit "3165fa15b252ae1c68c7ff9a24f06e8b9107a6f6")
+(define %ladybird-version "2026.49.1")
+(define %ladybird-commit "621938ed4f505f31384db75d246e44a4b3b0a117")
 
 (define %ladybird-source
   (origin
@@ -77,14 +77,14 @@
           (commit %ladybird-commit)))
     (file-name (git-file-name "ladybird" %ladybird-version))
     (sha256
-     (base32 "048k2xn6najm1fm44nybz9z3j7kmpxir10i9r35b1csypp5168fn"))))
+     (base32 "028clgq2iljbbi2qjsx2m280ykrrnvyxlhpg604xp0iikdph6vmn"))))
 
 ;; The tree the dependencies below take their vcpkg overlay port patches
 ;; from.  It has its own pin so that moving %ladybird-commit doesn't rebuild
 ;; Skia, ANGLE, FFmpeg and pdf.js when those patches haven't changed; move it
 ;; when `git diff OLD NEW -- Meta/CMake/vcpkg/overlay-ports' shows that the
 ;; ports of the packages below have (contrib/updates.toml lists them).
-(define %ladybird-ports-commit "3165fa15b252ae1c68c7ff9a24f06e8b9107a6f6")
+(define %ladybird-ports-commit "621938ed4f505f31384db75d246e44a4b3b0a117")
 
 (define %ladybird-ports-source
   (origin
