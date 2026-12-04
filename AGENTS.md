@@ -146,8 +146,6 @@ version changed).
     prebuilt server re-hashed.
   - **A branch** (CodeCanvas `main`, AskBash `main`, GuixManager `main`):
     every new head.
-  - **Discord's update manifest** (Discord Phoenix, `discord`): the newest
-    build and its hash. Alpha builds can expire, so don't let it lag.
   - **A whole release** (COSMIC, `atomic`): all components move to the same
     `epoch-X.Y.Z` tag in one commit, once every component has the tag.
 - **Guards**, each of which turns the update into a failure instead of a

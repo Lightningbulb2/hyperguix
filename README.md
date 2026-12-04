@@ -39,7 +39,6 @@ The channel depends on nonguix (`.guix-channel`): several packages use its
 | `bfme.scm` | `bfme-aio-launcher` | BFME All In One Launcher under Wine (nonfree; upstream's own builds) |
 | `gamescope.scm` | `gamescope` 3.17.0, `heroic-nvidia-new-feature-gamescope` | Heroic with gamescope inside its FHS container |
 | `claude-desktop.scm` | `claude-desktop` | Anthropic's official Linux beta, repackaged (nonfree) |
-| `discord-phoenix.scm` | `discord-phoenix` 2.0.2 | Discord's native Rust client, an unreleased alpha from Discord's own CDN, repackaged (nonfree); installs next to the regular `discord` |
 | `unsloth.scm` | `unsloth` 0.1.929-beta | Unsloth Desktop, running and training AI models locally, built from source; on the first start it downloads its Python backend (about 15 GB) into `~/.unsloth`, which needs `/lib64/ld-linux-x86-64.so.2` |
 | `chrome-remote-desktop.scm` | `chrome-remote-desktop`, `chrome-remote-desktop-service-type` | Google's host, virtual Xfce desktop (nonfree; currently disabled in the config) |
 | `openrazer.scm` | `openrazer-kernel-modules`, `%openrazer-keyboard-services` | `razerkbd` only, patched to put the BlackWidow (1532:011a) in driver mode so M1–M5 send F13–F17 |

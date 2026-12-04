@@ -30,8 +30,6 @@
 #           lists the package's .deb; the newest version there is taken,
 #           with the hash the index gives.  `apt-package' is the package's
 #           name in the index (default: PACKAGE).  For binary packages.
-#   discord  instead of `url': a Discord update manifest (JSON), which names
-#           the newest build and its hash
 #   tags    regular expression a release tag must match, with the version
 #           as group 1 (default: ^v?(\d+(?:\.\d+)+)$, i.e. no pre-releases)
 #   branch  follow the head of this branch instead of release tags
@@ -191,14 +189,6 @@ pin = '\(name "{name}"\)\s+\(version "(?P<version>[^"]+)"\).*?\(base32 "(?P<hash
 apt = "https://downloads.claude.ai/claude-desktop/apt/stable/dists/stable/main/binary-amd64/Packages"
 builds = ["claude-desktop"]
 
-
-# Discord Phoenix: an alpha build from Discord's CDN.
-[group.discord-phoenix]
-file = "hyperguix/packages/discord-phoenix.scm"
-pin = '\(name "{name}"\)\s+\(version "(?P<version>[^"]+)"\).*?\(base32 "(?P<hash>[0-9a-z]{52})"'
-
-[group.discord-phoenix.packages.discord-phoenix]
-discord = "https://updates.discord.com/distributions/phoenix/manifests/latest?channel=development&platform=linux&arch=x64"
 
 [group.pandora-launcher]
 file = "hyperguix/packages/pandora-launcher.scm"
