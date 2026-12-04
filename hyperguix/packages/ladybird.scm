@@ -39,6 +39,7 @@
   #:use-module (gnu packages image)
   #:use-module (gnu packages libedit)
   #:use-module (gnu packages libidn)
+  #:use-module (gnu packages linux)
   #:use-module (gnu packages multiprecision)
   #:use-module (gnu packages networking)
   #:use-module (gnu packages pkg-config)
@@ -65,8 +66,8 @@
 
 ;; Ladybird's releases (alpha since 2026.47.7) are tagged on release/YYYY.WW
 ;; branches cut from master; the tag is annotated, so the commit is pinned.
-(define %ladybird-version "2026.48.0")
-(define %ladybird-commit "5eb636e3ecfac0bdfdc6d56558cba8ac9b71d514")
+(define %ladybird-version "2026.49.0")
+(define %ladybird-commit "3165fa15b252ae1c68c7ff9a24f06e8b9107a6f6")
 
 (define %ladybird-source
   (origin
@@ -76,14 +77,14 @@
           (commit %ladybird-commit)))
     (file-name (git-file-name "ladybird" %ladybird-version))
     (sha256
-     (base32 "0z57zm0fz3z8552g4wsbyy3p893p5s0kci9yn2gcq4vd0qrgrbzv"))))
+     (base32 "048k2xn6najm1fm44nybz9z3j7kmpxir10i9r35b1csypp5168fn"))))
 
 ;; The tree the dependencies below take their vcpkg overlay port patches
 ;; from.  It has its own pin so that moving %ladybird-commit doesn't rebuild
 ;; Skia, ANGLE, FFmpeg and pdf.js when those patches haven't changed; move it
 ;; when `git diff OLD NEW -- Meta/CMake/vcpkg/overlay-ports' shows that the
 ;; ports of the packages below have (contrib/updates.toml lists them).
-(define %ladybird-ports-commit "110a08dbeff1f70692f52bfb16a7fb97b102092f")
+(define %ladybird-ports-commit "3165fa15b252ae1c68c7ff9a24f06e8b9107a6f6")
 
 (define %ladybird-ports-source
   (origin
@@ -93,7 +94,7 @@
           (commit %ladybird-ports-commit)))
     (file-name (git-file-name "ladybird" (string-take %ladybird-ports-commit 7)))
     (sha256
-     (base32 "1srdg59b7c7bk7rv1zmahyla69cw28n62x5xa0kvmyncm8ccdq7j"))))
+     (base32 "048k2xn6najm1fm44nybz9z3j7kmpxir10i9r35b1csypp5168fn"))))
 
 (define (ladybird-file file)
   "FILE from Ladybird's source tree (a vcpkg overlay port patch, say)."
@@ -116,15 +117,6 @@
 ;;;
 ;;; Dependencies Guix lacks or has in an incompatible version.
 ;;;
-
-;; A libpng with APNG and png_set_cICP (1.6.45 or later).  Guix commit
-;; 193313dc9e6 moved libpng-apng to 1.6.59 and removed libpng-apng-next
-;; (1.6.50); before it, libpng-apng was 1.6.39.  Take -next while the pinned
-;; Guix still has it; drop this once the guix pin is past that commit.
-(define libpng-apng-for-ladybird
-  (let ((next (module-variable (resolve-interface '(gnu packages image))
-                               'libpng-apng-next)))
-    (if next (variable-ref next) libpng-apng)))
 
 ;; vcpkg.json: "skia" 148.  Guix has 112.
 (define skia-for-ladybird
@@ -167,6 +159,9 @@
                          "is_component_build=true "
                          "is_debug=false "
                          "skia_use_dng_sdk=false "
+                         "skia_use_libpng_decode=false "
+                         "skia_use_libpng_encode=false "
+                         "skia_use_no_png_encode=true "
                          "skia_use_wuffs=false "
                          "skia_use_zlib=true "
                          "skia_use_system_zlib=true "
@@ -227,8 +222,8 @@ Libs: -L${libdir} -lskia -lskcms
 Cflags: -I${includedir} -I${includedir}/include~%" #$output)))))))))
       (native-inputs (list gn ninja pkg-config python-wrapper))
       (inputs (list expat fontconfig freetype harfbuzz icu4c-78 libjpeg-turbo
-                    libpng-apng-for-ladybird libwebp mesa vulkan-headers
-                    vulkan-memory-allocator zlib))
+                    libwebp mesa vulkan-headers vulkan-memory-allocator
+                    zlib))
       (synopsis "2D graphics library (version for Ladybird)"))))
 
 ;; Inputs for the CMake build of ANGLE that vcpkg uses
@@ -424,7 +419,11 @@ system Ladybird uses, provides the OpenGL backend only.")
                              "vorbis,opus,flac,mp3float,pcm_u8,pcm_s16le,"
                              "pcm_s24le,pcm_s32le,pcm_f32le,pcm_alaw,"
                              "pcm_mulaw")
-              "--enable-hwaccel=vp9_vulkan,av1_vulkan"
+              ;; The "vpx" feature: VP8 encoding, for WebRTC too.
+              "--enable-libvpx" "--enable-encoder=libvpx_vp8"
+              "--enable-vaapi"
+              (string-append "--enable-hwaccel=vp9_vulkan,av1_vulkan,"
+                             "vp9_vaapi,av1_vaapi")
               "--enable-parser=vp8,vp9,av1,mpegaudio"
               (string-append "--extra-ldflags=-Wl,-rpath=" #$output "/lib"))
       #:phases
@@ -443,7 +442,11 @@ system Ladybird uses, provides the OpenGL backend only.")
                                "0101-vulkan-decode-dpb-distinct-no-drm-\
 modifiers.patch"
                                "0102-vulkan-av1-clear-unused-ref-frame-\
-mvs.patch"))))))
+mvs.patch"
+                               "0103-vulkan-dont-skip-switch-layout-in-\
+prepare-frame.patch"
+                               "0104-vulkan-wait-for-decode-before-export-\
+layout-transition.patch"))))))
           (replace 'configure
             ;; FFmpeg's configure is not Autoconf's.
             (lambda* (#:key configure-flags #:allow-other-keys)
@@ -455,7 +458,8 @@ mvs.patch"))))))
                      (string-append "--prefix=" #$output)
                      configure-flags))))))
     (native-inputs (list nasm pkg-config))
-    (inputs (list dav1d libdrm opus vulkan-headers vulkan-loader zlib))
+    (inputs (list dav1d libdrm libva libvpx opus vulkan-headers vulkan-loader
+                  zlib))
     (home-page "https://ffmpeg.org/")
     (synopsis "Audio and video decoders of FFmpeg, for Ladybird")
     (description
@@ -511,6 +515,23 @@ libraries carry a @code{-ladybird} suffix.")
               (sha256
                (base32
                 "0ckfj7p9a05r6lyz1hm71jv2g2prw676m2ahnhja1b1yz2a2absq"))))
+    (properties '((hidden? . #t)))))
+
+;; vcpkg.json: "simdutf" 9.5.0.  Guix has 9.0.0.
+(define simdutf-for-ladybird
+  (package
+    (inherit simdutf)
+    (name "simdutf")
+    (version "9.5.0")
+    (source (origin
+              (method git-fetch)
+              (uri (git-reference
+                    (url "https://github.com/simdutf/simdutf")
+                    (commit (string-append "v" version))))
+              (file-name (git-file-name name version))
+              (sha256
+               (base32
+                "0wggzrvnlmyg5kv4l7gv2zn89kr9mg5av9l9n55zxy1phjkidsbj"))))
     (properties '((hidden? . #t)))))
 
 ;; vcpkg.json: "mimalloc" 2.2.7.  Guix has 3.5.3, whose heap API differs.
@@ -765,21 +786,7 @@ holds the viewer files Ladybird embeds.")
               (string-append "-DLLVM_LIBC_INCLUDE_DIR="
                              #$(this-package-input
                                 "llvm-libc-headers-for-ladybird")
-                             "/include")
-              ;; Load the APNG-enabled libpng before Qt's plain one: both
-              ;; have the same soname, and only the first loaded is used.
-              ;; Shared libraries need it too: otherwise ld resolves
-              ;; liblagom-gfx's libpng16.so.16 through another library's
-              ;; RUNPATH to the plain 1.6.39, which lacks png_set_cICP.
-              #$@(let ((flags #~(string-append
-                                 "-Wl,--no-as-needed -L"
-                                 #$(this-package-input "libpng-apng")
-                                 "/lib -Wl,-rpath-link,"
-                                 #$(this-package-input "libpng-apng")
-                                 "/lib -lpng16 -Wl,--as-needed")))
-                   (list #~(string-append "-DCMAKE_EXE_LINKER_FLAGS=" #$flags)
-                         #~(string-append "-DCMAKE_SHARED_LINKER_FLAGS="
-                                          #$flags))))
+                             "/include"))
       #:phases
       #~(modify-phases %standard-phases
           (add-after 'unpack 'patch-sources
@@ -803,6 +810,18 @@ holds the viewer files Ladybird embeds.")
                                 "TRY(add_path_if_exists(paths, \""
                                 (%store-directory)
                                 "\"sv, PathRule::Access::ReadOnly));\n")))
+              ;; FFmpeg is loaded at run time by its soname, but the install
+              ;; RUNPATH doesn't have its directory: load it by file name.
+              (substitute* "Libraries/LibMediaCodecs/CMakeLists.txt"
+                (("LADYBIRD_BUNDLED_(AVCODEC|LIBSWRESAMPLE)_SONAME" _ library)
+                 (string-append "LADYBIRD_BUNDLED_" library "_LIBRARY")))
+              ;; So is libva-drm, which brings in the libva.so.2 that is
+              ;; looked up right after it.
+              (substitute* "Libraries/LibMediaCodecs/VAAPI/VAAPIDisplay.cpp"
+                (("\"libva-drm\\.so\\.2\"")
+                 (string-append "\"" (search-input-file
+                                     inputs "lib/libva-drm.so.2")
+                                "\"")))
               ;; No .git in the checkout.
               (substitute* "Meta/Generators/generate-build-information.py"
                 (("revision, state = git_revision\\(source\\)")
@@ -876,7 +895,7 @@ offline = true~%" vendor))))))
               (delete-file (string-append #$output "/COMMIT"))))
           (add-after 'install 'wrap-program
             (lambda _
-              (wrap-program (string-append #$output "/bin/Ladybird")
+              (wrap-program (string-append #$output "/bin/ladybird")
                 `("QT_PLUGIN_PATH" prefix
                   (,(string-append #$(this-package-input "qtwayland")
                                    "/lib/qt6/plugins")))))))))
@@ -908,28 +927,29 @@ offline = true~%" vendor))))))
            libdrm
            libedit
            libjpeg-turbo
-           libpng-apng-for-ladybird
            libpsl
+           libva
            libwebp
            libxml2
+           libyuv
            llvm-libc-headers-for-ladybird
            mimalloc-for-ladybird
            openssl
            pdfjs-for-ladybird
+           pipewire                     ;cameras
            pulseaudio
            qtbase
            qtpositioning
            qtwayland
            sdl3
            simdjson-for-ladybird
-           simdutf
+           simdutf-for-ladybird
            skia-for-ladybird
            sqlite-next
            vulkan-headers
            vulkan-loader
            vulkan-memory-allocator
            wayland
-           woff2
            wuffs-0.3
            xcb-util-wm
            zlib

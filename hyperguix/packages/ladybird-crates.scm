@@ -9,6 +9,7 @@
   (crate-table
    '(("adblock" "0.13.5" "0ahx8sxbiw5slpw2df3wlz3px2ggm3wndj4m8v3xw23ny9c8ak3s")
      ("addr" "0.15.6" "1vrbnzv4r7sx65mmi011aiafc7b1866iywnchx8asc72vd0qlfx9")
+     ("adler2" "2.0.1" "1ymy18s9hs7ya1pjc9864l30wk8p2qfqdi7mhhcc5nfakxbij09j")
      ("aead" "0.5.2" "1c32aviraqag7926xcb9sybdm36v5vh9gnxpn4pxdwjc50zl28ni")
      ("aes" "0.8.4" "1853796anlwp4kqim0s6wm1srl4ib621nm0cl2h3c8klsjkgfsdi")
      ("aes-gcm" "0.10.3" "1lgaqgg1gh9crg435509lqdhajg1m2vgma6f7fdj1qa2yyh10443")
@@ -82,6 +83,7 @@
      ("cpufeatures" "0.3.1" "0rkm1l35jy1z1yfg723fddsxc7vr0gc1hhfvc138hnqiwc58p8jw")
      ("crc" "3.4.0" "03dsq5qsv86m35ikg84l80d00wnkjm8q4pjxgac0vaqjrnhs5f2y")
      ("crc-catalog" "2.5.0" "0lq8dl60g457za8la86pak6i7ydxanm2lrpkqh5kyjkbz7m9hxi1")
+     ("crc32fast" "1.5.5" "0r5dgm4p0hi5bhg90qbw1f09rmgfhlzhgldbmx01yxrml799v4ib")
      ("crossbeam-deque" "0.8.8" "06kip6ay8wcx5y4flg6wxbnyd44ay8308c8lf8y3iglh6v3kybv2")
      ("crossbeam-epoch" "0.9.21" "17bdp2linl0milbmx00s3bda3fphgc85im1gqwa3p6hhhw39hx6w")
      ("crossbeam-utils" "0.8.23" "1ilan2nw7fvka8hki80fr57a5dgd4mvcsvwq60437j6yvlwyw7m3")
@@ -114,6 +116,7 @@
      ("errno" "0.3.14" "1szgccmh8vgryqyadg8xd58mnwwicf39zmin3bsn63df2wbbgjir")
      ("fARM64" "0.0.2" "1xv0ih08jfjqqlygrmpi7mb7914j77cn2yl47rn6kr3x4i24d507")
      ("fastrand" "2.5.0" "08q2r30y62winysimnlpbvw9kiwn0rmdlidqlmzd6z90mv764z6s")
+     ("fdeflate" "0.3.7" "130ga18vyxbb5idbgi07njymdaavvk6j08yh1dfarm294ssm6s0y")
      ("ff" "0.14.0" "17s889wpzi2dp924bnxhznkbm44lp23nqv4g32phxyx9jamqdxm1")
      ("fiat-crypto" "0.2.9" "07c1vknddv3ak7w89n85ik0g34nzzpms6yb845vrjnv9m4csbpi8")
      ("fiat-crypto" "0.3.0" "094z20x40qws7ca8khvjqssiajf5sy1b1cgdwqd0cl6kvlr1xkb4")
@@ -199,6 +202,8 @@
      ("memchr" "2.8.0" "0y9zzxcqxvdqg6wyag7vc3h0blhdn7hkq164bxyx2vph8zs5ijpq")
      ("memoffset" "0.7.1" "1x2zv8hv9c9bvgmhsjvr9bymqwyxvgbca12cm8xkhpyy5k1r7s2x")
      ("minimal-lexical" "0.2.1" "16ppc5g84aijpri4jzv14rvcnslvlpphbszc7zzp6vfkddf4qdb8")
+     ("miniz_oxide" "0.8.9" "05k3pdg8bjjzayq3rf0qhpirq9k37pxnasfn4arbs17phqn6m9qz")
+     ("miniz_oxide" "0.9.1" "0k2bgjzk2sbsynpsv4wizwxbqp6vs7g08y5anbkrh3l6a15bqgxn")
      ("mio" "1.2.4" "1vl6px9zy0pwhlwnw3cknsqyzkg8bcpiwiq4cgicf2fwgywfv20p")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
      ("munge" "0.4.7" "032sj47l2174dirkjkhi18x92wlgdqdld4b4l5n9bfly4lgl05sy")
@@ -233,6 +238,7 @@
      ("pin-utils" "0.1.1" "04x1i74a3dsihlfxigzlv4ywyqq31fv34a18573laqx27p3ydghk")
      ("pkcs8" "0.11.0" "1dqwyaj018cb0dyawgj42a799s3ys81r13ga6ihaaxf7d7d166a5")
      ("pkg-config" "0.3.34" "0j05h08nzg0q8rf6lzw7nry0b7kn7x97vc9n4hwrl52fqzxn9d7n")
+     ("png" "0.18.1" "0qca282xp8a6d7mikxrwji3f52mjn4vnqxz2v9iz5adj665rnxk0")
      ("poly1305" "0.8.0" "1grs77skh7d8vi61ji44i8gpzs3r9x7vay50i6cg8baxfa8bsnc1")
      ("polyval" "0.6.2" "09gs56vm36ls6pyxgh06gw2875z2x77r8b2km8q28fql0q6yc7wx")
      ("portable-atomic" "1.15.0" "11csag858ndk5w4yz17h91vy53ynh67r2903gwwdn2cnilzbdj05")
@@ -304,6 +310,7 @@
      ("shlex" "2.0.1" "1fjsll1cd7d2bcpdij9kd6w62rpbc7qqzvydvs021vsmr1cxvypq")
      ("signal-hook-registry" "1.4.8" "06vc7pmnki6lmxar3z31gkyg9cw7py5x9g7px70gy2hil75nkny4")
      ("signature" "3.0.0" "1x9pfp51h2a0xs4x768q5r0y9yazv5naf216mjw9q17hpbf6gm98")
+     ("simd-adler32" "0.3.10" "1sny4y2qa5mwyxx5x59ln2p02vsdh92004njlslnx98imjc9489s")
      ("simdutf8" "0.1.5" "0vmpf7xaa0dnaikib5jlx6y4dxd3hxqz6l830qb079g7wcsgxag3")
      ("slab" "0.4.12" "1xcwik6s6zbd3lf51kkrcicdq2j4c1fw0yjdai2apy9467i0sy8c")
      ("smallvec" "1.16.5" "0ipfizwpq0byhrl50xcizs2yf758mgccmq6s5nqk8wszi94hk4ql")
@@ -380,14 +387,24 @@
      ("winapi-util" "0.1.11" "08hdl7mkll7pz8whg869h58c1r9y7in0w0pk8fm24qc77k0b39y2")
      ("winapi-x86_64-pc-windows-gnu" "0.4.0" "0gqq64czqb64kskjryj8isp62m2sgvx25yyj3kpc2myh85w24bki")
      ("windows" "0.54.0" "0j8vd8sg2rbln6g3a608qg1a7r2lwxcga78mmxjjin5ybmrfallj")
+     ("windows" "0.62.2" "10457l9ihrbw8j79z2v4plyjxkf6xvb5npd0lqwmkh702gpaszsj")
+     ("windows-collections" "0.3.2" "0436rjbkqn3j9m2v2lcmwwk0l3n2r57yvqb7fcy4m8d8y5ddkci3")
      ("windows-core" "0.54.0" "0r8x2sgl4qq1h23ldf4z7cj213k0bz7479m8a156h79mi6f1nrhj")
+     ("windows-core" "0.62.2" "1swxpv1a8qvn3bkxv8cn663238h2jccq35ff3nsj61jdsca3ms5q")
+     ("windows-future" "0.3.2" "1jq5qs2dwzf6rl60f8gr49z2mifxsrdh4y4yfdws467ya41gkmp1")
+     ("windows-implement" "0.60.2" "1psxhmklzcf3wjs4b8qb42qb6znvc142cb5pa74rsyxm1822wgh5")
+     ("windows-interface" "0.59.3" "0n73cwrn4247d0axrk7gjp08p34x1723483jxjxjdfkh4m56qc9z")
      ("windows-link" "0.2.1" "1rag186yfr3xx7piv5rg8b6im2dwcf8zldiflvb22xbzwli5507h")
+     ("windows-numerics" "0.3.1" "09hgbg8pf89r4090yyhh9q29ppi7yyxkgmga9ascshy19a240bkf")
      ("windows-result" "0.1.2" "1y274q1v0vy21lhkgslpxpq1m08hvr1mcs2l88h1b1gcx0136f2y")
+     ("windows-result" "0.4.1" "1d9yhmrmmfqh56zlj751s5wfm9a2aa7az9rd7nn5027nxa4zm0bp")
+     ("windows-strings" "0.5.1" "14bhng9jqv4fyl7lqjz3az7vzh8pw0w4am49fsqgcz67d67x0dvq")
      ("windows-sys" "0.45.0" "1l36bcqm4g89pknfp8r9rl1w4bn017q6a8qlx8viv0xjxzjkna3m")
      ("windows-sys" "0.52.0" "0gd3v4ji88490zgb6b5mq5zgbvwv7zx1ibn8v3x83rwcdbryaar8")
      ("windows-sys" "0.61.2" "1z7k3y9b6b5h52kid57lvmvm05362zv1v8w0gc7xyv5xphlp44xf")
      ("windows-targets" "0.42.2" "0wfhnib2fisxlx8c507dbmh97kgij4r6kcxdi0f9nk6l1k080lcf")
      ("windows-targets" "0.52.6" "0wwrx625nwlfp7k93r2rra568gad1mwd888h1jwnl0vfg5r4ywlv")
+     ("windows-threading" "0.2.1" "0dsvsy33vxs0153z4n39sqkzx382cjjkrd46rb3z3zfak5dvsj9r")
      ("windows_aarch64_gnullvm" "0.42.2" "1y4q0qmvl0lvp7syxvfykafvmwal5hrjb4fmv04bqs0bawc52yjr")
      ("windows_aarch64_gnullvm" "0.52.6" "1lrcq38cr2arvmz19v32qaggvj8bh1640mdm9c2fr877h0hn591j")
      ("windows_aarch64_msvc" "0.42.2" "0hsdikjl5sa1fva5qskpwlxzpc5q9l909fpl1w6yy1hglrj8i3p0")
@@ -450,7 +467,7 @@
      190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207
      208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225
      226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243
-     244 245 246 247 248 249 250 252 253 251 254 255 256 257 258 259 260 261
+     244 245 246 247 248 249 250 251 252 253 254 255 256 258 259 257 260 261
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
@@ -459,6 +476,7 @@
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
      388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405
-     406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422)))
+     406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423
+     424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439)))
 
 (define ladybird-git-crates '())
