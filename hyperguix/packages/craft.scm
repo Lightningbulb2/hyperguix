@@ -491,6 +491,15 @@ does the same from the command line and includes an MCP server."))
              #:app-id "ai.storyteller.artcraft-launcher"
              #:extra-phases
              (list
+              #~(add-before 'build 'use-local-catalog
+                  (lambda _
+                    ;; The build script downloads the signed list of apps, with
+                    ;; their icons, from getartcraft.com.  Use the snapshot in
+                    ;; aux-files; the launcher fetches the current list when
+                    ;; it runs.
+                    (setenv "ARTCRAFT_CATALOG_DIR"
+                            #$(local-file "aux-files/craft-launcher-catalog"
+                                          #:recursive? #t))))
               #~(add-after 'unpack 'patch-for-guix
                   (lambda _
                     ;; The window's app_id (and X11 class) is the bundle id,
@@ -536,13 +545,14 @@ on Guix System; prefer the Guix packages of the apps."))
 
 ;; The order members are built in, whatever the order of the config: the
 ;; members most likely to break first, so that a failure shows up early
-;; (the newest; figcraft, moved off Rust 1.97; pdfcraft, which pins
-;; winprint at two git revisions).
+;; (the launcher, whose build script wants the network; the newest;
+;; figcraft, moved off Rust 1.97; pdfcraft, which pins winprint at two git
+;; revisions).
 (define %craft-suite-order
-  '("materialcraft" "anicraft" "figcraft" "pdfcraft" "photocraft"
-    "effectcraft" "filmcraft" "lightcraft" "vectorcraft" "designcraft"
-    "wordcraft" "gridcraft" "soundcraft" "cadcraft" "deckcraft"
-    "texturecraft" "craft-launcher" "craft-anything"))
+  '("craft-launcher" "materialcraft" "anicraft" "figcraft" "pdfcraft"
+    "photocraft" "effectcraft" "filmcraft" "lightcraft" "vectorcraft"
+    "designcraft" "wordcraft" "gridcraft" "soundcraft" "cadcraft" "deckcraft"
+    "texturecraft" "craft-anything"))
 
 (define (craft-app? x)
   (and (package? x) (assq-ref (package-properties x) 'craft-app?)))

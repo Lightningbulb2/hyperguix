@@ -104,6 +104,11 @@ Support modules:
   registry during a build, so `npm ci` / `pnpm install --frozen-lockfile` run
   unmodified.
 - `aux-files/` holds patches and launcher scripts the packages install.
+- `aux-files/craft-launcher-catalog/` is a snapshot of the signed app list
+  that craft-launcher's build script would download (`launcher-catalog.toml`
+  and `.sig` from getartcraft.com, and each app's `icon_url` under
+  `launcher-app-icons/`). The build checks the signature, so never edit the
+  files: to refresh it, download all of them again.
 
 ## `guix bump`, `guix nightly` and Guix Manager
 
