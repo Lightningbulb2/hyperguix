@@ -93,6 +93,7 @@
      ("async-fs" "2.2.0" "1iclw9970mh4ndb0bd68a6901kqy81rf9yypvf78pvaavy0scd40")
      ("async-io" "2.6.0" "1z16s18bm4jxlmp6rif38mvn55442yd3wjvdfhvx4hkgxf7qlss5")
      ("async-lock" "3.4.2" "04c3xrrdrfrvh9v0ajxrangpy38qi76qq268zslphnxxjqjpy3r9")
+     ("async-lock" "3.5.0" "0vwz6v1hnvaq1lx6dgwnsbv9mby3b515m1h8amfx4yh01l5p0xh8")
      ("async-process" "2.5.0" "0xfswxmng6835hjlfhv7k0jrfp7czqxpfj6y2s5dsp05q0g94l7w")
      ("async-recursion" "1.1.1" "04ac4zh8qz2xjc79lmfi4jlqj5f92xjvfaqvbzwkizyqd4pl4hrv")
      ("async-recursion" "1.2.0" "0lg4v61ax9wnfb5b5m11895qddcmq5a6h57cihf6n9mdp89br2jg")
@@ -110,7 +111,9 @@
      ("av1-grain" "0.2.5" "1y3p43i5xncbny0pfh8kw09am3l3mgyg82ln65r3f434443xpzcc")
      ("avif-serialize" "0.8.9" "0f3z55fma6xmdj0a0x15vz91cqisiardrfgbjlwb2q6lyzjqy5z7")
      ("aws-lc-rs" "1.18.2" "04xbvwv3v8g2n4c132plnmhl4s7vrhc7hzkl63w2hk5pq8lmib7s")
+     ("aws-lc-rs" "1.19.0" "0lzbsbhak63niy7a1pdaj89af0p7wyricmkcir43q4040iwhd004")
      ("aws-lc-sys" "0.46.0" "1g52m25nafh7v0nmrvnm5287g69sshywgvvy1k7b5m528s22sqpi")
+     ("aws-lc-sys" "0.47.0" "0lig4i9c4n2f58zqxmczd2fh5i0v31j58cffjs344g3bqcmf7ywb")
      ("backtrace" "0.3.76" "1mibx75x4jf6wz7qjifynld3hpw3vq6sy3d3c9y5s88sg59ihlxv")
      ("base16ct" "0.2.0" "1kylrjhdzk7qpknrvlphw8ywdnvvg39dizw9622w3wk5xba04zsc")
      ("base16ct" "1.0.0" "1xi6jy6y08hbxfy14pxjlxcggl9kfsvsn3jbyyk7lii4ss878c7x")
@@ -125,6 +128,7 @@
      ("bit-set" "0.11.1" "0739d91jr6k2rbmbcsh26sx6srd40rcl7wkv9yj597r2wia77n2n")
      ("bit-set" "0.8.0" "18riaa10s6n59n39vix0cr7l2dgwdhcpbcm97x1xbyfp1q47x008")
      ("bit-vec" "0.10.1" "0s8jwc28d4fyi1ivh1wj69a9y9nh1raksz1v1bp4ykvxm5gv29sp")
+     ("bit-vec" "0.10.2" "1842f2ls7gd8lg12y9af6lswp3w716rxcp549kbi3r1bwzqkll3j")
      ("bit-vec" "0.8.0" "1xxa1s2cj291r7k1whbxq840jxvmdsq9xgh7bvrxl46m80fllxjy")
      ("bit-vec" "0.9.1" "0l9zc1dkjmqykbfx1j14rnfy9rl1pjj5hwjs8j311zn1lby9h5xp")
      ("bit_field" "0.10.3" "1ikhbph4ap4w692c33r8bbv6yd2qxm1q3f64845grp1s6b3l0jqy")
@@ -198,6 +202,7 @@
      ("cbc" "0.1.2" "19l9y9ccv1ffg6876hshd123f2f8v7zbkc4nkckqycxf8fajmd96")
      ("cbc" "0.2.1" "15l8zvdhfazl994ijjww6b8z0p4a7jrqhb44xc5ixlc8bzpcjbff")
      ("cc" "1.10.0" "185yfn6np0m5x7hz1q7qf595sqzbbs2vc9dshxhssh1ydvx5bq46")
+     ("cc" "1.11.1" "0mgicvynjmz4xan2nbdi1dr62pjqb9kikml0j21qq3zzdw9aiwjg")
      ("cc" "1.5.1" "0h70pg4050i16fp5v62wqxj0h8ajzvagrwz7bvdj33pfji8i8q7k")
      ("cc" "1.6.0" "0c3n82hdi355xa6z9x4zgnpjwsh1szkkcs0zl8q8nl5ggk874j7p")
      ("cc" "1.8.0" "0f6q6vc8fj6xn4j1wd4yakiza6lhgwai49gp1zdwgzggh3nwjlb6")
@@ -301,6 +306,7 @@
      ("crc-catalog" "2.5.0" "0lq8dl60g457za8la86pak6i7ydxanm2lrpkqh5kyjkbz7m9hxi1")
      ("crc32fast" "1.5.2" "0y0f955n2hr5a8rd9nw9sr23nhjc42ddx3bjc47dnlmqssgpk9q1")
      ("crc32fast" "1.5.3" "0m907hccpnpmr4x87ggcq8n5zd3w1d5sqs07q81dqp848kl0d88b")
+     ("crc32fast" "1.5.5" "0r5dgm4p0hi5bhg90qbw1f09rmgfhlzhgldbmx01yxrml799v4ib")
      ("criterion" "0.8.2" "1wwq9pfildrkqgb5pq3mwmv297kvvsizkx7m6sjzk4i4mar4c04m")
      ("criterion-plot" "0.8.2" "1si9mrnzgs0123mr6d5pmhxq29rxph2q6pbvwjal6mav9wphmn6q")
      ("crmf" "0.2.0" "14pdc9czxcjzwy7p5rkwh6n100f087n04wjv9gggb1svdnwj3zin")
@@ -439,6 +445,7 @@
      ("error-code" "3.4.0" "1dv1fs1h1zkgvpvck23cgw61jji3rysdm26579j5ldm8sjpl6lqb")
      ("esaxx-rs" "0.1.10" "1rm6vm5yr7s3n5ly7k9x9j6ra5p2l2ld151gnaya8x03qcwf05yq")
      ("escape-simd" "0.1.0" "0hhmc2p0vns7675bh2f4jgbkbdv1hf13h22b8q3jr0r4kdq3j0qj")
+     ("escape8259" "0.5.4" "1mpavc68la10qnapcjj4k1s18h92300idx6l77jmvzc200qhs7wz")
      ("euclid" "0.22.14" "01ksjl4vb8ms89laswnjpld3z4n6c1s7qlqq0djx3imiwdjm787i")
      ("event-listener" "5.4.2" "1lk9sv7r07l58jk263s18896l55mx9jv0g1rm4hj2mpi3paas8ss")
      ("event-listener-strategy" "0.5.4" "14rv18av8s7n8yixg38bxp5vg2qs394rl1w052by5npzmbgz7scb")
@@ -453,9 +460,7 @@
      ("fancy-regex" "0.19.2" "04hryammpy62r9iiq5bbbz6br81pa23x6s34rrgjjg3v32zza0fk")
      ("fast-float2" "0.2.4" "07vn7nyl7r1726cynkyhiq8sgp4malcflfa7m410ml3rws699s66")
      ("fastrand" "2.5.0" "08q2r30y62winysimnlpbvw9kiwn0rmdlidqlmzd6z90mv764z6s")
-     ("fax" "0.2.6" "1ax0jmvsszxd03hj6ga1kyl7gaqcfw0akg2wf0q6gk9pizaffpgh")
      ("fax" "0.2.7" "0nmc65jjdym0f7lr4qm2q7awz1p5arm8i19wv1cmsg92cfahgwfa")
-     ("fax_derive" "0.2.0" "0zap434zz4xvi5rnysmwzzivig593b4ng15vwzwl7js2nw7s3b50")
      ("fdeflate" "0.3.7" "130ga18vyxbb5idbgi07njymdaavvk6j08yh1dfarm294ssm6s0y")
      ("fearless_simd" "0.4.1" "14yn91164g195hgbzbdn3ifcb8av6dsaqy1qjilz77jvdrinayxr")
      ("ff" "0.13.1" "14v3bc6q24gbcjnxjfbq2dddgf4as2z2gd4mj35gjlrncpxhpdf0")
@@ -473,6 +478,7 @@
      ("flagset" "0.4.7" "1zplx30g76kl5la3ayl9ns5p3diqd9zphbcggqcm4nm7411q5b5p")
      ("flatbuffers" "24.12.23" "15m008mpxhiv9y83vdmppyq1bh190f85g383lg4jx4wnpw6sy6sg")
      ("flate2" "1.1.10" "1jvd2cl8j5hyf8imi62y1x7gwzz1hajirni0801yxhds1qp4wqvf")
+     ("flate2" "1.1.11" "1i44w2j9sw5lqvkrw0d0d3dnn84zrz3nzlsyyrq6wr3b68l4jvb2")
      ("flo_curves" "0.8.1" "1z9j1avck53060wwmmkxrhsqm24jbfcjnh5hsbn3zi530ln4cdsr")
      ("float-cmp" "0.9.0" "1i799ksbq7fj9rm9m82g1yqgm6xi3jnrmylddmqknmksajylpplq")
      ("float8" "0.6.1" "1md7f62lqyxm1cavv29sk38amka5vc7sihk2g7l8jjiyq8y916ki")
@@ -539,7 +545,6 @@
      ("getrandom" "0.3.4" "1zbpvpicry9lrbjmkd4msgj3ihff1q92i334chk7pzf46xffz7c9")
      ("getrandom" "0.4.3" "16b0202fkdwz3p2cyll82dv24ljbn0wiyy829v4lwbkbflyqh3ih")
      ("ghash" "0.5.1" "1wbg4vdgzwhkpkclz1g6bs4r5x984w5gnlsj4q5wnafb5hva9n7h")
-     ("gif" "0.13.3" "06z6gll24q7psbz9fb86jbcbmgwnxkym8jsp0fbq5qikbqilgq2a")
      ("gif" "0.14.2" "0n81js7vlb9bwrjb765sicza3k0vrihjddrgm2mvpbfr272gr37f")
      ("gimli" "0.32.3" "1iqk5xznimn5bfa8jy4h7pa1dv3c624hzgd2dkz8mpgkiswvjag6")
      ("gimli" "0.33.0" "0v0jgyxdakhn8z74dvm9l38a0bwvfhrc9b3wiigq0ncmz11z1xqb")
@@ -623,8 +628,6 @@
      ("iana-time-zone-haiku" "0.1.2" "17r6jmj31chn7xs9698r122mapq85mfnv98bb4pg6spm0si2f67k")
      ("iced-x86" "1.21.0" "0syz3rmxay68svl34r205g83lpzp6bzzq73l9xyllf3zikzpqi3w")
      ("icu_calendar" "2.3.0" "0p5mbs8abia79c0jbffdfwzfqlngzazdxgc0xr76xr18yzr5sraq")
-     ("icu_casemap" "2.3.0" "1sc4z2vxgqppz15ny2m76gwkixhnr6z1lfpm7j2xwic41l9gvvgj")
-     ("icu_casemap_data" "2.3.0" "1s7407sl91wim7xih6f9szvwl5rwi86wza1kcvyfycwdzjhcv7q5")
      ("icu_collator" "2.3.1" "1njd6i0b5h47838w288psby0m9j61imz4b1xw7rynff4ibalx608")
      ("icu_collections" "2.0.0" "0izfgypv1hsxlz1h8fc2aak641iyvkak16aaz5b4aqg3s3sp4010")
      ("icu_collections" "2.3.0" "04x59h6vdq0cnpippim1nr471ivlsnnn470sj1d5v864h48d4s7s")
@@ -685,6 +688,7 @@
      ("itertools" "0.14.0" "118j6l1vs2mx65dqhwyssbrxpawa90886m3mzafdvyip41w2q69b")
      ("itertools" "0.15.0" "1p412hriqm4kxn7x1539vz2p5c5s1v2m36m4kis2ai4dyn9syjwb")
      ("itoa" "1.0.18" "10jnd1vpfkb8kj38rlkn2a6k02afvj3qmw054dfpzagrpl6achlg")
+     ("itoa" "1.0.19" "1m44ca6ihrapjhlfy1vn4zj207qyhizbv0c1iwgnr6ksc575gl9v")
      ("java-locator" "0.1.9" "0kz6q5291c33bzavh9q9s0yqkhsn29gfhrg6fha9pib5whgnri09")
      ("jiff" "0.2.38" "10x38b9qb1b47mq54d9j4ljkpk7i5ygvknn0lf4h1sybbmqhbc5j")
      ("jiff" "0.2.46" "0zsak2pdr6j7krzv8jwn41nw23fmzqfbdy2vk2wrlfyv6iiwcp8p")
@@ -750,9 +754,11 @@
      ("libloading" "0.8.9" "0mfwxwjwi2cf0plxcd685yxzavlslz7xirss3b9cbrzyk4hv1i6p")
      ("libloading" "0.9.0" "0q4bvhp4kqy2v3bw4cn2bmyq73hskqd1ansa9125gfq5x0ns4k3m")
      ("libm" "0.2.16" "10brh0a3qjmbzkr5mf5xqi887nhs5y9layvnki89ykz9xb1wxlmn")
+     ("libmimalloc-sys" "0.1.49" "1sdqq31sbf8dbdng8fsyzl2c5xxphn6dvr6ggik6zhg18cpsaiba")
      ("libredox" "0.1.25" "078pc91l1c1w9hbzi7m4ph5qjnk4i2zgsqhg4hx80yh7yv591zv1")
      ("libspa" "0.10.1" "0h2c1f7s99ylki3gm7vgd7bs3403cg20azwb72fwr7cqwwkp8bw8")
      ("libspa-sys" "0.10.1" "090r57qrpz16mis8qbhi6fbzsh9b0cj2c0j485g0vvb3myyifviv")
+     ("libtest-mimic" "0.8.2" "0cvzzpwz5bsadb6578xcddf1brcq8b1xfd7qmw2fbrmdy03bmrhl")
      ("libwayshot-xcap" "0.3.3" "1razikw5xh1ryp1f1av35nf97q2z87sp0jbf7174dvqns3j4d2pa")
      ("linebender_resource_handle" "0.1.1" "1x34mrmqan0m3m9xf2iy6vpkcx6vwiiyzm2g3ixqdi56rimzz9fl")
      ("linesweeper" "0.5.0" "063d0izzviwah2kg6x6ryvjkww13wd8730ds3gs96a23qnqg2pd2")
@@ -794,7 +800,9 @@
      ("memory-stats" "1.2.0" "0jjpxfmva3v6s28pmybp0i8984havzj3a2r2l3hib8cmk5j5qgy7")
      ("midir" "0.11.1" "0chqh96cwv812gb5qgsna8qqfx7dgbvipyv1zwrb0rx6a298p9gy")
      ("mikktspace" "0.3.0" "1c7qcan08qxgqifrba5f3f2d9456q0nda9m65jcqy6l70fs5c2vx")
+     ("mimalloc" "0.1.52" "0qkqr4yga7fkyqwnn89d2xp346q54n4fpm91rzxd2jni52xkjh9d")
      ("mime" "0.3.17" "16hkibgvb9klh0w0jk5crr5xv90l3wlf77ggymzjmvl1818vnxv8")
+     ("mime" "0.3.18" "18dzfqp5gaza7lg8qqpq1xh83zw79b1al3zryaacy5w1krd8z16m")
      ("minicov" "0.3.8" "0kg2bajhhzwafpvhqpvfaddrwy6z0ggvqlirdpb0b5jnj6jbcsa8")
      ("minimal-lexical" "0.2.1" "16ppc5g84aijpri4jzv14rvcnslvlpphbszc7zzp6vfkddf4qdb8")
      ("miniz_oxide" "0.8.9" "05k3pdg8bjjzayq3rf0qhpirq9k37pxnasfn4arbs17phqn6m9qz")
@@ -942,7 +950,6 @@
      ("parking" "2.2.1" "1fnfgmzkfpjd69v4j9x737b1k8pnn054bvzcn5dm3pkgq595d3gk")
      ("parking_lot" "0.12.5" "06jsqh9aqmc94j2rlm8gpccilqm6bskbd67zf6ypfc0f4m9p91ck")
      ("parking_lot_core" "0.9.12" "1hb4rggy70fwa1w9nb0svbyflzdc69h047482v2z3sx2hmcnh896")
-     ("parlance" "0.1.0" "1m9rhq2m18ylwcmnw2b9q8cqdrwzz75w6wjqs2jw3b2hlgnkfsab")
      ("parlance" "0.1.1" "0vki3kq2r5bxjl05cqxvma522q9667ifrb3q8xwqwk2mf2a2l1vk")
      ("parley" "0.11.1" "1i9qf2qykwmwl9052ac8a30fia7r15i7x75hv78nhz9zpn4gzli2")
      ("parley_data" "0.11.1" "12f8zhf0dbhhzgfld46rrfrsn3xxlylin8hrvqy2vfnn6i9m6rqm")
@@ -1110,15 +1117,19 @@
      ("rmcp" "3.5.1" "0l1k46h2yp616pvkp5d2zz8a1825wqbar5v1w35h80xy9j026l5b")
      ("rmcp" "3.6.0" "09if29cmqqf5bpg2mrxs2wa4hdbdh6smgsjdhcxdhg248yg2xd6f")
      ("rmcp" "3.8.0" "07wdhyif6shi746f929ljw26hdbcs48m005zcfh3x1w6a60ibgpq")
+     ("rmcp" "3.9.0" "02grqwrs7nv26idk8jfrrsg6cglgraklyg59gywkdamwyj97wjnj")
      ("rmcp-macros" "3.5.1" "0h1bhkz2jdfyp7jpbfcc4xg1z8hblgpwwjqicfx5c203023lknm1")
      ("rmcp-macros" "3.7.0" "12akffbnqiv4xslsax394npvq1wkbj70xpwkslbn4zaxjgvsfzwn")
      ("rmcp-macros" "3.8.0" "0fdqvfkm0la5ryfcb5nrlidp9cp6k84p5kqk6a5mkxd5akh4h1wb")
+     ("rmcp-macros" "3.9.0" "0adhgbkbgnnshz7ajvylhfdscn89d22xwyv0q6g0zy36lwj0y55k")
+     ("robius-android-env" "0.2.0" "1vvbc6kh8a7hhss5k8g713xhwknlxmlbhp30i9jk5i6cc4qcnzq8")
+     ("robius-common" "0.3.0" "1dqa9nxmbw5874hcw3m2q61ngkkfvnvk7zrh0ixl6pyv4f7xbhy7")
+     ("robius-share" "0.3.0" "0wrv5p65qhs93qz5pd7m80lzkd3pvam72881cmyy0jq6gmvrr1x9")
      ("roff" "1.1.1" "12c1pibjxdjai80hpalxgqkzn30316x49iry4rdscrcn3mz42g1j")
      ("ron" "0.12.2" "1czbkmp4wz87ngrqrf9k6b5bqd94dd5qw8pb3b2an7nn66ann4c1")
      ("ron" "0.12.3" "1byflg4fn78h9rzk3j0bzdk45cryd72h5y2nxacl5wlgq6bzxcwp")
      ("roots" "0.0.8" "0n5h88vib8j4mcs05bjhj3yy5bgsr8dflszaqv1gdgivl3zi2bq8")
      ("roxmltree" "0.20.0" "15vw91ps91wkmmgy62khf9zb63bdinvm80957dascbsw7dwvc83c")
-     ("roxmltree" "0.21.1" "1fxc3jgvl2rk05bw0hj86azqg6mzlijh06gyi9pw69b1qw84p5pi")
      ("roxmltree" "0.21.2" "01srvmbc48n5yp0c0hzvg8ahzmgs4n4h3qgyh6qhb55h529zb9wx")
      ("rsa" "0.10.0-rc.18" "1brwpdbxpps18djsav63a41q9f7a1sz0bprjwg8p77yql15smcih")
      ("rsa" "0.9.10" "0bdikdwhcvl1gfh4637m5rdw3fgcl752aiygvzmwlgc8yl1kymxq")
@@ -1239,6 +1250,7 @@
      ("smallvec" "1.16.2" "13iai5hhwyp8z0pbn8r11q4j5956jaxhcbvvf2drm17f1q7myfgr")
      ("smallvec" "1.16.3" "06z0akmcq2zc9qg22dxda298p50gg3di5ggl3y2nllag8ypwhgav")
      ("smallvec" "1.16.4" "1j772prjisi2872lxry7d9fkss3dfbjwl16jmsvvp2qvk2qx9mfh")
+     ("smallvec" "1.16.5" "0ipfizwpq0byhrl50xcizs2yf758mgccmq6s5nqk8wszi94hk4ql")
      ("smawk" "0.3.3" "006id1vx7vv7vdnmj0ss5dla34ggymlavv9b5wb4vfws947zpqp8")
      ("smithay-client-toolkit" "0.19.2" "05h05hg4dn3v6br5jbdbs5nalk076a64s7fn6i01nqzby2hxwmrl")
      ("smithay-client-toolkit" "0.20.0" "1h2cacmsh9zpw6sgmap49zx7cqhksfwas91mm40i5cz2ylwdl4h5")
@@ -1299,6 +1311,7 @@
      ("symphonia-utils-xiph" "0.5.5" "05lzmgxppqn647hmc1j9pgqsdqa2pxxcgvk8dd23i8wrnxdch9zf")
      ("syn" "1.0.109" "0ds2if4600bd59wsv7jjgfkayfzy3hnazs394kz6zdkmna8l3dkj")
      ("syn" "2.0.119" "15vjy620l91a3q4n4f4gzhnflmdr6pnm38v2m6cpk86i8av32a47")
+     ("syn" "3.0.10" "0ygaz8ccgap0vb0faifk1xv1p2sayg490r038fab1c57lfzcrsaa")
      ("syn" "3.0.6" "1vmw7s58rzrs926nv5m06x7qbgswm1aa9iw3s1bj5var47kyi4w5")
      ("syn" "3.0.9" "0fw28lhl90kls24q2h2sp39yjb0lsvz5cwh9fd3f3w3v9kp8v36p")
      ("sync_wrapper" "1.0.2" "0qvjyasd6w18mjg5xlaq5jgy84jsjfsvmnn12c13gypxbv75dwhb")
@@ -1373,6 +1386,7 @@
      ("toml_edit" "0.20.2" "0f7k5svmxw98fhi28jpcyv7ldr2s3c867pjbji65bdxjpd44svir")
      ("toml_edit" "0.25.15+spec-1.1.0" "0556lgzcvgfy16b8sxskr391s6cbfwnb0r4h5i4k6qw5lnaflh0k")
      ("toml_edit" "0.25.17+spec-1.1.0" "174w1b2fjg1jb0wi7384v1m59g7ga79458i022gafjakpddisr73")
+     ("toml_edit" "0.25.19+spec-1.1.0" "063j62l4wsmxpvbiqfw89avzxhv79a3rz6ngw552dmsq9266hhyx")
      ("toml_parser" "1.1.3+spec-1.1.0" "0mjdvihdkmjd4ykh574xgii71hpxw7ns7h4n4bisqpxrz4faqf0x")
      ("toml_parser" "1.1.5+spec-1.1.0" "0k3lljyi4zxchdklaqghkwbl7wkd2ab1w16hlyniqzid0fl979ms")
      ("toml_parser" "1.1.7+spec-1.1.0" "06j3yfigg3h1jyxhcyf8vqrb3xbrc5p35a4ipp1nd5ws0ip8vchb")
@@ -1392,7 +1406,7 @@
      ("try-lock" "0.2.5" "0jqijrrvm1pyq34zn1jmy2vihd4jcrjlvsh4alkjahhssjnsn8g4")
      ("ttf-parser" "0.25.1" "0cbgqglcwwjg3hirwq6xlza54w04mb5x02kf7zx4hrw50xmr1pyj")
      ("tungstenite" "0.30.0" "08lxarf1fbb0zf9y04hf1ss9rb0m8ar2h8dba051375ifiqwg2p4")
-     ("twox-hash" "2.1.4" "0yhin35iw4gq0b47f8682vyhk410pjs0nli0gcnfiscga57670sj")
+     ("twox-hash" "2.1.5" "1hj1g6nz5dxv00pxdh7mwh2mx7m259k111wc8rns0hm3rsrh3a46")
      ("type-map" "0.5.1" "143v32wwgpymxfy4y8s694vyq0wdi7li4s5dmms5w59nj2yxnc6b")
      ("typed-path" "0.12.3" "03k051dafrnyg3lbm4c85zg0mpfhbn6l9aq4ryq8yyy8h2dzha4f")
      ("typed-path" "0.12.4" "0v1ksz96nwwafw72fwgjrb0hqlcfkm4vajsymx5zawb4a1ajgv2l")
@@ -1416,6 +1430,7 @@
      ("unicode-properties" "0.1.4" "07fpm3sqq7lm9gmgpxa93z31q933h3c3ypfwy4cdh6l42g3miw3x")
      ("unicode-properties" "0.1.5" "0cqq9jq11jnxr8x8cxa0c1fz5q0k2kz1r00jadsvms10xf3x4flr")
      ("unicode-script" "0.5.8" "1vmifpgd0map3frmvhszhl96k82crcry083prv05wii7p45x8fiq")
+     ("unicode-script" "0.5.9" "1gyaarvyy34wgxsc7943wxk1hzk7xv0rbm3l9i39shh5vdawj15a")
      ("unicode-segmentation" "1.13.3" "1a47zaq83p386r3baq4m018xd5q4q0grdg56i1x042dzn71x7xf6")
      ("unicode-vo" "0.1.0" "151sha088v9jyfvbg5164xh4dk72g53b82xm4zzbf5dlagzqdlxi")
      ("unicode-width" "0.2.2" "0m7jjzlcccw716dy9423xxh0clys8pfpllc5smvfxrzdf66h9b5l")
@@ -1447,12 +1462,11 @@
      ("uuid" "1.27.0" "16h5h6bf5ybh1lj97lcdl41g7fqbiczpavpsb0zf3b63p4v7s9wp")
      ("uuid" "1.28.0" "01mnlhz09hwdjaxwzjd6bql3fjb5zl9n8dzaxn7dvdxyhiiiihbw")
      ("uuid" "1.29.0" "0525458ww4jwa0nw513jdrhgwxrldglzvfrbw5gnjl0cc88js3ja")
+     ("uuid" "1.29.2" "0z161qj1jw91fz64pmz1vqs9l1y7dpbf8yziwp7vbjfsywwr3ndy")
      ("v_frame" "0.3.9" "1qkvb4ks33zck931vzqckjn36hkngj6l2cwmvfsnlpc7r0kpfsv6")
-     ("vello_common" "0.0.8" "1vjm3clj9j5ijbp8vhjchh71ysa672w8s14jdd4hqb6qyzvvyq9k")
      ("vello_common" "0.0.9" "0l5pygzzhfgk9d825h6dak7d4k319padjv3qb8l9gmm2rbx75mhr")
      ("vello_common" "0.1.0" "18jglsw0f5rkma34gi167z16bi3k5lvdipzdr5982zhi33csxsdj")
      ("vello_common" "0.2.0" "1p95lf8z01ysxn3q38nnm8hf1n7fsz8x87s7ircnsvna5cd19cmv")
-     ("vello_cpu" "0.0.8" "1l7c5nh7pjijgn5dnrjzgfabkwyi0rjjb0aqlnabn5l31riyv3bd")
      ("vello_cpu" "0.1.0" "1slkvbnb526q1a8i900yy8h7ygm59vgmhy97ghf80sszyphljwxc")
      ("vello_cpu" "0.2.0" "1ach125l7gwqwqg7k2749ljxijmi9vlkna1wrxprcj258750drdc")
      ("verifysign" "1.0.1" "0lfa8597vj88hfp61mqsnl835wvbymzdk4qi006k8kylm11crkva")
@@ -1564,16 +1578,20 @@
      ("winapi-util" "0.1.11" "08hdl7mkll7pz8whg869h58c1r9y7in0w0pk8fm24qc77k0b39y2")
      ("winapi-x86_64-pc-windows-gnu" "0.4.0" "0gqq64czqb64kskjryj8isp62m2sgvx25yyj3kpc2myh85w24bki")
      ("windows" "0.54.0" "0j8vd8sg2rbln6g3a608qg1a7r2lwxcga78mmxjjin5ybmrfallj")
+     ("windows" "0.56.0" "0cp10nzrqgrlk91dpwxjcpzyy6imr5vxr5f898pss7nz3gq9vrhx")
      ("windows" "0.61.3" "14v8dln7i4ccskd8danzri22bkjkbmgzh284j3vaxhd4cykx7awv")
      ("windows" "0.62.2" "10457l9ihrbw8j79z2v4plyjxkf6xvb5npd0lqwmkh702gpaszsj")
      ("windows-collections" "0.2.0" "1s65anr609qvsjga7w971p6iq964h87670dkfqfypnfgwnswxviv")
      ("windows-collections" "0.3.2" "0436rjbkqn3j9m2v2lcmwwk0l3n2r57yvqb7fcy4m8d8y5ddkci3")
      ("windows-core" "0.54.0" "0r8x2sgl4qq1h23ldf4z7cj213k0bz7479m8a156h79mi6f1nrhj")
+     ("windows-core" "0.56.0" "19pj57bm0rzhlk0ghrccd3i5zvh0ghm52f8cmdc8d3yhs8pfb626")
      ("windows-core" "0.61.2" "1qsa3iw14wk4ngfl7ipcvdf9xyq456ms7cx2i9iwf406p7fx7zf0")
      ("windows-core" "0.62.2" "1swxpv1a8qvn3bkxv8cn663238h2jccq35ff3nsj61jdsca3ms5q")
      ("windows-future" "0.2.1" "13mdzcdn51ckpzp3frb8glnmkyjr1c30ym9wnzj9zc97hkll2spw")
      ("windows-future" "0.3.2" "1jq5qs2dwzf6rl60f8gr49z2mifxsrdh4y4yfdws467ya41gkmp1")
+     ("windows-implement" "0.56.0" "16rgkvlx4syqmajfdwmkcvn6nvh126wjj8sg3jvsk5fdivskbz7n")
      ("windows-implement" "0.60.2" "1psxhmklzcf3wjs4b8qb42qb6znvc142cb5pa74rsyxm1822wgh5")
+     ("windows-interface" "0.56.0" "1k2prfxna0mw47f8gi8qhw9jfpw66bh2cqzs67sgipjfpx30b688")
      ("windows-interface" "0.59.3" "0n73cwrn4247d0axrk7gjp08p34x1723483jxjxjdfkh4m56qc9z")
      ("windows-link" "0.1.3" "12kr1p46dbhpijr4zbwr2spfgq8i8c5x55mvvfmyl96m01cx4sjy")
      ("windows-link" "0.2.1" "1rag186yfr3xx7piv5rg8b6im2dwcf8zldiflvb22xbzwli5507h")
@@ -1624,6 +1642,7 @@
      ("winnow" "0.5.40" "0xk8maai7gyxda673mmw3pj1hdizy5fpi7287vaywykkk19sk4zm")
      ("winnow" "0.7.15" "0i9rkl2rqpbnnxlgs20gmkj3nd0b2k8q55mjmpc2ybb84xwxjyfz")
      ("winnow" "1.0.4" "10fzxipa7lx16172p3aca9j60hzbqgjki2f95kqksd5qywcp7f93")
+     ("winnow" "1.0.5" "1vvs4zmisyxxp1igpjpi87z26d6wl3q98shcvx68gazhklcr6fwc")
      ("winreg" "0.10.1" "17c6h02z88ijjba02bnxi5k94q5cz490nf3njh9yypf8fbig9l40")
      ("winreg" "0.55.0" "15xy060vylrsp91bc0ximx3xziwipzlrn1n2ab19w3n56x9pcnnb")
      ("winresource" "0.1.34" "06r2cq65807qzrgf79qx3iv0906adn7g1axxlmr950hb90v6vg52")
@@ -1670,7 +1689,6 @@
      ("yeslogic-fontconfig-sys" "6.0.1" "0xjgmw2nh3hr6wh72s9ss41njqrkgk4p25if27zjk6ibj6zqm2qx")
      ("yoke" "0.8.3" "1xgyj6c2lxj2bp891ynmhws87c6z7yyv2li1v0ss9di40hxf57vh")
      ("yoke" "0.8.4" "1cs06ci8h7pdhr3wzwrnslmc0cb9fhd571awsbdvf063yvyg6zj1")
-     ("yoke-derive" "0.8.3" "0y1a857vmqk2zpq4jj4sxxm7mla18xsrapjldpmvq3g4pql1909k")
      ("yoke-derive" "0.8.4" "0wbdvvdv9birwxrr9ynxj0k7as0f0ci7ihhck34yi09nvgibv3pc")
      ("zbus" "4.4.0" "09f7916lp7haxv1y5zgcg99ny15whi6dn3waf1afcafxx8mh35xv")
      ("zbus" "5.19.0" "01sram5sgwsg3x8mghx77cjbsfa2c10mar7fnzj23d2w0xybxd2x")
@@ -1718,10 +1736,8 @@
      ("zmij" "1.0.23" "06zwri21nnrl34rwinmvbciap8yk1mrl8qfg9pff7lgspc56sri9")
      ("zopfli" "0.8.3" "0jaj5dyh3mks0805h4ldrsh5pwq4i2jc9dc9zwjm91k3gmwxhp7h")
      ("zopfli" "0.8.4" "04gv076p88smppwcarzs0wjbbfq55ghsbi0573cq716261fzrxxa")
-     ("zune-core" "0.4.12" "0jj1ra86klzlcj9aha9als9d1dzs7pqv3azs1j3n96822wn3lhiz")
      ("zune-core" "0.5.3" "12v5zdwcmjwzlfz61ajchzdaab75cxasqnmwf2hq929n8vypfqym")
      ("zune-inflate" "0.2.54" "00kg24jh3zqa3i6rg6yksnb71bch9yi1casqydl00s7nw8pk7avk")
-     ("zune-jpeg" "0.4.21" "04r7g6y9jp7d4c9bq23rz3gwzlr1dsl7vdk4yly35bc4jf52rki9")
      ("zune-jpeg" "0.5.15" "15kjpn6pywxlwb8w5irfd68x31wi3mb4y1da8bqh7havh5drvg17")
      ("zune-jpegxl" "0.5.2" "1d5nl2g1kbp35s1y9j1yjabljzhvhh1swh7800aka8yc0z6ix8fb")
      ("zvariant" "4.2.0" "1zl1ika7zd9bxkd0bqc78h9bykvk6xc98965iz1p3i51p452k110")
@@ -1748,14 +1764,14 @@
    (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
                  "052344f6f86bbcbf44d97259a5720bf7049b2637"
                  "1p5vy47j2ab3yml2nddz18wvvd6yv65fvxabcqs38zriqgxiq9s6")
-   ;; craft-libs-081078b-checkout
-   (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
-                 "081078bb1b44aeedfa5bef3d4f13d978dc77510a"
-                 "18kfyr8avm2nwj5j8r6hlj76nzfbg152cgl61gql1y0fm3amwq6x")
    ;; craft-libs-08da5e1-checkout
    (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
                  "08da5e1486ee640de1d2cccd8fe8dd32b1d3b62c"
                  "1ql4bna1vckjps1ih2krvz44657062rp8rblyl8yr0xkqbk9j85q")
+   ;; craft-libs-09ffa2a-checkout
+   (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
+                 "09ffa2ad15ab6394e64644570ecacb2a4cf360ec"
+                 "0d2d0ik9hyvc76y9kr9s0m5a6fr7mwkl2z6xha7g8p49m6y3cmrz")
    ;; craft-libs-0c144b7-checkout
    (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
                  "0c144b7d983899d4b5b281046dd03a8b1ab35fbb"
@@ -1820,10 +1836,6 @@
    (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
                  "b67b9f90c50091a3090f93fa054c34e409edba11"
                  "1hnv0d4rrr1msjy9jnc3y995rz4s836f6p7xw0fszvw2x1m7m1di")
-   ;; craft-libs-b8f7d93-checkout
-   (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
-                 "b8f7d93b00dfb8f172938f3d2d796ae62dcfe123"
-                 "1k00g9zswmjy5sxyf9gbhsag93s6w7x8mr2fn0n5rv28siplfyn7")
    ;; craft-libs-d00725a-checkout
    (git-checkout "craft-libs" "https://github.com/storytold/craft-libs"
                  "d00725a7ad5f9aeecf32686d600ea4ba376b83ed"
@@ -1915,157 +1927,242 @@
    ;; winprint.rs-8ae097e-checkout
    (git-checkout "winprint.rs" "https://github.com/storytold/winprint.rs"
                  "8ae097ef941b432b0e7671b1ec3a506800e65e57"
-                 "0vnidwq9hyhphd8jf57grc43yvql4f62df4ba4rpal12h6w7qsyz")
-   ;; winprint.rs-bc06a7c-checkout
-   (git-checkout "winprint.rs" "https://github.com/storytold/winprint.rs"
-                 "bc06a7c48b768eb27a828c7986f6d2868b245ee0"
-                 "1zjgjl34pym3s64jpj8292x3yigk43ilrgd3hncan2przc0ngy25")))
+                 "0vnidwq9hyhphd8jf57grc43yvql4f62df4ba4rpal12h6w7qsyz")))
 
 (define photocraft-cargo-inputs
   (crate-selection
    %crates
-   '(4 7 12 14 17 20 23 26 30 32 36 37 39 40 41 43 45 46 51 52 54 55 56 57 58
-     59 60 61 62 63 65 68 70 72 73 74 75 76 79 80 81 84 85 86 87 89 90 91 94
-     95 96 97 98 99 100 101 102 103 108 109 111 113 114 115 119 117 120 122
-     123 124 126 128 129 131 133 134 135 150 151 154 157 161 162 163 164 165
-     167 168 173 174 176 177 183 184 186 188 191 196 199 201 203 204 205 209
-     210 211 212 213 215 216 218 220 222 223 226 227 229 231 232 233 234 236
-     237 238 239 241 245 248 249 252 254 253 255 256 258 260 263 264 275 276
-     293 294 295 296 297 298 299 300 301 304 311 317 319 321 326 336 338 340
-     348 349 354 355 356 357 359 360 361 363 364 365 366 367 368 369 375 397
-     405 407 410 412 413 414 415 423 425 426 428 429 432 433 434 435 436 445
-     446 448 449 450 457 458 460 461 463 465 467 471 472 473 474 475 476 477
-     478 481 482 484 485 486 487 488 490 492 494 495 497 498 499 500 501 502
-     503 504 505 506 525 526 527 528 529 530 532 533 538 539 546 548 549 550
-     554 555 556 557 558 560 566 567 568 569 574 575 576 578 580 582 583 588
-     589 590 591 595 597 598 599 600 602 603 604 612 613 616 617 620 622 623
-     625 626 628 630 631 633 635 637 638 640 641 642 643 646 647 649 650 651
-     652 657 658 660 663 667 668 669 670 671 672 673 674 675 676 677 690 691
-     693 694 695 696 697 699 702 703 704 705 706 707 708 709 710 711 712 713
-     714 716 719 720 722 725 726 728 730 731 736 738 740 742 743 744 745 746
-     747 750 751 749 752 753 755 756 758 759 760 764 774 775 776 779 781 783
-     784 787 789 790 791 793 797 799 802 803 804 806 807 808 809 813 814 815
-     816 817 818 820 822 825 828 829 830 831 833 834 836 837 840 841 843 844
-     845 847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863
-     864 865 866 867 868 869 870 871 872 873 874 875 876 877 878 879 880 887
-     888 890 893 894 897 899 901 902 929 932 933 934 935 937 938 939 940 941
-     944 945 947 948 949 951 952 954 955 957 958 960 961 962 963 964 965 966
-     967 968 969 975 976 977 978 979 980 981 982 984 986 987 989 990 992 993
-     994 996 1002 1003 1004 1005 1009 1010 1011 1017 1018 1019 1020 1022 1023
-     1024 1025 1026 1027 1028 1029 1030 1031 1036 1033 1038 1040 1041 1039
-     1043 1044 1046 1047 1053 1054 1056 1057 1058 1060 1062 1064 1065 1067
-     1070 1071 1072 1073 1076 1077 1079 1081 1084 1088 1089 1091 1096 1097
-     1098 1101 1104 1106 1107 1110 1111 1128 1129 1130 1131 1132 1133 1135
-     1136 1138 1140 1142 1143 1146 1148 1149 1150 1151 1152 1153 1157 1158
-     1161 1163 1164 1165 1166 1173 1174 1175 1176 1177 1179 1180 1181 1182
-     1183 1184 1186 1188 1191 1194 1196 1201 1202 1203 1204 1206 1207 1208
-     1209 1210 1211 1212 1213 1214 1215 1216 1217 1218 1219 1221 1222 1223
-     1226 1227 1229 1233 1234 1235 1236 1237 1238 1239 1240 1244 1245 1246
-     1247 1248 1249 1250 1251 1252 1254 1255 1290 1291 1292 1294 1296 1297
-     1301 1302 1303 1305 1308 1311 1314 1315 1319 1320 1321 1322 1326 1327
-     1328 1329 1330 1332 1334 1336 1337 1338 1339 1346 1347 1348 1349 1350
-     1354 1359 1364 1366 1369 1372 1373 1374 1375 1376 1377 1378 1379 1381
-     1382 1383 1385 1386 1389 1390 1391 1392 1393 1395 1396 1397 1398 1400
-     1404 1406 1408 1409 1410 1411 1415 1416 1418 1421 1423 1426 1429 1431
-     1432 1434 1436 1440 1441 1442 1444 1445 1447 1448 1450 1451 1456 1457
-     1458 1459 1460 1461 1463 1465 1467 1469 1476 1479 1481 1483 1485 1487
-     1490 1507 1510 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522
-     1523 1524 1526 1534 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549
-     1551 1552 1553 1554 1555 1558 1560 1563 1565 1566 1567 1569 1572 1573
-     1576 1578 1580 1581 1583 1585 1588 1591 1594 1597 1599 1602 1605 1608
-     1611 1616 1618 1619 1620 1621 1622 1623 1624 1627 1633 1634 1638 1639
-     1640 1642 1643 1644 1645 1646 1647 1649 1650 1651 1652 1653 1655 1660
-     1661 1663 1666 1667 1668 1671 1673 1675 1676 1678 1682 1686 1687 1689
-     1690 1691 1692 1694 1701 1707 1708 1711 1712 1713 1714 1715 1716 1718
-     1721 1724)))
+   '(5 8 13 15 18 21 24 27 30 32 36 37 41 42 43 44 45 46 51 52 53 54 55 56 57
+     58 59 60 61 62 63 68 72 73 74 76 79 80 82 84 86 87 89 90 91 92 95 96 97
+     98 99 104 106 111 112 114 116 117 118 123 121 125 126 127 130 132 133 134
+     135 137 138 139 154 155 158 160 161 164 166 167 168 169 171 172 176 177
+     179 180 181 187 188 190 192 195 200 201 204 206 208 209 210 214 215 216
+     217 218 220 221 223 225 227 228 231 233 234 236 237 238 239 241 242 243
+     244 247 250 253 252 254 255 257 259 258 260 261 263 265 268 269 280 281
+     299 300 301 302 303 304 305 306 307 310 311 317 318 320 323 325 327 332
+     342 344 346 354 355 356 358 359 360 361 362 363 365 366 367 369 370 371
+     372 373 374 375 381 387 389 404 409 410 412 413 416 418 419 420 421 433
+     434 435 438 439 440 441 442 444 452 453 454 455 458 462 464 465 467 468
+     471 473 477 478 479 480 481 482 483 486 487 489 490 491 492 493 494 496
+     498 500 501 503 504 505 506 507 508 509 510 511 512 531 532 533 534 535
+     536 538 543 544 551 553 554 555 559 560 561 562 563 565 571 572 573 574
+     575 579 580 581 583 585 587 588 593 594 595 596 600 602 603 604 605 606
+     607 608 609 610 617 618 620 621 623 624 625 626 628 629 631 633 635 636
+     638 640 641 643 644 645 646 647 649 650 652 653 654 655 657 661 663 669
+     670 671 672 673 674 675 676 677 679 681 693 694 695 697 698 699 700 702
+     704 706 707 708 709 710 711 712 713 714 715 716 717 718 720 723 724 726
+     729 730 733 734 735 740 744 746 747 748 749 750 751 752 753 756 757 755
+     758 760 761 763 765 766 770 780 782 785 788 789 790 793 795 797 798 799
+     802 805 807 808 809 810 811 812 814 815 816 821 823 824 825 826 830 836
+     837 839 842 844 845 848 850 851 852 853 855 856 857 858 859 860 861 862
+     863 864 865 866 867 868 869 870 871 872 873 874 875 876 877 878 879 880
+     881 882 883 884 885 886 887 888 895 896 898 901 903 904 905 908 909 910
+     937 940 941 942 943 944 945 948 951 952 954 955 956 958 959 961 962 964
+     965 967 968 969 970 971 972 973 974 975 976 980 982 983 984 985 986 987
+     988 989 991 993 994 996 997 999 1000 1001 1003 1009 1010 1011 1012 1016
+     1018 1026 1027 1029 1030 1031 1032 1033 1034 1035 1036 1037 1038 1043
+     1040 1045 1047 1048 1046 1050 1051 1053 1054 1064 1065 1067 1069 1071
+     1072 1073 1074 1078 1079 1081 1082 1083 1084 1086 1088 1091 1095 1096
+     1098 1100 1103 1104 1105 1110 1114 1115 1116 1117 1118 1120 1122 1123
+     1139 1140 1141 1142 1143 1145 1146 1147 1150 1152 1153 1154 1158 1159
+     1160 1162 1163 1164 1168 1170 1172 1174 1175 1176 1177 1184 1185 1186
+     1187 1188 1190 1191 1192 1193 1194 1195 1197 1201 1202 1205 1207 1208
+     1212 1213 1214 1215 1217 1218 1219 1220 1221 1222 1223 1224 1225 1226
+     1228 1229 1230 1232 1233 1234 1237 1238 1243 1245 1246 1247 1248 1249
+     1250 1251 1252 1256 1257 1258 1259 1260 1261 1262 1263 1264 1266 1267
+     1269 1302 1303 1304 1307 1309 1310 1314 1315 1316 1318 1321 1322 1324
+     1327 1328 1332 1333 1334 1335 1339 1340 1341 1342 1343 1344 1345 1346
+     1348 1349 1350 1351 1352 1359 1360 1361 1362 1364 1368 1374 1379 1381
+     1385 1386 1387 1388 1389 1390 1391 1392 1393 1395 1396 1397 1399 1400
+     1403 1404 1405 1406 1407 1409 1410 1412 1415 1416 1418 1421 1423 1424
+     1425 1427 1430 1431 1434 1437 1438 1441 1443 1445 1446 1448 1449 1450
+     1455 1457 1459 1461 1463 1464 1465 1470 1471 1472 1473 1474 1476 1478
+     1480 1482 1484 1491 1493 1495 1497 1499 1501 1505 1522 1525 1526 1527
+     1528 1529 1530 1531 1532 1534 1535 1536 1537 1539 1540 1547 1551 1553
+     1555 1556 1557 1558 1559 1560 1561 1562 1563 1565 1566 1567 1568 1569
+     1571 1573 1575 1577 1579 1581 1582 1583 1584 1585 1587 1590 1591 1592
+     1594 1596 1597 1598 1599 1600 1601 1602 1603 1604 1606 1608 1609 1610
+     1611 1612 1613 1614 1615 1616 1617 1618 1619 1620 1621 1622 1623 1624
+     1625 1626 1627 1628 1629 1630 1635 1637 1638 1639 1640 1641 1642 1643
+     1646 1652 1653 1654 1657 1658 1659 1661 1662 1663 1664 1665 1666 1668
+     1669 1670 1671 1672 1679 1681 1682 1684 1685 1686 1689 1692 1693 1695
+     1699 1703 1704 1705 1707 1708 1709 1711 1713 1723 1725 1726 1729 1730
+     1731 1732 1735 1738 1740)))
 
 (define photocraft-git-crates
   (git-crate-selection
    %git-checkouts
-   '(("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/docpath")
-     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/fonts-build")
-     ("craft-heif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=081078bb1b44aeedfa5bef3d4f13d978dc77510a#081078bb1b44aeedfa5bef3d4f13d978dc77510a" 3 "crates/heif")
-     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/i18n")
-     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/jpeg")
-     ("craft-pcraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b8f7d93b00dfb8f172938f3d2d796ae62dcfe123#b8f7d93b00dfb8f172938f3d2d796ae62dcfe123" 21 "crates/pcraft-format")
-     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/pdf")
-     ("craft-print" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/print")
-     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/ui")
-     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/update")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint_default_fonts")
-     ("hayro" "0.7.1" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "vendor/hayro")
-     ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "vendor/hayro-interpret")
-     ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "vendor/hayro-jbig2")
-     ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "vendor/hayro-syntax")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=bc06a7c48b768eb27a828c7986f6d2868b245ee0#bc06a7c48b768eb27a828c7986f6d2868b245ee0" 45 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_system_font_provider"))))
+   '(("craft" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/craft")
+     ("craft-affinity" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/affinity")
+     ("craft-ai-agents" "0.1.0" "git+https://github.com/storytold/craft-ai-integrations?rev=d94a3593adcff504eaaad9e5aee4c84fd2f07a72#d94a3593adcff504eaaad9e5aee4c84fd2f07a72" 1 "crates/app/ai-agents")
+     ("craft-appkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/appkit")
+     ("craft-atomic" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/atomic")
+     ("craft-automation" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/automation")
+     ("craft-behavior" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/behavior")
+     ("craft-browse" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/browse")
+     ("craft-cloud-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/cloud-ui")
+     ("craft-cms" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/cms")
+     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/codepage")
+     ("craft-color" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/color")
+     ("craft-color-transform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/color-transform")
+     ("craft-color-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/color-ui")
+     ("craft-control" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/control")
+     ("craft-control-protocol" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/control-protocol")
+     ("craft-crs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/crs")
+     ("craft-crw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/crw")
+     ("craft-dds" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/dds")
+     ("craft-develop" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/develop")
+     ("craft-develop-model" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/develop-model")
+     ("craft-dialogs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/dialogs")
+     ("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/docpath")
+     ("craft-draw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/draw")
+     ("craft-drawingml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/drawingml")
+     ("craft-eps" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/eps")
+     ("craft-file-formats" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/file-formats")
+     ("craft-flags" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/flags")
+     ("craft-font-catalog" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/font-catalog")
+     ("craft-font-manager" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/font-manager")
+     ("craft-font-os-windows" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/font-os-windows")
+     ("craft-font-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/font-store")
+     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/fonts-build")
+     ("craft-geom" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/geom")
+     ("craft-heif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/heif")
+     ("craft-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/host")
+     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/i18n")
+     ("craft-idml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/idml")
+     ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/image-codecs")
+     ("craft-imaging" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/imaging")
+     ("craft-ipp" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ipp")
+     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/jpeg")
+     ("craft-keymap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/keymap")
+     ("craft-kra" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/kra")
+     ("craft-layers" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/layers")
+     ("craft-menu" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/menu")
+     ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/metadata")
+     ("craft-nightly" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/nightly")
+     ("craft-ora" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ora")
+     ("craft-pages" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/pages")
+     ("craft-palette" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/palette")
+     ("craft-pcraft-bundle" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/pcraft-bundle")
+     ("craft-pcraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/pcraft-format")
+     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/pdf")
+     ("craft-pdn" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/pdn")
+     ("craft-platform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/platform")
+     ("craft-plist" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/plist")
+     ("craft-print" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/print")
+     ("craft-psd" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/psd")
+     ("craft-quit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/quit")
+     ("craft-raw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/raw")
+     ("craft-review" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/review")
+     ("craft-settings" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/settings")
+     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/svg")
+     ("craft-table" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/table")
+     ("craft-testkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/testkit")
+     ("craft-text" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/text")
+     ("craft-theme" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/theme")
+     ("craft-theme-editor" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/theme-editor")
+     ("craft-theme-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/theme-store")
+     ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/tiff")
+     ("craft-time" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/time")
+     ("craft-timeline" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/timeline")
+     ("craft-tracked" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/tracked")
+     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui")
+     ("craft-ui-canvas" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-canvas")
+     ("craft-ui-contract" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-contract")
+     ("craft-ui-macros" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-macros")
+     ("craft-ui-panels" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-panels")
+     ("craft-ui-patterns" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-patterns")
+     ("craft-ui-shell" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-shell")
+     ("craft-ui-widgets" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/ui-widgets")
+     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/update")
+     ("craft-webp" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/webp")
+     ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/win32")
+     ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/window")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
+     ("craft-xcf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/xcf")
+     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/xml")
+     ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "crates/zip")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/epaint_default_fonts")
+     ("hayro" "0.7.1" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro")
+     ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro-interpret")
+     ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro-jbig2")
+     ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro-syntax")
+     ("linesweeper" "0.5.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/linesweeper")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("vello_common" "0.0.8" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/vello_common")
+     ("vello_cpu" "0.0.8" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/vello_cpu")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=3fd7ae64762f82a73b78bd24f453f82c4291067d#3fd7ae64762f82a73b78bd24f453f82c4291067d" 39 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_system_font_provider")
+     ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro-cmap")
+     ("hayro-postscript" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/hayro-postscript")
+     ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=09ffa2ad15ab6394e64644570ecacb2a4cf360ec#09ffa2ad15ab6394e64644570ecacb2a4cf360ec" 4 "vendor/krilla"))))
 
 (define effectcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 36 37 39 40 46 48 49 52 54 55 57 59 63 66 67 70
-     72 73 74 75 76 79 80 81 84 85 86 87 89 90 91 94 95 96 97 98 99 100 109
-     113 114 115 119 117 120 122 123 124 126 128 129 133 134 135 137 139 141
-     143 145 147 149 150 151 161 162 164 165 166 167 168 172 173 174 176 177
-     179 182 186 191 195 196 200 201 203 204 205 209 215 227 233 234 236 237
-     241 245 249 252 254 253 255 256 258 260 263 264 265 269 270 273 275 276
-     292 297 298 299 300 301 304 311 323 324 326 339 349 352 353 354 355 356
-     357 359 360 361 363 364 365 366 367 368 371 372 373 374 397 403 404 405
-     407 408 410 412 413 414 423 425 426 428 429 432 433 434 436 438 444 445
-     447 449 450 457 458 460 461 465 467 468 473 474 475 476 478 485 486 487
-     488 496 497 499 500 501 503 504 505 506 512 514 516 518 520 522 524 525
-     526 528 529 530 533 538 539 548 549 550 554 555 556 557 558 560 566 568
-     569 570 573 574 575 576 578 582 588 590 591 597 600 612 613 615 618 620
-     621 622 623 625 626 628 630 631 633 635 637 638 640 641 644 647 649 650
-     651 654 658 663 664 666 674 675 676 677 689 690 691 693 694 695 696 699
-     716 719 720 722 726 729 730 731 734 738 740 742 743 744 745 746 747 748
-     750 751 749 752 753 755 756 765 768 773 775 776 779 781 783 784 788 789
-     790 791 797 799 802 803 804 805 806 807 808 809 813 814 815 816 817 820
-     822 823 825 826 828 829 830 831 833 834 835 836 837 838 840 841 843 844
-     845 846 847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862
-     863 864 865 866 867 868 869 870 871 872 873 874 875 876 877 878 879 880
-     887 889 890 894 896 897 899 901 902 932 933 934 939 940 941 943 947 948
-     949 952 955 958 961 963 964 965 966 967 968 969 975 976 977 979 980 981
-     982 984 986 987 989 990 991 993 994 1002 1005 1009 1010 1011 1017 1018
-     1019 1022 1023 1024 1025 1029 1030 1031 1036 1033 1038 1041 1039 1042
-     1044 1046 1053 1056 1057 1058 1059 1060 1062 1065 1066 1067 1070 1071
-     1072 1073 1075 1079 1081 1083 1084 1087 1088 1093 1096 1097 1098 1112
-     1128 1129 1130 1132 1134 1136 1139 1140 1142 1143 1147 1148 1149 1151
-     1152 1153 1155 1157 1159 1164 1165 1166 1173 1174 1175 1176 1177 1178
-     1179 1180 1181 1183 1186 1188 1196 1201 1202 1203 1214 1215 1216 1217
-     1218 1219 1222 1223 1226 1227 1228 1229 1233 1234 1235 1236 1237 1238
-     1239 1244 1245 1247 1248 1249 1251 1252 1254 1257 1258 1259 1260 1261
-     1262 1263 1264 1265 1267 1268 1269 1270 1271 1272 1273 1274 1275 1276
-     1278 1279 1280 1282 1283 1284 1285 1286 1287 1288 1289 1291 1292 1296
-     1297 1299 1300 1305 1306 1307 1308 1311 1314 1315 1317 1319 1320 1321
-     1322 1326 1327 1328 1329 1330 1331 1332 1333 1334 1337 1342 1354 1359
-     1364 1366 1369 1376 1377 1378 1381 1386 1388 1389 1390 1391 1392 1393
-     1395 1398 1400 1402 1403 1406 1409 1411 1416 1418 1421 1423 1428 1429
-     1431 1432 1436 1440 1444 1447 1448 1450 1451 1456 1457 1459 1460 1461
-     1463 1465 1467 1469 1471 1472 1473 1475 1479 1481 1483 1485 1487 1489
-     1506 1509 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523
-     1524 1526 1527 1532 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549
-     1551 1552 1553 1554 1555 1556 1557 1558 1559 1560 1561 1562 1563 1564
-     1565 1566 1567 1568 1569 1571 1572 1573 1574 1575 1576 1577 1578 1579
-     1580 1581 1583 1584 1585 1587 1588 1590 1591 1593 1594 1596 1597 1599
-     1601 1602 1604 1605 1607 1608 1610 1611 1616 1618 1619 1620 1624 1627
-     1633 1634 1638 1639 1640 1645 1646 1647 1649 1650 1652 1655 1661 1664
-     1666 1667 1668 1671 1673 1675 1676 1678 1682 1686 1687 1689 1691 1692
-     1694 1699 1703 1707 1708 1712 1713 1715 1718 1721 1724)))
+     72 73 74 75 76 79 80 81 84 85 87 88 90 91 92 95 96 97 98 99 100 101 112
+     116 117 118 123 120 124 126 127 128 130 132 133 137 138 139 141 143 145
+     147 149 151 153 154 155 165 166 168 169 170 171 172 176 177 178 180 181
+     183 186 190 196 200 201 205 206 208 209 210 214 220 232 238 239 241 242
+     246 250 254 257 259 258 260 261 263 265 268 269 270 274 275 278 280 281
+     297 303 304 305 306 307 310 317 329 330 332 345 355 358 359 360 361 362
+     363 365 366 367 369 370 371 372 373 374 377 378 379 380 403 409 410 411
+     413 414 416 418 419 420 429 431 432 434 435 439 440 441 443 445 451 452
+     453 454 455 462 463 465 466 470 473 474 479 480 481 482 484 491 492 493
+     494 502 503 505 506 507 509 510 511 512 518 520 522 524 526 528 530 531
+     532 534 535 536 538 543 544 553 554 555 559 560 561 562 563 565 571 573
+     574 575 578 579 580 581 583 587 593 595 596 602 605 617 618 620 621 623
+     624 625 626 628 629 631 633 634 636 638 640 641 643 644 647 650 652 653
+     654 657 661 666 667 669 677 678 679 680 693 694 695 697 698 699 700 703
+     720 723 724 726 730 733 734 735 738 742 744 746 748 749 750 752 753 754
+     756 757 755 758 759 761 762 771 774 779 781 782 785 787 789 790 796 797
+     798 799 805 807 810 811 812 813 814 815 816 817 821 822 823 824 825 828
+     830 831 833 834 836 837 838 839 841 842 843 844 845 846 848 849 851 852
+     853 854 855 856 857 858 859 860 861 862 863 864 865 866 867 868 869 870
+     871 872 873 874 875 876 877 878 879 880 881 882 883 884 885 886 887 888
+     895 897 898 902 904 905 907 909 910 940 941 942 946 947 948 950 954 955
+     956 959 962 965 968 970 971 972 973 974 975 976 982 983 984 986 987 988
+     989 991 993 994 996 997 998 1000 1001 1009 1012 1016 1017 1018 1024 1025
+     1026 1029 1030 1031 1032 1036 1037 1038 1043 1040 1045 1048 1046 1049
+     1051 1053 1060 1063 1064 1065 1066 1067 1069 1072 1073 1074 1077 1078
+     1079 1080 1082 1086 1088 1090 1091 1094 1095 1100 1103 1104 1105 1123
+     1139 1140 1141 1143 1145 1147 1150 1151 1153 1154 1158 1159 1160 1162
+     1163 1164 1166 1168 1170 1175 1176 1177 1184 1185 1186 1187 1188 1189
+     1190 1191 1192 1194 1197 1199 1207 1212 1213 1214 1225 1226 1227 1228
+     1229 1230 1233 1234 1237 1238 1239 1240 1245 1246 1247 1248 1249 1250
+     1251 1256 1257 1259 1260 1261 1263 1264 1266 1269 1270 1271 1272 1273
+     1274 1275 1276 1277 1279 1280 1281 1282 1283 1284 1285 1286 1287 1288
+     1290 1291 1292 1294 1295 1296 1297 1298 1299 1300 1301 1303 1305 1309
+     1310 1312 1313 1318 1319 1320 1321 1324 1327 1328 1330 1332 1333 1334
+     1335 1339 1340 1341 1342 1343 1344 1345 1346 1347 1350 1355 1367 1372
+     1377 1380 1383 1390 1391 1392 1395 1400 1402 1403 1404 1405 1406 1407
+     1409 1412 1414 1416 1417 1420 1424 1426 1431 1433 1436 1438 1443 1444
+     1446 1447 1451 1456 1459 1461 1462 1464 1465 1470 1471 1473 1474 1475
+     1477 1479 1481 1483 1485 1486 1487 1489 1493 1495 1497 1499 1501 1503
+     1520 1523 1526 1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537
+     1538 1540 1541 1546 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563
+     1565 1566 1567 1568 1569 1570 1572 1573 1574 1575 1576 1578 1579 1580
+     1581 1583 1585 1586 1587 1589 1590 1591 1592 1593 1594 1595 1596 1597
+     1598 1599 1601 1602 1603 1605 1606 1608 1609 1611 1612 1614 1615 1617
+     1619 1620 1622 1623 1625 1626 1628 1629 1634 1637 1638 1639 1643 1646
+     1652 1653 1657 1658 1659 1664 1665 1666 1668 1669 1671 1674 1680 1682
+     1684 1685 1686 1689 1691 1693 1694 1696 1700 1704 1705 1707 1709 1710
+     1712 1717 1721 1725 1726 1729 1730 1731 1734 1737 1740)))
 
 (define effectcraft-git-crates
   (git-crate-selection
@@ -2139,90 +2236,90 @@
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xml")
      ("craft-y4m" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/y4m")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
-     ("filmcraft-bitstream" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/bitstream")
-     ("filmcraft-cfb" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/cfb")
-     ("filmcraft-codecs" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/codecs")
-     ("filmcraft-color" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/color")
-     ("filmcraft-dng" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/dng")
-     ("filmcraft-frame" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/frame")
-     ("filmcraft-geom" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/geom")
-     ("filmcraft-interchange" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/interchange")
-     ("filmcraft-isobmff" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/isobmff")
-     ("filmcraft-matroska" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/matroska")
-     ("filmcraft-media" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/media")
-     ("filmcraft-project" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/project")
-     ("filmcraft-time" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 35 "crates/time")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
+     ("filmcraft-bitstream" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/bitstream")
+     ("filmcraft-cfb" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/cfb")
+     ("filmcraft-codecs" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/codecs")
+     ("filmcraft-color" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/color")
+     ("filmcraft-dng" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/dng")
+     ("filmcraft-frame" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/frame")
+     ("filmcraft-geom" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/geom")
+     ("filmcraft-interchange" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/interchange")
+     ("filmcraft-isobmff" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/isobmff")
+     ("filmcraft-matroska" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/matroska")
+     ("filmcraft-media" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/media")
+     ("filmcraft-project" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/project")
+     ("filmcraft-time" "0.20.1" "git+https://github.com/storytold/filmcraft?rev=e7345f6e04a9bb921c2613a6aa92d162edf39b3b#e7345f6e04a9bb921c2613a6aa92d162edf39b3b" 34 "crates/time")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-jbig2")
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-syntax")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 "."))))
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 "."))))
 
 (define filmcraft-cargo-inputs
   (crate-selection
    %crates
    '(5 7 13 14 18 20 23 26 30 31 32 35 36 37 39 40 46 48 49 52 54 55 57 59 63
-     66 68 70 72 73 74 75 76 79 80 81 84 85 86 87 89 90 91 92 93 94 95 96 97
-     98 99 100 105 109 111 113 114 115 119 117 122 123 124 128 129 133 134 135
-     150 151 161 162 164 165 166 167 168 170 171 172 173 174 176 177 179 182
-     191 195 196 198 200 201 203 204 206 205 207 209 213 215 227 233 234 236
-     237 241 245 248 252 254 253 255 256 258 260 263 264 265 270 273 275 276
-     292 297 298 299 300 301 302 304 307 311 312 314 317 319 321 324 326 336
-     340 349 352 353 354 355 356 357 359 360 361 363 364 365 366 367 368 369
-     371 372 377 381 383 397 399 403 404 405 407 408 410 412 413 414 423 425
-     426 428 429 432 433 434 438 445 447 449 450 451 453 455 457 458 460 461
-     465 467 468 474 475 476 478 485 486 487 488 494 495 497 498 499 500 501
-     502 503 504 505 506 507 508 509 510 512 514 516 518 520 522 524 525 526
-     528 529 530 531 533 536 537 538 539 543 544 545 548 549 550 554 555 556
-     557 558 559 560 561 563 564 565 566 568 569 570 574 575 576 587 588 590
-     591 593 595 597 600 612 613 615 618 620 621 622 623 625 626 628 630 631
-     633 635 637 638 640 641 644 646 647 649 650 651 654 658 660 663 666 671
-     672 674 675 676 677 689 690 691 693 694 695 696 699 716 719 720 722 726
-     728 734 738 740 742 743 744 745 746 747 748 750 751 749 752 753 755 756
-     768 775 779 781 783 789 790 791 793 797 799 802 803 804 806 807 808 809
-     813 814 815 816 817 820 825 827 828 829 830 831 832 833 834 835 836 837
-     840 841 843 844 845 846 847 848 849 850 851 852 853 854 855 856 857 858
-     859 860 861 862 863 864 865 866 867 869 870 871 872 873 874 875 876 877
-     878 879 880 881 887 891 893 894 896 897 899 901 902 924 926 930 931 932
-     933 934 939 940 941 945 947 948 949 952 955 958 961 963 964 965 966 967
-     968 969 970 972 973 975 976 977 979 980 981 982 983 984 985 986 987 989
-     990 992 993 994 998 1000 1001 1002 1003 1004 1005 1009 1010 1011 1017
-     1018 1019 1022 1023 1024 1025 1029 1030 1031 1035 1036 1033 1037 1038
-     1040 1041 1039 1042 1044 1046 1053 1056 1057 1058 1060 1062 1065 1066
-     1067 1070 1071 1072 1073 1075 1076 1077 1079 1081 1083 1084 1088 1093
-     1094 1096 1097 1098 1101 1104 1112 1114 1128 1129 1130 1132 1134 1136
-     1138 1140 1142 1143 1144 1145 1146 1148 1149 1155 1157 1158 1161 1163
-     1164 1165 1167 1173 1174 1175 1176 1177 1178 1179 1180 1181 1182 1183
-     1186 1187 1188 1196 1201 1202 1203 1204 1214 1215 1216 1217 1218 1219
-     1222 1223 1226 1227 1229 1233 1234 1235 1236 1237 1238 1239 1240 1244
-     1245 1247 1250 1254 1257 1258 1259 1260 1261 1262 1263 1264 1265 1267
-     1268 1269 1270 1271 1272 1273 1274 1275 1276 1278 1279 1280 1282 1283
-     1284 1285 1286 1287 1288 1289 1290 1291 1292 1296 1297 1299 1304 1305
-     1308 1310 1311 1314 1315 1319 1320 1321 1322 1326 1327 1328 1329 1331
-     1333 1334 1346 1347 1350 1352 1354 1357 1359 1362 1363 1364 1366 1369
-     1376 1377 1378 1381 1386 1387 1389 1390 1391 1392 1393 1395 1398 1400
-     1402 1406 1409 1411 1414 1416 1418 1421 1423 1428 1429 1431 1432 1436
-     1440 1444 1447 1448 1450 1451 1456 1457 1459 1460 1461 1463 1465 1467
-     1469 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523 1524
-     1526 1534 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549 1551 1552
-     1553 1554 1555 1556 1558 1560 1561 1563 1565 1566 1567 1569 1572 1573
-     1574 1576 1578 1579 1580 1581 1583 1584 1585 1588 1590 1591 1593 1594
-     1596 1597 1599 1601 1602 1604 1605 1607 1608 1610 1611 1614 1616 1618
-     1619 1620 1624 1627 1633 1634 1638 1639 1640 1641 1645 1646 1647 1649
-     1650 1652 1655 1661 1664 1666 1667 1668 1671 1673 1675 1676 1678 1682
-     1686 1687 1688 1690 1691 1692 1695 1698 1701 1707 1708 1712 1715 1718
-     1721 1724)))
+     66 68 70 72 73 74 75 76 79 80 81 84 85 87 88 90 91 92 93 94 95 96 97 98
+     99 100 101 108 112 114 116 117 118 123 120 126 127 128 132 133 137 138
+     139 154 155 165 166 168 169 170 171 172 174 175 176 177 178 180 181 183
+     186 196 200 201 203 205 206 208 209 211 210 212 214 218 220 232 238 239
+     241 242 246 250 253 257 259 258 260 261 263 265 268 269 270 275 278 280
+     281 297 303 304 305 306 307 308 310 313 317 318 320 323 325 327 330 332
+     342 346 355 358 359 360 361 362 363 365 366 367 369 370 371 372 373 374
+     375 377 378 383 387 389 403 405 409 410 411 413 414 416 418 419 420 429
+     431 432 434 435 439 440 441 445 452 453 454 455 456 458 460 462 463 465
+     466 470 473 474 480 481 482 484 491 492 493 494 500 501 503 504 505 506
+     507 508 509 510 511 512 513 514 515 516 518 520 522 524 526 528 530 531
+     532 534 535 536 537 538 541 542 543 544 548 549 550 553 554 555 559 560
+     561 562 563 564 565 566 568 569 570 571 573 574 575 579 580 581 592 593
+     595 596 598 600 602 605 617 618 620 621 623 624 625 626 628 629 631 633
+     634 636 638 640 641 643 644 647 649 650 652 653 654 657 661 663 666 669
+     674 675 677 678 679 680 693 694 695 697 698 699 700 703 720 723 724 726
+     730 732 738 742 744 746 748 749 750 752 753 754 756 757 755 758 759 761
+     762 774 781 785 787 789 797 798 799 801 805 807 810 811 812 814 815 816
+     817 821 822 823 824 825 828 833 835 836 837 838 839 840 841 842 843 844
+     845 848 849 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865
+     866 867 868 869 870 871 872 873 874 875 877 878 879 880 881 882 883 884
+     885 886 887 888 889 895 899 901 902 904 905 907 909 910 932 934 938 939
+     940 941 942 946 947 948 952 954 955 956 959 962 965 968 970 971 972 973
+     974 975 976 977 979 980 982 983 984 986 987 988 989 990 991 992 993 994
+     996 997 999 1000 1001 1005 1007 1008 1009 1010 1011 1012 1016 1017 1018
+     1024 1025 1026 1029 1030 1031 1032 1036 1037 1038 1042 1043 1040 1044
+     1045 1047 1048 1046 1049 1051 1053 1060 1063 1064 1065 1067 1069 1072
+     1073 1074 1077 1078 1079 1080 1082 1083 1084 1086 1088 1090 1091 1095
+     1100 1101 1103 1104 1105 1108 1112 1123 1125 1139 1140 1141 1143 1145
+     1147 1149 1151 1153 1154 1155 1156 1157 1159 1160 1166 1168 1169 1172
+     1174 1175 1176 1178 1184 1185 1186 1187 1188 1189 1190 1191 1192 1193
+     1194 1197 1198 1199 1207 1212 1213 1214 1215 1225 1226 1227 1228 1229
+     1230 1233 1234 1237 1238 1240 1245 1246 1247 1248 1249 1250 1251 1252
+     1256 1257 1259 1262 1266 1269 1270 1271 1272 1273 1274 1275 1276 1277
+     1279 1280 1281 1282 1283 1284 1285 1286 1287 1288 1290 1291 1292 1294
+     1295 1296 1297 1298 1299 1300 1301 1302 1303 1305 1309 1310 1312 1317
+     1318 1321 1323 1324 1327 1328 1332 1333 1334 1335 1339 1340 1341 1342
+     1344 1346 1347 1359 1360 1363 1365 1367 1370 1372 1375 1376 1377 1380
+     1383 1390 1391 1392 1395 1400 1401 1403 1404 1405 1406 1407 1409 1412
+     1414 1416 1420 1424 1426 1429 1431 1433 1436 1438 1443 1444 1446 1447
+     1451 1456 1459 1461 1462 1464 1465 1470 1471 1473 1474 1475 1477 1479
+     1481 1483 1526 1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537
+     1538 1540 1548 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1565
+     1566 1567 1568 1569 1570 1573 1575 1576 1579 1581 1583 1585 1587 1590
+     1591 1592 1594 1596 1597 1598 1599 1601 1602 1603 1606 1608 1609 1611
+     1612 1614 1615 1617 1619 1620 1622 1623 1625 1626 1628 1629 1632 1634
+     1637 1638 1639 1643 1646 1652 1653 1657 1658 1659 1660 1664 1665 1666
+     1668 1669 1671 1674 1680 1682 1684 1685 1686 1689 1691 1693 1694 1696
+     1700 1704 1705 1706 1708 1709 1710 1713 1716 1719 1725 1726 1729 1731
+     1734 1737 1740)))
 
 (define filmcraft-git-crates
   (git-crate-selection
@@ -2284,72 +2381,72 @@
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=a4db799563c9ccd7217e1731ec34c58f6ba57248#a4db799563c9ccd7217e1731ec34c58f6ba57248" 17 "crates/window")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=a4db799563c9ccd7217e1731ec34c58f6ba57248#a4db799563c9ccd7217e1731ec34c58f6ba57248" 17 "crates/xml")
      ("craft-y4m" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=a4db799563c9ccd7217e1731ec34c58f6ba57248#a4db799563c9ccd7217e1731ec34c58f6ba57248" 17 "crates/y4m")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/epaint_default_fonts")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_system_font_provider"))))
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/epaint_default_fonts")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_system_font_provider"))))
 
 (define lightcraft-cargo-inputs
   (crate-selection
    %crates
    '(0 1 4 7 12 14 17 20 23 26 28 30 31 32 35 36 37 39 40 41 42 43 44 46 52 54
-     55 63 65 67 70 73 74 75 76 79 80 81 84 85 86 87 89 90 91 94 95 96 97 98
-     99 100 101 104 105 107 109 111 116 114 115 118 119 117 121 122 123 124
-     129 133 134 135 150 151 155 157 158 161 162 164 165 166 167 168 173 174
-     176 177 178 180 181 187 191 201 203 204 206 205 207 209 213 227 233 234
-     235 236 237 239 241 244 245 248 250 254 253 255 256 258 263 275 276 293
-     297 298 299 300 301 302 304 307 311 312 314 315 316 318 320 322 336 340
-     342 343 344 347 348 349 354 355 356 357 359 360 361 368 370 371 372 377
-     381 383 397 399 406 407 408 410 412 413 414 422 423 424 425 426 428 429
-     430 432 433 434 437 439 440 442 445 447 449 450 451 453 457 458 460 461
-     465 469 474 475 476 478 485 486 487 491 497 499 500 501 503 504 511 512
-     513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530
-     531 533 534 539 548 550 554 555 556 557 558 560 561 566 568 569 570 574
-     575 576 582 588 589 590 591 593 595 597 600 620 622 623 625 626 628 630
-     631 633 635 637 638 640 641 646 650 651 657 658 660 663 671 672 675 676
-     677 680 682 684 685 687 688 690 691 693 694 695 696 697 698 699 702 703
-     704 705 706 707 708 709 710 711 712 713 714 716 719 720 722 726 729 731
-     736 738 740 742 743 747 750 749 752 753 755 756 758 770 771 772 773 775
-     776 779 781 783 789 790 791 792 795 796 797 799 800 801 802 803 804 805
-     806 807 808 809 813 814 815 816 817 820 825 827 828 829 830 831 832 833
-     834 835 836 837 840 841 843 844 845 849 851 854 856 857 858 860 864 865
-     866 869 870 872 873 874 875 876 877 878 879 880 883 887 891 892 894 897
-     899 901 902 906 924 926 932 933 934 939 940 941 945 947 948 949 952 955
-     958 961 964 965 966 967 970 972 973 975 976 977 979 980 981 982 983 984
-     985 986 987 989 990 992 993 994 998 1002 1005 1009 1010 1011 1016 1017
-     1018 1019 1020 1022 1023 1024 1025 1029 1030 1031 1035 1036 1033 1037
-     1038 1040 1041 1039 1042 1044 1046 1053 1054 1055 1056 1057 1058 1059
-     1060 1061 1062 1065 1066 1070 1071 1072 1073 1079 1081 1084 1088 1094
-     1096 1097 1098 1112 1114 1127 1128 1129 1130 1132 1133 1136 1139 1140
-     1142 1143 1144 1145 1147 1148 1149 1152 1156 1157 1159 1164 1165 1167
-     1173 1174 1175 1176 1177 1178 1179 1180 1181 1183 1186 1188 1196 1202
-     1203 1204 1214 1215 1216 1217 1219 1222 1226 1227 1229 1233 1234 1235
-     1236 1238 1239 1240 1242 1244 1245 1250 1254 1291 1292 1296 1297 1298
-     1299 1308 1309 1314 1315 1319 1320 1321 1322 1323 1326 1327 1328 1329
-     1334 1337 1341 1342 1354 1359 1364 1366 1369 1376 1377 1378 1381 1383
-     1386 1389 1391 1392 1393 1395 1398 1400 1404 1405 1406 1409 1411 1413
-     1414 1416 1417 1421 1429 1431 1432 1436 1440 1444 1447 1448 1451 1456
-     1457 1459 1460 1461 1463 1465 1467 1469 1512 1513 1514 1515 1516 1517
-     1518 1519 1520 1521 1523 1524 1526 1532 1535 1539 1541 1542 1543 1544
-     1545 1546 1547 1548 1549 1554 1558 1560 1563 1565 1566 1567 1569 1572
-     1573 1576 1578 1580 1581 1583 1585 1588 1591 1594 1597 1599 1602 1605
-     1608 1611 1616 1618 1619 1620 1624 1627 1633 1634 1638 1639 1640 1641
-     1647 1649 1650 1652 1655 1661 1664 1666 1667 1668 1671 1673 1675 1676
-     1678 1682 1686 1687 1689 1690 1691 1692 1695 1706 1707 1708 1712 1713
-     1715 1716 1718 1721 1724)))
+     55 63 65 67 70 73 74 75 76 79 80 81 84 85 87 88 90 91 92 95 96 97 98 99
+     100 101 102 107 108 110 112 114 119 117 118 122 123 120 125 126 127 128
+     133 137 138 139 154 155 159 161 162 165 166 168 169 170 171 172 177 178
+     180 181 182 184 185 191 196 206 208 209 211 210 212 214 218 232 238 239
+     240 241 242 244 246 249 250 253 255 259 258 260 261 263 268 280 281 298
+     303 304 305 306 307 308 310 313 317 318 320 321 322 324 326 328 342 346
+     348 349 350 353 354 355 360 361 362 363 365 366 367 374 376 377 378 383
+     387 389 403 405 412 413 414 416 418 419 420 428 429 430 431 432 434 435
+     436 439 440 441 444 446 447 449 452 453 454 455 456 458 462 463 465 466
+     470 475 480 481 482 484 491 492 493 497 503 505 506 507 509 510 517 518
+     519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536
+     537 538 539 544 553 555 559 560 561 562 563 565 566 571 573 574 575 579
+     580 581 587 593 594 595 596 598 600 602 605 623 625 626 628 629 631 633
+     634 636 638 640 641 643 644 649 653 654 660 661 663 666 674 675 678 679
+     680 684 686 688 689 691 692 694 695 697 698 699 700 701 702 703 706 707
+     708 709 710 711 712 713 714 715 716 717 718 720 723 724 726 730 733 735
+     740 742 744 746 748 753 756 755 758 759 761 762 764 776 777 778 779 781
+     782 785 787 789 797 798 799 800 803 804 805 807 808 809 810 811 812 813
+     814 815 816 817 821 822 823 824 825 828 833 835 836 837 838 839 840 841
+     842 843 844 845 848 849 851 852 853 857 859 862 864 865 866 868 872 873
+     874 877 878 880 881 882 883 884 885 886 887 888 891 895 899 900 902 905
+     907 909 910 914 932 934 940 941 942 946 947 948 952 954 955 956 959 962
+     965 968 971 972 973 974 977 979 980 982 983 984 986 987 988 989 990 991
+     992 993 994 996 997 999 1000 1001 1005 1009 1012 1016 1017 1018 1023 1024
+     1025 1026 1027 1029 1030 1031 1032 1036 1037 1038 1042 1043 1040 1044
+     1045 1047 1048 1046 1049 1051 1053 1060 1061 1062 1063 1064 1065 1066
+     1067 1068 1069 1072 1073 1077 1078 1079 1080 1086 1088 1091 1095 1101
+     1103 1104 1105 1123 1125 1138 1139 1140 1141 1143 1144 1147 1150 1151
+     1153 1154 1155 1156 1158 1159 1160 1163 1167 1168 1170 1175 1176 1178
+     1184 1185 1186 1187 1188 1189 1190 1191 1192 1194 1197 1199 1207 1213
+     1214 1215 1225 1226 1227 1228 1230 1233 1237 1238 1240 1245 1246 1247
+     1248 1250 1251 1252 1254 1256 1257 1262 1266 1303 1305 1309 1310 1311
+     1312 1321 1322 1327 1328 1332 1333 1334 1335 1336 1339 1340 1341 1342
+     1347 1350 1354 1355 1367 1372 1377 1380 1383 1390 1391 1392 1395 1397
+     1400 1403 1405 1406 1407 1409 1412 1414 1418 1419 1420 1424 1426 1428
+     1429 1431 1432 1436 1444 1446 1447 1451 1456 1459 1461 1462 1465 1470
+     1471 1473 1474 1475 1477 1479 1481 1483 1526 1527 1528 1529 1530 1531
+     1532 1533 1534 1535 1537 1538 1540 1546 1549 1553 1555 1556 1557 1558
+     1559 1560 1561 1562 1563 1568 1573 1575 1579 1581 1583 1585 1587 1590
+     1591 1594 1596 1598 1599 1601 1603 1606 1609 1612 1615 1617 1620 1623
+     1626 1629 1634 1637 1638 1639 1643 1646 1652 1653 1657 1658 1659 1660
+     1666 1668 1669 1671 1674 1680 1682 1684 1685 1686 1689 1691 1693 1694
+     1696 1700 1704 1705 1707 1708 1709 1710 1713 1724 1725 1726 1729 1730
+     1731 1732 1734 1737 1740)))
 
 (define lightcraft-git-crates
   (git-crate-selection
@@ -2389,75 +2486,75 @@
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b2d2a1e948c43d95aa769d4f0a06fe6b869edc39#b2d2a1e948c43d95aa769d4f0a06fe6b869edc39" 19 "crates/window")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b2d2a1e948c43d95aa769d4f0a06fe6b869edc39#b2d2a1e948c43d95aa769d4f0a06fe6b869edc39" 19 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b2d2a1e948c43d95aa769d4f0a06fe6b869edc39#b2d2a1e948c43d95aa769d4f0a06fe6b869edc39" 19 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint_default_fonts")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_system_font_provider"))))
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint_default_fonts")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_system_font_provider"))))
 
 (define vectorcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 32 34 36 37 41 42 43 44 46 51 52 54 55 57 59 63
-     64 68 72 73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 102 103
-     108 109 111 113 114 115 119 117 121 122 123 127 128 129 130 132 133 134
-     135 150 151 154 157 160 162 164 165 166 167 168 172 173 175 176 177 183
-     189 194 196 197 200 201 203 204 205 209 213 214 215 228 229 230 231 232
-     233 234 236 237 239 242 245 248 247 251 252 254 253 255 256 258 260 263
-     264 274 275 276 293 296 297 298 299 300 301 304 305 310 311 312 314 326
-     336 338 340 348 349 350 352 353 354 355 356 357 359 360 361 363 364 365
-     366 367 368 381 383 398 403 404 405 407 410 412 413 414 427 428 429 432
-     433 434 437 445 447 449 450 453 457 459 460 461 463 465 467 471 472 474
-     475 476 477 480 483 484 485 486 487 488 490 492 495 497 499 500 501 502
-     503 504 505 506 525 526 527 528 529 530 533 538 539 548 549 550 554 555
-     556 557 558 560 566 567 568 569 570 574 575 576 578 582 588 589 590 591
-     594 595 596 597 598 599 600 601 602 603 604 605 612 613 615 618 620 621
-     622 623 625 626 628 630 631 633 635 637 638 640 641 642 643 644 647 649
-     650 651 652 653 654 658 660 662 666 667 668 669 670 671 672 674 676 677
-     688 690 691 693 694 695 696 697 698 699 702 703 704 705 706 707 708 709
-     710 711 712 713 714 716 718 719 720 722 725 726 729 730 731 736 740 742
-     743 744 745 746 747 750 751 749 752 754 755 756 760 774 776 779 781 783
-     787 789 790 791 794 797 799 800 801 802 803 804 806 807 808 813 815 816
-     817 824 825 828 829 831 832 833 834 836 837 840 842 843 844 845 847 848
-     849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865 866
-     867 869 870 871 872 873 874 875 876 877 878 879 880 887 892 894 896 897
-     898 899 901 902 932 933 934 936 943 944 945 947 948 949 951 952 954 955
-     957 958 960 961 963 964 965 966 967 968 969 973 975 976 977 978 979 980
-     981 982 984 986 987 989 990 992 994 1002 1003 1004 1005 1009 1011 1019
-     1020 1022 1023 1024 1025 1026 1027 1028 1029 1030 1031 1033 1040 1039
-     1043 1044 1046 1057 1058 1060 1062 1064 1065 1066 1067 1071 1072 1074
-     1075 1079 1081 1084 1088 1089 1091 1093 1096 1097 1098 1110 1112 1128
-     1129 1130 1132 1134 1135 1136 1139 1140 1142 1143 1147 1148 1149 1150
-     1151 1152 1153 1157 1159 1164 1165 1166 1171 1173 1174 1175 1176 1177
-     1179 1180 1181 1183 1184 1186 1189 1191 1194 1196 1197 1201 1202 1203
-     1204 1206 1207 1208 1209 1210 1211 1212 1213 1214 1215 1217 1218 1219
-     1221 1222 1223 1226 1227 1231 1233 1234 1235 1236 1237 1238 1239 1240
-     1244 1245 1247 1248 1249 1251 1252 1253 1254 1255 1256 1290 1291 1293
-     1294 1296 1297 1302 1303 1305 1308 1309 1311 1314 1315 1319 1320 1321
-     1322 1325 1326 1327 1328 1329 1330 1331 1332 1333 1334 1337 1338 1339
-     1345 1348 1351 1355 1360 1365 1367 1370 1372 1373 1374 1375 1376 1377
-     1378 1381 1382 1383 1386 1389 1390 1391 1392 1393 1395 1396 1397 1398
-     1401 1402 1404 1406 1408 1409 1410 1411 1415 1416 1418 1421 1423 1426
-     1428 1429 1431 1432 1438 1444 1447 1448 1450 1451 1456 1457 1458 1459
-     1460 1461 1463 1465 1467 1469 1477 1480 1482 1484 1486 1487 1491 1508
-     1511 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523 1524
-     1526 1532 1537 1539 1540 1541 1542 1543 1544 1545 1546 1547 1548 1549
-     1551 1554 1558 1560 1563 1565 1566 1567 1569 1570 1572 1573 1576 1578
-     1580 1581 1583 1585 1588 1591 1594 1597 1599 1602 1605 1608 1611 1616
-     1618 1619 1620 1623 1624 1627 1630 1633 1634 1635 1638 1639 1640 1642
-     1643 1644 1645 1646 1647 1649 1650 1651 1652 1653 1654 1660 1661 1664
-     1666 1667 1668 1669 1671 1674 1675 1676 1681 1685 1686 1687 1689 1690
-     1691 1692 1694 1703 1707 1708 1712 1713 1715 1716 1719 1722 1724)))
+     64 68 72 73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 103 105
+     111 112 114 116 117 118 123 120 125 126 127 131 132 133 134 136 137 138
+     139 154 155 158 161 164 166 168 169 170 171 172 176 177 179 180 181 187
+     193 199 201 202 205 206 208 209 210 214 218 219 220 233 234 235 236 237
+     238 239 241 242 244 247 250 253 252 256 257 259 258 260 261 263 265 268
+     269 279 280 281 298 302 303 304 305 306 307 310 311 316 317 318 320 332
+     342 344 346 354 355 356 358 359 360 361 362 363 365 366 367 369 370 371
+     372 373 374 387 389 404 409 410 411 413 416 418 419 420 433 434 435 439
+     440 441 444 452 453 454 455 458 462 464 465 466 468 470 473 477 478 480
+     481 482 483 486 489 490 491 492 493 494 496 498 501 503 505 506 507 508
+     509 510 511 512 531 532 533 534 535 536 538 543 544 553 554 555 559 560
+     561 562 563 565 571 572 573 574 575 579 580 581 583 587 593 594 595 596
+     599 600 601 602 603 604 605 606 607 608 609 610 617 618 620 621 623 624
+     625 626 628 629 631 633 634 636 638 640 641 643 644 645 646 647 650 652
+     653 654 655 656 657 661 663 665 669 670 671 672 673 674 675 677 679 680
+     692 694 695 697 698 699 700 701 702 703 706 707 708 709 710 711 712 713
+     714 715 716 717 718 720 722 723 724 726 729 730 733 734 735 740 744 746
+     748 749 750 752 753 756 757 755 758 760 761 762 766 780 782 785 787 789
+     794 797 798 799 802 805 807 808 809 810 811 812 814 815 816 821 823 824
+     825 832 833 836 837 839 840 841 842 844 845 848 850 851 852 853 855 856
+     857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873 874
+     875 877 878 879 880 881 882 883 884 885 886 887 888 895 900 902 904 905
+     906 907 909 910 940 941 942 943 950 951 952 954 955 956 958 959 961 962
+     964 965 967 968 970 971 972 973 974 975 976 980 982 983 984 985 986 987
+     988 989 991 993 994 996 997 999 1001 1009 1010 1011 1012 1016 1018 1026
+     1027 1029 1030 1031 1032 1033 1034 1035 1036 1037 1038 1040 1047 1046
+     1050 1051 1053 1064 1065 1067 1069 1071 1072 1073 1074 1078 1079 1081
+     1082 1086 1088 1091 1095 1096 1098 1100 1103 1104 1105 1122 1123 1139
+     1140 1141 1143 1145 1146 1147 1150 1151 1153 1154 1158 1159 1160 1161
+     1162 1163 1164 1168 1170 1175 1176 1177 1182 1184 1185 1186 1187 1188
+     1190 1191 1192 1194 1195 1197 1200 1202 1205 1207 1208 1212 1213 1214
+     1215 1217 1218 1219 1220 1221 1222 1223 1224 1225 1226 1228 1229 1230
+     1232 1233 1234 1237 1238 1242 1245 1246 1247 1248 1249 1250 1251 1252
+     1256 1257 1259 1260 1261 1263 1264 1265 1266 1267 1268 1302 1303 1306
+     1307 1309 1310 1315 1316 1318 1321 1322 1324 1327 1328 1332 1333 1334
+     1335 1338 1339 1340 1341 1342 1343 1344 1345 1346 1347 1350 1351 1352
+     1358 1361 1364 1368 1373 1378 1381 1384 1386 1387 1388 1389 1390 1391
+     1392 1395 1396 1397 1400 1403 1404 1405 1406 1407 1409 1410 1411 1412
+     1415 1416 1418 1420 1422 1424 1425 1426 1430 1431 1433 1436 1438 1441
+     1443 1444 1446 1447 1453 1459 1461 1462 1464 1465 1470 1471 1472 1473
+     1474 1475 1477 1479 1481 1483 1491 1494 1496 1498 1500 1501 1505 1522
+     1525 1526 1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537 1538
+     1540 1546 1551 1553 1554 1555 1556 1557 1558 1559 1560 1561 1562 1563
+     1565 1568 1573 1575 1579 1581 1583 1585 1587 1588 1590 1591 1594 1596
+     1598 1599 1601 1603 1606 1609 1612 1615 1617 1620 1623 1626 1629 1634
+     1637 1638 1639 1642 1643 1646 1649 1652 1653 1654 1657 1658 1659 1661
+     1662 1663 1664 1665 1666 1668 1669 1670 1671 1672 1673 1679 1680 1682
+     1684 1685 1686 1687 1689 1692 1693 1694 1699 1703 1704 1705 1707 1708
+     1709 1710 1712 1721 1725 1726 1729 1730 1731 1732 1735 1738 1740)))
 
 (define vectorcraft-git-crates
   (git-crate-selection
@@ -2539,19 +2636,19 @@
      ("craft-web-api" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "crates/web-api")
      ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "crates/win32")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "crates/window")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "crates/xml")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/epaint_default_fonts")
      ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/hayro-cmap")
      ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/hayro-interpret")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/hayro-jbig2")
@@ -2559,61 +2656,61 @@
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/hayro-syntax")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/krilla")
      ("linesweeper" "0.5.0" "git+https://github.com/storytold/craft-libs?rev=052344f6f86bbcbf44d97259a5720bf7049b2637#052344f6f86bbcbf44d97259a5720bf7049b2637" 2 "vendor/linesweeper")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 44 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 32 "crates/egui_system_font_provider"))))
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=8358d9ab9e0313462ffdb5bdc6980014c65d2a10#8358d9ab9e0313462ffdb5bdc6980014c65d2a10" 31 "crates/egui_system_font_provider"))))
 
 (define designcraft-cargo-inputs
   (crate-selection
    %crates
    '(5 8 13 15 18 21 24 27 30 34 36 37 38 41 42 43 44 46 52 54 55 63 66 68 72
-     73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 102 103 108 109 111
-     116 114 115 118 119 117 121 122 123 129 130 133 134 135 150 151 154 157
-     159 162 164 165 167 168 173 175 176 177 185 186 190 201 203 204 205 209
-     214 228 229 230 231 232 233 234 236 237 239 242 245 248 247 254 253 255
-     256 258 261 263 264 274 275 276 293 296 297 298 299 300 301 304 305 310
-     311 326 336 338 340 341 348 349 350 354 355 356 357 359 360 361 368 398
-     405 407 410 412 413 414 427 428 429 432 433 434 437 443 445 447 449 450
-     457 459 460 461 463 465 466 467 471 472 473 474 475 476 477 480 481 482
-     483 485 486 487 488 492 495 497 499 500 501 502 503 504 525 526 527 528
-     529 530 533 539 546 548 550 554 555 556 557 558 560 566 567 568 569 570
-     574 575 576 578 582 585 587 588 590 591 596 597 598 599 600 601 602 603
-     604 605 612 613 620 622 623 625 626 628 630 632 633 635 637 638 640 641
-     647 649 650 651 653 654 658 662 670 671 672 675 676 677 690 691 693 694
-     695 696 697 699 716 719 720 722 723 726 729 731 736 740 742 743 747 750
-     749 752 754 755 756 760 776 779 782 783 787 788 790 791 794 797 799 800
-     801 802 803 804 806 807 808 813 815 817 823 829 834 836 837 840 842 843
-     844 845 849 851 854 856 857 858 860 864 865 866 869 870 872 873 874 875
-     876 877 878 879 880 887 890 893 894 897 898 900 901 902 903 904 932 933
-     934 943 944 945 947 948 949 951 952 954 955 957 958 960 961 962 963 964
-     965 966 967 975 976 977 979 980 981 982 984 986 987 989 990 992 994 1002
-     1003 1004 1005 1006 1009 1011 1019 1020 1021 1022 1023 1024 1025 1026
-     1027 1028 1029 1030 1031 1033 1040 1039 1043 1044 1046 1057 1058 1060
-     1062 1064 1065 1066 1067 1071 1072 1074 1079 1081 1084 1088 1089 1092
-     1093 1096 1097 1098 1109 1110 1112 1128 1129 1130 1132 1133 1136 1139
-     1140 1142 1143 1147 1148 1149 1150 1152 1153 1157 1159 1164 1165 1166
-     1173 1174 1175 1176 1177 1179 1180 1181 1183 1184 1186 1189 1191 1194
-     1195 1196 1197 1202 1203 1204 1206 1207 1208 1209 1210 1211 1212 1213
-     1214 1215 1217 1218 1219 1221 1222 1223 1226 1227 1231 1233 1234 1235
-     1236 1237 1239 1240 1244 1245 1247 1249 1251 1252 1253 1254 1256 1290
-     1291 1293 1294 1296 1297 1302 1303 1308 1309 1314 1315 1319 1320 1321
-     1322 1325 1326 1327 1328 1329 1330 1331 1332 1333 1335 1337 1338 1339
-     1346 1348 1351 1355 1360 1365 1367 1370 1372 1373 1374 1375 1376 1377
-     1378 1381 1382 1383 1386 1389 1391 1392 1393 1395 1396 1397 1398 1401
-     1404 1406 1408 1409 1410 1411 1415 1416 1418 1421 1423 1427 1428 1429
-     1431 1432 1439 1442 1444 1447 1448 1451 1456 1457 1458 1459 1460 1461
-     1463 1465 1467 1469 1471 1472 1473 1512 1513 1514 1515 1516 1517 1518
-     1519 1520 1521 1523 1524 1526 1528 1532 1539 1541 1542 1543 1544 1545
-     1546 1547 1548 1549 1554 1558 1560 1563 1565 1566 1567 1569 1572 1573
-     1576 1578 1580 1581 1583 1585 1588 1591 1594 1597 1599 1602 1605 1608
-     1611 1616 1618 1619 1620 1624 1627 1630 1633 1634 1638 1639 1640 1642
-     1643 1644 1647 1649 1650 1651 1652 1653 1654 1657 1662 1664 1666 1667
-     1668 1671 1674 1675 1676 1681 1685 1686 1687 1689 1690 1691 1693 1695
-     1697 1702 1707 1708 1710 1712 1713 1715 1716 1719 1722 1724)))
+     73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 103 105 111 112 114
+     119 117 118 122 123 120 125 126 127 133 134 137 138 139 154 155 158 161
+     163 166 168 169 171 172 177 179 180 181 189 190 194 206 208 209 210 214
+     219 233 234 235 236 237 238 239 241 242 244 247 250 253 252 259 258 260
+     261 263 266 268 269 279 280 281 298 302 303 304 305 306 307 310 311 316
+     317 332 342 344 346 347 354 355 356 360 361 362 363 365 366 367 374 404
+     411 413 416 418 419 420 433 434 435 439 440 441 444 450 452 453 454 455
+     462 464 465 466 468 470 472 473 477 478 479 480 481 482 483 486 487 488
+     489 491 492 493 494 498 501 503 505 506 507 508 509 510 531 532 533 534
+     535 536 538 544 551 553 555 559 560 561 562 563 565 571 572 573 574 575
+     579 580 581 583 587 590 592 593 595 596 601 602 603 604 605 606 607 608
+     609 610 617 618 623 625 626 628 629 631 633 635 636 638 640 641 643 644
+     650 652 653 654 656 657 661 665 673 674 675 678 679 680 694 695 697 698
+     699 700 701 703 720 723 724 726 727 730 733 735 740 744 746 748 753 756
+     755 758 760 761 762 766 782 785 788 789 794 796 798 799 802 805 807 808
+     809 810 811 812 814 815 816 821 823 825 831 837 842 844 845 848 850 851
+     852 853 857 859 862 864 865 866 868 872 873 874 877 878 880 881 882 883
+     884 885 886 887 888 895 898 901 902 905 906 908 909 910 911 912 940 941
+     942 950 951 952 954 955 956 958 959 961 962 964 965 967 968 969 970 971
+     972 973 974 982 983 984 986 987 988 989 991 993 994 996 997 999 1001 1009
+     1010 1011 1012 1013 1016 1018 1026 1027 1028 1029 1030 1031 1032 1033
+     1034 1035 1036 1037 1038 1040 1047 1046 1050 1051 1053 1064 1065 1067
+     1069 1071 1072 1073 1074 1078 1079 1081 1086 1088 1091 1095 1096 1099
+     1100 1103 1104 1105 1121 1122 1123 1139 1140 1141 1143 1144 1147 1150
+     1151 1153 1154 1158 1159 1160 1161 1163 1164 1168 1170 1175 1176 1177
+     1184 1185 1186 1187 1188 1190 1191 1192 1194 1195 1197 1200 1202 1205
+     1206 1207 1208 1213 1214 1215 1217 1218 1219 1220 1221 1222 1223 1224
+     1225 1226 1228 1229 1230 1232 1233 1234 1237 1238 1242 1245 1246 1247
+     1248 1249 1251 1252 1256 1257 1259 1261 1263 1264 1265 1266 1268 1302
+     1303 1306 1307 1309 1310 1315 1316 1321 1322 1327 1328 1332 1333 1334
+     1335 1338 1339 1340 1341 1342 1343 1344 1345 1346 1348 1350 1351 1352
+     1359 1361 1364 1368 1373 1378 1381 1384 1386 1387 1388 1389 1390 1391
+     1392 1395 1396 1397 1400 1403 1405 1406 1407 1409 1410 1411 1412 1415
+     1418 1420 1422 1424 1425 1426 1430 1431 1433 1436 1438 1442 1443 1444
+     1446 1447 1454 1457 1459 1461 1462 1465 1470 1471 1472 1473 1474 1475
+     1477 1479 1481 1483 1485 1486 1487 1526 1527 1528 1529 1530 1531 1532
+     1533 1534 1535 1537 1538 1540 1542 1546 1553 1555 1556 1557 1558 1559
+     1560 1561 1562 1563 1568 1573 1575 1579 1581 1583 1585 1587 1590 1591
+     1594 1596 1598 1599 1601 1603 1606 1609 1612 1615 1617 1620 1623 1626
+     1629 1634 1637 1638 1639 1643 1646 1649 1652 1653 1657 1658 1659 1661
+     1662 1663 1666 1668 1669 1670 1671 1672 1673 1676 1681 1682 1684 1685
+     1686 1689 1692 1693 1694 1699 1703 1704 1705 1707 1708 1709 1711 1713
+     1715 1720 1725 1726 1728 1729 1730 1731 1732 1735 1738 1740)))
 
 (define designcraft-git-crates
   (git-crate-selection
@@ -2659,96 +2756,96 @@
      ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/ui")
      ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/update")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/window")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
      ("craft-wordmodel" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/wordmodel")
      ("craft-xlsx" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/xlsx")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint_default_fonts")
      ("hayro" "0.7.1" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro")
      ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro-cmap")
      ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro-interpret")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro-jbig2")
      ("hayro-postscript" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro-postscript")
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/hayro-syntax")
-     ("indd" "0.1.0" "git+https://github.com/storytold/indd-utils?rev=7f3060e5bce78d21ea70e0d5eacb96edce15dfbe#7f3060e5bce78d21ea70e0d5eacb96edce15dfbe" 37 ".")
+     ("indd" "0.1.0" "git+https://github.com/storytold/indd-utils?rev=7f3060e5bce78d21ea70e0d5eacb96edce15dfbe#7f3060e5bce78d21ea70e0d5eacb96edce15dfbe" 36 ".")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/krilla")
      ("linesweeper" "0.5.0" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/linesweeper")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
      ("vello_common" "0.0.8" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/vello_common")
      ("vello_cpu" "0.0.8" "git+https://github.com/storytold/craft-libs?rev=33be35625e252cc4f06aa375b3b428521faea37d#33be35625e252cc4f06aa375b3b428521faea37d" 8 "vendor/vello_cpu")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 44 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_system_font_provider"))))
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_system_font_provider"))))
 
 (define pdfcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 33 36 37 40 41 42 43 44 46 51 52 54 55 57 59 63
-     68 72 73 74 76 79 80 82 84 85 86 87 89 90 91 94 95 96 97 98 102 103 106
-     108 109 111 113 114 115 119 117 121 122 123 128 129 130 132 133 134 135
-     137 139 141 143 145 147 149 150 151 152 153 154 157 160 162 164 165 167
-     168 172 173 174 176 177 183 189 191 196 200 201 203 204 205 208 209 214
-     215 228 229 230 231 232 233 234 236 237 241 245 248 246 252 254 253 255
-     256 258 260 263 264 269 274 275 276 292 296 297 298 299 300 301 303 304
-     305 306 310 311 313 314 323 326 336 337 338 339 345 349 350 352 353 354
-     355 356 357 359 360 361 363 364 365 366 367 368 373 374 376 378 382 384
-     397 400 403 404 405 407 410 412 413 414 415 423 425 426 428 429 432 433
-     434 437 444 445 447 449 450 452 454 457 458 460 461 463 464 465 467 471
-     472 473 474 475 476 477 478 484 485 486 487 489 490 492 495 496 497 499
-     500 501 502 503 504 505 506 525 526 528 529 530 533 538 539 546 548 549
-     550 554 555 556 557 558 560 562 566 567 568 569 570 573 574 575 576 578
-     582 588 590 591 595 596 597 598 599 600 601 602 603 604 605 612 613 615
-     618 620 621 622 623 625 626 628 630 631 633 635 637 638 640 641 642 643
-     644 647 649 650 651 652 654 658 661 664 666 667 668 669 670 674 676 677
-     690 691 693 694 695 696 697 699 715 716 719 720 722 725 726 731 734 740
-     742 743 744 745 746 747 750 751 749 752 753 755 756 760 774 776 777 779
-     781 783 787 789 790 791 794 797 799 800 801 802 803 804 806 807 808 813
-     815 816 817 826 829 831 834 835 836 837 838 840 841 843 844 845 847 848
-     849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865 866
-     867 869 870 871 872 873 874 875 876 877 878 879 880 885 887 889 894 896
-     897 899 901 902 925 927 928 932 933 934 936 941 942 944 945 946 947 948
-     949 951 952 954 955 957 958 960 961 962 963 964 965 966 967 968 969 971
-     974 975 976 977 978 979 980 981 982 984 986 987 989 990 991 994 997 999
-     1002 1003 1004 1005 1009 1011 1019 1020 1022 1023 1024 1025 1026 1027
-     1028 1029 1030 1031 1033 1040 1039 1043 1044 1046 1047 1057 1058 1060
-     1062 1063 1064 1065 1066 1067 1071 1072 1073 1075 1079 1081 1084 1087
-     1088 1089 1091 1093 1095 1096 1097 1098 1099 1107 1110 1112 1113 1116
-     1117 1118 1119 1120 1121 1122 1123 1124 1125 1126 1128 1129 1130 1132
-     1134 1135 1136 1137 1139 1140 1142 1143 1147 1148 1149 1151 1152 1153
-     1157 1158 1164 1165 1168 1173 1174 1175 1176 1177 1179 1180 1181 1183
-     1184 1186 1188 1191 1192 1194 1195 1196 1197 1198 1201 1202 1203 1204
-     1205 1206 1207 1208 1209 1210 1211 1212 1213 1214 1215 1217 1218 1219
-     1221 1222 1223 1226 1227 1228 1229 1233 1234 1235 1236 1237 1239 1240
-     1241 1243 1244 1245 1247 1249 1251 1252 1254 1255 1257 1290 1291 1292
-     1294 1296 1297 1302 1303 1305 1306 1307 1308 1309 1311 1314 1315 1317
-     1319 1320 1321 1322 1324 1326 1327 1328 1329 1330 1331 1332 1333 1334
-     1337 1338 1339 1342 1348 1351 1354 1359 1364 1366 1369 1372 1373 1374
-     1375 1376 1377 1378 1381 1382 1386 1389 1390 1391 1392 1393 1395 1396
-     1398 1400 1402 1403 1406 1409 1411 1415 1416 1418 1421 1424 1426 1428
-     1429 1431 1432 1436 1442 1444 1447 1448 1450 1451 1456 1457 1458 1459
-     1460 1461 1463 1465 1467 1469 1512 1513 1514 1515 1516 1517 1518 1519
-     1520 1521 1522 1523 1524 1526 1527 1531 1536 1539 1540 1541 1542 1543
-     1544 1545 1546 1547 1548 1549 1551 1554 1558 1560 1563 1565 1566 1567
-     1569 1572 1573 1576 1578 1580 1581 1583 1585 1588 1591 1594 1597 1599
-     1602 1605 1608 1611 1616 1618 1619 1620 1623 1624 1627 1629 1633 1634
-     1638 1639 1640 1642 1643 1644 1645 1646 1647 1649 1650 1651 1652 1653
-     1660 1661 1664 1666 1667 1668 1671 1673 1675 1676 1678 1682 1686 1687
-     1688 1690 1691 1692 1694 1703 1707 1708 1712 1713 1715 1716 1718 1721
-     1724)))
+     68 72 73 74 76 79 80 82 84 85 87 88 90 91 92 95 96 97 98 99 103 105 109
+     111 112 114 116 117 118 123 120 125 126 127 132 133 134 136 137 138 139
+     141 143 145 147 149 151 153 154 155 156 157 158 161 164 166 168 169 171
+     172 176 177 178 180 181 187 193 196 201 205 206 208 209 210 213 214 219
+     220 233 234 235 236 237 238 239 241 242 246 250 253 251 257 259 258 260
+     261 263 265 268 269 274 279 280 281 297 302 303 304 305 306 307 309 310
+     311 312 316 317 319 320 329 332 342 343 344 345 351 355 356 358 359 360
+     361 362 363 365 366 367 369 370 371 372 373 374 379 380 382 384 388 390
+     403 406 409 410 411 413 416 418 419 420 421 429 431 432 434 435 439 440
+     441 444 451 452 453 454 455 457 459 462 463 465 466 468 469 470 473 477
+     478 479 480 481 482 483 484 490 491 492 493 495 496 498 501 502 503 505
+     506 507 508 509 510 511 512 531 532 534 535 536 538 543 544 551 553 554
+     555 559 560 561 562 563 565 567 571 572 573 574 575 578 579 580 581 583
+     587 593 595 596 600 601 602 603 604 605 606 607 608 609 610 617 618 620
+     621 623 624 625 626 628 629 631 633 634 636 638 640 641 643 644 645 646
+     647 650 652 653 654 655 657 661 664 667 669 670 671 672 673 677 679 680
+     694 695 697 698 699 700 701 703 719 720 723 724 726 729 730 735 738 744
+     746 748 749 750 752 753 756 757 755 758 759 761 762 766 780 782 783 785
+     787 789 794 797 798 799 802 805 807 808 809 810 811 812 814 815 816 821
+     823 824 825 834 837 839 842 843 844 845 846 848 849 851 852 853 855 856
+     857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873 874
+     875 877 878 879 880 881 882 883 884 885 886 887 888 893 895 897 902 904
+     905 907 909 910 933 935 936 940 941 942 943 948 949 951 952 953 954 955
+     956 958 959 961 962 964 965 967 968 969 970 971 972 973 974 975 976 978
+     981 982 983 984 985 986 987 988 989 991 993 994 996 997 998 1001 1004
+     1006 1009 1010 1011 1012 1016 1018 1026 1027 1029 1030 1031 1032 1033
+     1034 1035 1036 1037 1038 1040 1047 1046 1050 1051 1053 1054 1064 1065
+     1067 1069 1070 1071 1072 1073 1074 1078 1079 1080 1082 1086 1088 1091
+     1094 1095 1096 1098 1100 1102 1103 1104 1105 1106 1119 1122 1123 1124
+     1127 1128 1129 1130 1131 1132 1133 1134 1135 1136 1137 1139 1140 1141
+     1143 1145 1146 1147 1148 1150 1151 1153 1154 1158 1159 1160 1162 1163
+     1164 1168 1169 1175 1176 1179 1184 1185 1186 1187 1188 1190 1191 1192
+     1194 1195 1197 1199 1202 1203 1205 1206 1207 1208 1209 1212 1213 1214
+     1215 1216 1217 1218 1219 1220 1221 1222 1223 1224 1225 1226 1228 1229
+     1230 1232 1233 1234 1237 1238 1239 1240 1245 1246 1247 1248 1249 1251
+     1252 1253 1255 1256 1257 1259 1261 1263 1264 1266 1267 1269 1302 1303
+     1305 1307 1309 1310 1315 1316 1318 1319 1320 1321 1322 1324 1327 1328
+     1330 1332 1333 1334 1335 1337 1339 1340 1341 1342 1343 1344 1345 1346
+     1347 1350 1351 1352 1355 1361 1364 1367 1372 1377 1380 1383 1386 1387
+     1388 1389 1390 1391 1392 1395 1396 1400 1403 1404 1405 1406 1407 1409
+     1410 1412 1414 1416 1417 1420 1424 1426 1430 1431 1433 1436 1439 1441
+     1443 1444 1446 1447 1451 1457 1459 1461 1462 1464 1465 1470 1471 1472
+     1473 1474 1475 1477 1479 1481 1483 1526 1527 1528 1529 1530 1531 1532
+     1533 1534 1535 1536 1537 1538 1540 1541 1545 1550 1553 1554 1555 1556
+     1557 1558 1559 1560 1561 1562 1563 1565 1568 1573 1575 1579 1581 1583
+     1585 1587 1590 1591 1594 1596 1598 1599 1601 1603 1606 1609 1612 1615
+     1617 1620 1623 1626 1629 1634 1637 1638 1639 1642 1643 1646 1648 1652
+     1653 1657 1658 1659 1661 1662 1663 1664 1665 1666 1668 1669 1670 1671
+     1672 1679 1680 1682 1684 1685 1686 1689 1691 1693 1694 1696 1700 1704
+     1705 1706 1708 1709 1710 1712 1721 1725 1726 1729 1730 1731 1732 1734
+     1737 1740)))
 
 (define pdfcraft-git-crates
   (git-crate-selection
@@ -2828,23 +2925,23 @@
      ("craft-web-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/web-host")
      ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/win32")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/window")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
      ("craft-wordmodel" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/wordmodel")
      ("craft-xfa" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/xfa")
      ("craft-xfdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/xfdf")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/epaint_default_fonts")
      ("hayro" "0.7.1" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/hayro")
      ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/hayro-cmap")
      ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/hayro-interpret")
@@ -2852,66 +2949,66 @@
      ("hayro-postscript" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/hayro-postscript")
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/hayro-syntax")
      ("linesweeper" "0.5.0" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/linesweeper")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=0dfcec0eb62fda5904137a63a6dd0c3d83295f45#0dfcec0eb62fda5904137a63a6dd0c3d83295f45" 39 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=5f80b9baf6b58937c401656634e42d33f00ddf49#5f80b9baf6b58937c401656634e42d33f00ddf49" 42 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 44 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 34 "crates/egui_system_font_provider")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=0dfcec0eb62fda5904137a63a6dd0c3d83295f45#0dfcec0eb62fda5904137a63a6dd0c3d83295f45" 38 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=5f80b9baf6b58937c401656634e42d33f00ddf49#5f80b9baf6b58937c401656634e42d33f00ddf49" 41 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284445ea19c35f746d96fc0b75468b3f560" 33 "crates/egui_system_font_provider")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585552d872ec94734daf064f96a0a25c41e" 16 "vendor/krilla"))))
 
 (define wordcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 33 36 37 41 42 43 44 46 51 52 54 55 57 59 63 66
-     68 72 73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 102 103 108
-     109 111 113 114 115 119 117 121 122 123 129 130 133 134 135 150 151 154
-     156 157 159 162 164 165 167 168 172 173 175 176 177 183 192 196 197 200
-     201 203 204 205 208 209 214 215 228 229 230 231 232 233 234 236 237 239
-     241 245 248 246 252 254 253 255 256 258 263 264 274 275 276 292 296 297
-     298 299 300 301 304 305 309 311 312 314 326 336 338 340 341 348 349 350
-     352 353 354 355 356 357 359 360 361 363 364 365 366 367 368 381 383 398
-     403 404 405 407 410 412 413 414 426 428 429 432 433 434 437 445 447 449
-     450 453 457 458 460 461 463 465 467 471 472 473 474 475 476 477 480 484
-     485 486 487 488 490 492 495 497 499 500 501 502 503 504 505 506 525 526
-     527 528 529 530 533 538 539 548 549 550 554 555 556 557 558 560 566 567
-     568 569 570 574 575 576 578 582 588 590 591 595 596 597 598 599 600 601
-     602 603 604 605 612 613 615 618 620 621 622 623 625 626 628 630 632 633
-     635 637 638 640 641 644 647 649 650 651 653 654 658 661 666 667 668 669
-     670 671 672 674 676 677 690 691 693 694 695 696 698 699 716 719 720 722
-     726 729 731 736 740 742 743 744 745 746 747 750 751 749 752 753 755 756
-     760 774 776 778 779 781 783 787 789 790 791 794 797 799 800 801 802 803
-     804 806 807 808 813 815 816 817 829 834 836 837 840 842 843 844 845 847
-     848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865
-     866 867 869 870 871 872 873 874 875 876 877 878 879 880 887 893 894 896
-     897 898 899 901 902 932 933 934 936 943 944 945 947 948 949 951 952 954
-     955 957 958 960 961 963 964 965 966 967 968 969 973 975 976 977 978 979
-     980 981 982 984 986 987 989 990 992 994 1002 1003 1004 1005 1009 1011
-     1019 1020 1022 1023 1024 1025 1026 1027 1028 1029 1030 1031 1033 1040
-     1039 1043 1044 1046 1057 1058 1060 1062 1064 1065 1066 1067 1069 1071
-     1072 1073 1075 1079 1081 1084 1088 1089 1093 1096 1097 1098 1112 1128
-     1129 1130 1132 1134 1135 1136 1139 1140 1142 1143 1147 1148 1149 1151
-     1152 1153 1157 1159 1164 1165 1166 1173 1174 1175 1176 1177 1179 1180
-     1181 1183 1184 1186 1190 1191 1194 1195 1196 1197 1201 1202 1203 1204
-     1206 1207 1208 1209 1210 1211 1212 1213 1214 1215 1217 1218 1219 1221
-     1222 1223 1225 1226 1227 1229 1233 1234 1235 1236 1237 1239 1240 1244
-     1245 1247 1249 1251 1252 1253 1254 1257 1290 1291 1292 1294 1296 1297
-     1302 1303 1305 1308 1309 1311 1314 1315 1319 1320 1321 1322 1325 1326
-     1327 1328 1329 1330 1331 1332 1333 1334 1337 1338 1339 1343 1348 1351
-     1355 1361 1364 1368 1371 1372 1373 1374 1375 1376 1377 1378 1381 1382
-     1386 1389 1390 1391 1392 1393 1395 1396 1398 1400 1402 1404 1406 1408
-     1409 1411 1415 1416 1418 1421 1423 1428 1429 1431 1432 1437 1444 1447
-     1448 1450 1451 1456 1457 1458 1459 1460 1461 1463 1465 1467 1469 1512
-     1513 1514 1515 1516 1517 1518 1520 1521 1522 1523 1524 1526 1529 1532
-     1536 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549 1551 1554 1558
-     1560 1563 1565 1566 1567 1569 1572 1573 1576 1578 1580 1581 1583 1585
-     1588 1591 1594 1597 1599 1602 1605 1608 1611 1616 1618 1619 1620 1623
-     1624 1627 1630 1632 1633 1634 1636 1638 1639 1640 1642 1643 1644 1645
-     1646 1647 1649 1650 1651 1652 1654 1660 1662 1664 1666 1667 1668 1671
-     1673 1675 1676 1679 1683 1686 1687 1689 1690 1691 1693 1695 1697 1701
-     1707 1708 1710 1712 1713 1715 1716 1718 1721 1724)))
+     68 72 73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 103 105 111
+     112 114 116 117 118 123 120 125 126 127 133 134 137 138 139 154 155 158
+     160 161 163 166 168 169 171 172 176 177 179 180 181 187 197 201 202 205
+     206 208 209 210 213 214 219 220 233 234 235 236 237 238 239 241 242 244
+     246 250 253 251 257 259 258 260 261 263 268 269 279 280 281 297 302 303
+     304 305 306 307 310 311 315 317 318 320 332 342 344 346 347 354 355 356
+     358 359 360 361 362 363 365 366 367 369 370 371 372 373 374 387 389 404
+     409 410 411 413 416 418 419 420 432 434 435 439 440 441 444 452 453 454
+     455 458 462 463 465 466 468 470 473 477 478 479 480 481 482 483 486 490
+     491 492 493 494 496 498 501 503 505 506 507 508 509 510 511 512 531 532
+     533 534 535 536 538 543 544 553 554 555 559 560 561 562 563 565 571 572
+     573 574 575 579 580 581 583 587 593 595 596 600 601 602 603 604 605 606
+     607 608 609 610 617 618 620 621 623 624 625 626 628 629 631 633 635 636
+     638 640 641 643 644 647 650 652 653 654 656 657 661 664 669 670 671 672
+     673 674 675 677 679 680 694 695 697 698 699 700 702 703 720 723 724 726
+     730 733 735 740 744 746 748 749 750 752 753 756 757 755 758 759 761 762
+     766 780 782 784 785 787 789 794 797 798 799 802 805 807 808 809 810 811
+     812 814 815 816 821 823 824 825 837 842 844 845 848 850 851 852 853 855
+     856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873
+     874 875 877 878 879 880 881 882 883 884 885 886 887 888 895 901 902 904
+     905 906 907 909 910 940 941 942 943 950 951 952 954 955 956 958 959 961
+     962 964 965 967 968 970 971 972 973 974 975 976 980 982 983 984 985 986
+     987 988 989 991 993 994 996 997 999 1001 1009 1010 1011 1012 1016 1018
+     1026 1027 1029 1030 1031 1032 1033 1034 1035 1036 1037 1038 1040 1047
+     1046 1050 1051 1053 1064 1065 1067 1069 1071 1072 1073 1074 1076 1078
+     1079 1080 1082 1086 1088 1091 1095 1096 1100 1103 1104 1105 1123 1139
+     1140 1141 1143 1145 1146 1147 1150 1151 1153 1154 1158 1159 1160 1162
+     1163 1164 1168 1170 1175 1176 1177 1184 1185 1186 1187 1188 1190 1191
+     1192 1194 1195 1197 1201 1202 1205 1206 1207 1208 1212 1213 1214 1215
+     1217 1218 1219 1220 1221 1222 1223 1224 1225 1226 1228 1229 1230 1232
+     1233 1234 1236 1237 1238 1240 1245 1246 1247 1248 1249 1251 1252 1256
+     1257 1259 1261 1263 1264 1265 1266 1269 1302 1303 1305 1307 1309 1310
+     1315 1316 1318 1321 1322 1324 1327 1328 1332 1333 1334 1335 1338 1339
+     1340 1341 1342 1343 1344 1345 1346 1347 1350 1351 1352 1356 1361 1364
+     1368 1374 1377 1382 1385 1386 1387 1388 1389 1390 1391 1392 1395 1396
+     1400 1403 1404 1405 1406 1407 1409 1410 1412 1414 1416 1418 1420 1422
+     1424 1426 1430 1431 1433 1436 1438 1443 1444 1446 1447 1452 1459 1461
+     1462 1464 1465 1470 1471 1472 1473 1474 1475 1477 1479 1481 1483 1526
+     1527 1528 1529 1530 1531 1532 1534 1535 1536 1537 1538 1540 1543 1546
+     1550 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1565 1568 1573
+     1575 1579 1581 1583 1585 1587 1590 1591 1594 1596 1598 1599 1601 1603
+     1606 1609 1612 1615 1617 1620 1623 1626 1629 1634 1637 1638 1639 1642
+     1643 1646 1649 1651 1652 1653 1655 1657 1658 1659 1661 1662 1663 1664
+     1665 1666 1668 1669 1670 1671 1673 1679 1681 1682 1684 1685 1686 1689
+     1691 1693 1694 1697 1701 1704 1705 1707 1708 1709 1711 1713 1715 1719
+     1725 1726 1728 1729 1730 1731 1732 1734 1737 1740)))
 
 (define wordcraft-git-crates
   (git-crate-selection
@@ -2999,24 +3096,24 @@
      ("craft-web-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/web-host")
      ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/win32")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/window")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
      ("craft-wordmodel" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/wordmodel")
      ("craft-xls" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/xls")
      ("craft-xlsx" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/xlsx")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/epaint_default_fonts")
-     ("harfbuzz-subset-sys" "0.1.0+harfbuzz-15.0.0" "git+https://github.com/storytold/harfbuzz.git?rev=f32ed1e548eaa8852bff47e49a90629a013a2faa#f32ed1e548eaa8852bff47e49a90629a013a2faa" 36 "rust/harfbuzz-subset-sys")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/epaint_default_fonts")
+     ("harfbuzz-subset-sys" "0.1.0+harfbuzz-15.0.0" "git+https://github.com/storytold/harfbuzz.git?rev=f32ed1e548eaa8852bff47e49a90629a013a2faa#f32ed1e548eaa8852bff47e49a90629a013a2faa" 35 "rust/harfbuzz-subset-sys")
      ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/hayro-cmap")
      ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/hayro-interpret")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/hayro-jbig2")
@@ -3024,61 +3121,61 @@
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/hayro-syntax")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/krilla")
      ("linesweeper" "0.5.0" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/linesweeper")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=3fd7ae64762f82a73b78bd24f453f82c4291067d#3fd7ae64762f82a73b78bd24f453f82c4291067d" 40 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 44 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 29 "crates/egui_system_font_provider")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=3fd7ae64762f82a73b78bd24f453f82c4291067d#3fd7ae64762f82a73b78bd24f453f82c4291067d" 39 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0ea65059e37de680f11ebbd177bf7d4ff" 28 "crates/egui_system_font_provider")
      ("hayro" "0.7.1" "git+https://github.com/storytold/craft-libs?rev=ad10c35ae545f0fb816364381a1a8154012b2359#ad10c35ae545f0fb816364381a1a8154012b2359" 18 "vendor/hayro"))))
 
 (define gridcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 33 36 37 46 52 54 55 57 59 63 68 72 73 74 76 79
-     80 81 84 85 86 88 89 90 91 94 95 96 97 98 102 103 108 109 111 113 116 114
-     118 119 122 123 128 129 130 133 134 135 162 164 165 167 168 172 173 175
-     176 177 192 196 200 201 203 204 205 209 214 215 227 229 230 231 232 233
-     234 236 239 241 245 248 247 251 252 254 253 255 256 258 260 263 264 274
-     275 276 292 296 297 298 299 300 301 304 305 310 311 326 336 338 340 348
-     349 350 352 353 354 355 356 357 359 360 361 363 364 365 366 367 368 398
-     403 404 405 407 410 412 413 414 426 428 429 432 433 434 441 445 447 449
-     450 457 458 460 461 463 465 467 471 472 473 474 475 476 479 485 486 487
-     488 492 495 497 499 500 501 502 503 504 505 506 525 526 527 528 529 530
-     538 539 548 549 550 554 555 556 557 558 560 566 567 568 569 570 574 575
-     576 578 588 590 591 596 597 598 599 600 601 602 603 604 612 613 615 618
-     620 621 622 623 625 626 628 630 632 633 635 637 638 640 641 644 647 649
-     650 654 658 661 666 670 671 672 674 676 677 690 691 693 694 695 696 699
-     716 719 720 722 726 727 729 735 740 742 743 744 745 746 747 748 750 751
-     749 752 753 755 756 760 776 779 781 783 787 789 790 791 794 797 799 802
-     803 804 806 807 808 813 815 816 817 829 834 836 837 840 842 843 844 845
-     847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864
-     865 866 867 869 870 871 872 873 874 875 876 877 878 879 880 887 892 894
-     896 897 899 901 902 932 933 934 944 945 947 948 949 950 952 953 955 956
-     958 959 961 963 964 965 966 967 968 969 975 976 977 979 980 981 982 984
-     986 987 989 990 992 994 1002 1003 1004 1005 1009 1019 1023 1024 1025 1026
-     1027 1028 1029 1030 1031 1035 1033 1040 1039 1043 1046 1048 1049 1050
-     1051 1052 1057 1058 1060 1062 1065 1066 1067 1071 1072 1073 1075 1079
-     1081 1083 1084 1088 1089 1093 1096 1097 1098 1112 1128 1129 1130 1132
-     1134 1136 1138 1140 1142 1143 1147 1148 1152 1153 1157 1158 1164 1165
-     1166 1169 1173 1174 1175 1176 1177 1179 1180 1181 1183 1184 1186 1188
-     1191 1194 1195 1196 1197 1201 1202 1203 1204 1206 1207 1208 1209 1210
-     1211 1212 1213 1214 1215 1217 1218 1219 1222 1223 1226 1227 1229 1233
-     1234 1235 1236 1237 1239 1240 1244 1245 1247 1251 1252 1254 1257 1290
-     1291 1292 1294 1296 1297 1302 1303 1305 1308 1311 1314 1315 1319 1320
-     1321 1322 1326 1327 1328 1329 1330 1331 1332 1333 1334 1337 1338 1339
-     1343 1348 1351 1354 1359 1364 1366 1369 1372 1373 1374 1375 1376 1377
-     1378 1381 1382 1386 1389 1390 1391 1392 1395 1398 1400 1404 1406 1409
-     1411 1415 1416 1418 1421 1423 1428 1429 1431 1432 1437 1444 1447 1448
-     1450 1451 1457 1458 1459 1460 1461 1463 1465 1467 1469 1512 1513 1514
-     1515 1516 1517 1518 1519 1520 1521 1522 1523 1524 1526 1534 1539 1541
-     1542 1543 1544 1545 1546 1547 1548 1549 1551 1554 1558 1560 1563 1565
-     1566 1567 1569 1572 1573 1576 1578 1580 1581 1583 1585 1588 1591 1594
-     1597 1599 1602 1605 1608 1611 1616 1618 1619 1620 1624 1627 1633 1634
-     1638 1639 1640 1642 1643 1644 1645 1646 1647 1649 1650 1651 1652 1662
-     1664 1666 1667 1668 1671 1673 1675 1676 1679 1683 1686 1687 1689 1690
-     1691 1693 1695 1706 1707 1708 1709 1712 1715 1718 1721 1724)))
+     80 81 84 85 87 89 90 91 92 95 96 97 98 99 103 105 111 112 114 116 119 117
+     122 123 126 127 132 133 134 137 138 139 166 168 169 171 172 176 177 179
+     180 181 197 201 205 206 208 209 210 214 219 220 232 234 235 236 237 238
+     239 241 244 246 250 253 252 256 257 259 258 260 261 263 265 268 269 279
+     280 281 297 302 303 304 305 306 307 310 311 316 317 332 342 344 346 354
+     355 356 358 359 360 361 362 363 365 366 367 369 370 371 372 373 374 404
+     409 410 411 413 416 418 419 420 432 434 435 439 440 441 448 452 453 454
+     455 462 463 465 466 468 470 473 477 478 479 480 481 482 485 491 492 493
+     494 498 501 503 505 506 507 508 509 510 511 512 531 532 533 534 535 536
+     543 544 553 554 555 559 560 561 562 563 565 571 572 573 574 575 579 580
+     581 583 593 595 596 601 602 603 604 605 606 607 608 609 617 618 620 621
+     623 624 625 626 628 629 631 633 635 636 638 640 641 643 644 647 650 652
+     653 657 661 664 669 673 674 675 677 679 680 694 695 697 698 699 700 703
+     720 723 724 726 730 731 733 739 744 746 748 749 750 752 753 754 756 757
+     755 758 759 761 762 766 782 785 787 789 794 797 798 799 802 805 807 810
+     811 812 814 815 816 821 823 824 825 837 842 844 845 848 850 851 852 853
+     855 856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872
+     873 874 875 877 878 879 880 881 882 883 884 885 886 887 888 895 900 902
+     904 905 907 909 910 940 941 942 951 952 954 955 956 957 959 960 962 963
+     965 966 968 970 971 972 973 974 975 976 982 983 984 986 987 988 989 991
+     993 994 996 997 999 1001 1009 1010 1011 1012 1016 1026 1030 1031 1032
+     1033 1034 1035 1036 1037 1038 1042 1040 1047 1046 1050 1053 1055 1056
+     1057 1058 1059 1064 1065 1067 1069 1072 1073 1074 1078 1079 1080 1082
+     1086 1088 1090 1091 1095 1096 1100 1103 1104 1105 1123 1139 1140 1141
+     1143 1145 1147 1149 1151 1153 1154 1158 1159 1163 1164 1168 1169 1175
+     1176 1177 1180 1184 1185 1186 1187 1188 1190 1191 1192 1194 1195 1197
+     1199 1202 1205 1206 1207 1208 1212 1213 1214 1215 1217 1218 1219 1220
+     1221 1222 1223 1224 1225 1226 1228 1229 1230 1233 1234 1237 1238 1240
+     1245 1246 1247 1248 1249 1251 1252 1256 1257 1259 1263 1264 1266 1269
+     1302 1303 1305 1307 1309 1310 1315 1316 1318 1321 1324 1327 1328 1332
+     1333 1334 1335 1339 1340 1341 1342 1343 1344 1345 1346 1347 1350 1351
+     1352 1356 1361 1364 1367 1372 1377 1380 1383 1386 1387 1388 1389 1390
+     1391 1392 1395 1396 1400 1403 1404 1405 1406 1409 1412 1414 1418 1420
+     1424 1426 1430 1431 1433 1436 1438 1443 1444 1446 1447 1452 1459 1461
+     1462 1464 1465 1471 1472 1473 1474 1475 1477 1479 1481 1483 1526 1527
+     1528 1529 1530 1531 1532 1533 1534 1535 1536 1537 1538 1540 1548 1553
+     1555 1556 1557 1558 1559 1560 1561 1562 1563 1565 1568 1573 1575 1579
+     1581 1583 1585 1587 1590 1591 1594 1596 1598 1599 1601 1603 1606 1609
+     1612 1615 1617 1620 1623 1626 1629 1634 1637 1638 1639 1643 1646 1652
+     1653 1657 1658 1659 1661 1662 1663 1664 1665 1666 1668 1669 1670 1671
+     1681 1682 1684 1685 1686 1689 1691 1693 1694 1697 1701 1704 1705 1707
+     1708 1709 1711 1713 1724 1725 1726 1727 1729 1731 1734 1737 1740)))
 
 (define gridcraft-git-crates
   (git-crate-selection
@@ -3127,78 +3224,78 @@
      ("craft-web-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/web-host")
      ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/win32")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/window")
-     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 43 "crates/gdi")
+     ("craft-winprint-gdi" "0.1.0" "git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4d1483512385012c340ecaaaf0f3beb7f" 42 "crates/gdi")
      ("craft-xls" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xls")
      ("craft-xlsx" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xlsx")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-jbig2")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 44 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_system_font_provider"))))
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("winprint" "0.2.1" "git+https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef941b432b0e7671b1ec3a506800e65e57" 43 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_system_font_provider"))))
 
 (define soundcraft-cargo-inputs
   (crate-selection
    %crates
    '(5 8 13 15 18 21 24 27 30 36 37 39 40 46 47 50 52 53 54 55 57 58 59 60 61
-     62 63 66 68 70 72 73 74 75 76 77 79 80 81 84 85 86 88 89 90 91 94 95 96
-     97 98 99 100 109 113 114 115 119 117 122 123 124 128 129 133 134 135 150
-     151 161 162 164 165 167 168 172 173 175 176 177 190 195 196 197 200 201
-     203 204 205 209 215 216 217 218 220 222 223 226 228 233 234 236 238 239
-     240 242 245 252 254 253 255 256 258 260 263 264 266 267 268 271 275 276
-     293 297 298 299 300 301 304 311 324 326 340 348 349 352 353 354 355 356
-     357 358 359 360 361 363 364 365 366 367 368 398 403 404 406 407 410 412
-     413 414 423 425 427 428 429 432 433 434 438 445 447 449 450 457 459 460
-     461 465 467 474 475 476 480 485 486 487 488 495 497 499 500 501 503 504
-     505 506 525 526 527 528 529 530 538 539 548 549 550 554 555 556 557 558
-     560 566 568 569 570 574 575 576 588 590 591 597 600 612 613 615 618 620
-     621 622 623 625 626 628 630 632 633 635 637 638 640 641 644 647 649 650
-     654 658 663 666 671 672 673 674 675 676 677 678 689 690 691 692 693 694
-     695 696 699 716 719 720 722 726 729 736 738 739 740 741 742 743 744 745
-     746 747 748 750 751 749 752 754 755 756 769 775 779 782 783 785 789 790
-     791 797 799 802 803 804 806 807 808 809 813 814 815 816 817 820 825 828
-     829 830 831 833 834 836 837 840 842 843 844 845 846 847 848 849 850 851
-     852 853 854 855 856 857 858 859 860 861 862 863 864 865 866 867 869 870
-     871 872 873 874 875 876 877 878 879 880 887 888 893 894 896 897 900 901
-     902 932 933 934 939 940 947 948 949 952 955 958 961 963 964 965 966 967
-     968 969 975 976 977 979 980 981 982 984 986 987 989 990 992 993 994 995
-     996 1002 1005 1008 1009 1010 1011 1019 1022 1023 1024 1025 1029 1030 1031
-     1036 1033 1038 1041 1039 1044 1046 1053 1057 1058 1060 1062 1065 1066
-     1067 1071 1072 1074 1075 1079 1081 1083 1084 1088 1093 1096 1097 1098
-     1106 1112 1128 1129 1130 1131 1132 1134 1136 1139 1140 1142 1143 1147
-     1148 1149 1157 1159 1164 1165 1166 1173 1174 1175 1176 1177 1179 1180
-     1181 1183 1186 1189 1196 1201 1202 1203 1214 1215 1216 1217 1218 1219
-     1222 1223 1226 1227 1231 1233 1234 1235 1236 1239 1244 1245 1246 1247
-     1250 1254 1257 1259 1261 1263 1265 1267 1269 1271 1273 1274 1276 1278
-     1280 1282 1284 1286 1288 1291 1293 1296 1297 1305 1308 1311 1314 1315
-     1319 1320 1321 1322 1326 1327 1328 1329 1330 1331 1332 1333 1335 1346
-     1355 1360 1365 1367 1370 1376 1377 1378 1379 1381 1386 1389 1390 1391
-     1392 1393 1395 1398 1401 1406 1409 1411 1416 1418 1421 1423 1428 1429
-     1431 1432 1434 1439 1440 1444 1447 1448 1450 1451 1453 1456 1457 1459
-     1460 1461 1463 1465 1467 1469 1512 1513 1514 1515 1516 1517 1518 1519
-     1520 1521 1522 1523 1524 1526 1528 1532 1539 1541 1542 1543 1544 1545
-     1546 1547 1548 1549 1551 1552 1553 1554 1555 1558 1560 1563 1565 1566
-     1567 1569 1572 1573 1576 1578 1579 1580 1581 1583 1584 1585 1588 1590
-     1591 1593 1594 1596 1597 1599 1601 1602 1604 1605 1607 1608 1610 1611
-     1616 1618 1619 1620 1624 1627 1633 1634 1638 1639 1640 1645 1646 1647
-     1649 1650 1652 1655 1662 1664 1666 1667 1668 1671 1674 1675 1676 1681
-     1685 1686 1687 1689 1691 1693 1695 1703 1707 1708 1712 1715 1719 1722
-     1724)))
+     62 63 66 68 70 72 73 74 75 76 77 79 80 81 84 85 87 89 90 91 92 95 96 97
+     98 99 100 101 112 116 117 118 123 120 126 127 128 132 133 137 138 139 154
+     155 165 166 168 169 171 172 176 177 179 180 181 194 200 201 202 205 206
+     208 209 210 214 220 221 222 223 225 227 228 231 233 238 239 241 243 244
+     245 247 250 257 259 258 260 261 263 265 268 269 271 272 273 276 280 281
+     298 303 304 305 306 307 310 317 330 332 346 354 355 358 359 360 361 362
+     363 364 365 366 367 369 370 371 372 373 374 404 409 410 412 413 416 418
+     419 420 429 431 433 434 435 439 440 441 445 452 453 454 455 462 464 465
+     466 470 473 480 481 482 486 491 492 493 494 501 503 505 506 507 509 510
+     511 512 531 532 533 534 535 536 543 544 553 554 555 559 560 561 562 563
+     565 571 573 574 575 579 580 581 593 595 596 602 605 617 618 620 621 623
+     624 625 626 628 629 631 633 635 636 638 640 641 643 644 647 650 652 653
+     657 661 666 669 674 675 676 677 678 679 680 682 693 694 695 696 697 698
+     699 700 703 720 723 724 726 730 733 740 742 743 744 745 746 748 749 750
+     752 753 754 756 757 755 758 760 761 762 775 781 785 788 789 791 797 798
+     799 805 807 810 811 812 814 815 816 817 821 822 823 824 825 828 833 836
+     837 838 839 841 842 844 845 848 850 851 852 853 854 855 856 857 858 859
+     860 861 862 863 864 865 866 867 868 869 870 871 872 873 874 875 877 878
+     879 880 881 882 883 884 885 886 887 888 895 896 901 902 904 905 908 909
+     910 940 941 942 946 947 954 955 956 959 962 965 968 970 971 972 973 974
+     975 976 982 983 984 986 987 988 989 991 993 994 996 997 999 1000 1001
+     1002 1003 1009 1012 1015 1016 1017 1018 1026 1029 1030 1031 1032 1036
+     1037 1038 1043 1040 1045 1048 1046 1051 1053 1060 1064 1065 1067 1069
+     1072 1073 1074 1078 1079 1081 1082 1086 1088 1090 1091 1095 1100 1103
+     1104 1105 1118 1123 1139 1140 1141 1142 1143 1145 1147 1150 1151 1153
+     1154 1158 1159 1160 1168 1170 1175 1176 1177 1184 1185 1186 1187 1188
+     1190 1191 1192 1194 1197 1200 1207 1212 1213 1214 1225 1226 1227 1228
+     1229 1230 1233 1234 1237 1238 1242 1245 1246 1247 1248 1251 1256 1257
+     1258 1259 1262 1266 1269 1271 1273 1275 1277 1279 1281 1283 1285 1286
+     1288 1290 1292 1294 1296 1298 1300 1303 1306 1309 1310 1318 1321 1324
+     1327 1328 1332 1333 1334 1335 1339 1340 1341 1342 1343 1344 1345 1346
+     1348 1359 1368 1373 1378 1381 1384 1390 1391 1392 1393 1395 1400 1403
+     1404 1405 1406 1407 1409 1412 1415 1420 1424 1426 1431 1433 1436 1438
+     1443 1444 1446 1447 1449 1454 1456 1459 1461 1462 1464 1465 1467 1470
+     1471 1473 1474 1475 1477 1479 1481 1483 1526 1527 1528 1529 1530 1531
+     1532 1533 1534 1535 1536 1537 1538 1540 1542 1546 1553 1555 1556 1557
+     1558 1559 1560 1561 1562 1563 1565 1566 1567 1568 1569 1573 1575 1579
+     1581 1583 1585 1587 1590 1591 1594 1596 1597 1598 1599 1601 1602 1603
+     1606 1608 1609 1611 1612 1614 1615 1617 1619 1620 1622 1623 1625 1626
+     1628 1629 1634 1637 1638 1639 1643 1646 1652 1653 1657 1658 1659 1664
+     1665 1666 1668 1669 1671 1674 1681 1682 1684 1685 1686 1689 1692 1693
+     1694 1699 1703 1704 1705 1707 1709 1711 1713 1721 1725 1726 1729 1731
+     1735 1738 1740)))
 
 (define soundcraft-git-crates
   (git-crate-selection
@@ -3248,68 +3345,68 @@
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/window")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_system_font_provider"))))
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_system_font_provider"))))
 
 (define cadcraft-cargo-inputs
   (crate-selection
    %crates
    '(2 5 8 13 15 18 21 24 27 30 36 37 41 42 43 44 46 52 54 55 57 58 59 60 61
-     62 63 68 72 73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 108 109
-     112 113 114 119 121 122 123 128 129 133 134 135 154 157 160 162 164 165
-     166 167 168 172 173 175 176 177 190 196 200 201 203 204 205 209 215 216
-     218 220 222 223 226 228 233 234 236 237 238 239 242 245 252 254 253 255
-     256 258 260 263 264 275 276 293 297 298 299 300 301 304 311 326 340 348
-     349 352 353 354 355 356 357 359 360 361 363 364 365 366 367 368 398 403
-     404 405 407 410 412 413 414 415 427 428 429 432 433 434 437 445 447 449
-     450 457 459 460 461 465 467 470 473 475 476 477 480 485 486 487 488 497
-     499 500 501 503 504 505 506 525 526 527 528 529 530 533 538 539 548 549
-     550 554 555 556 557 558 560 566 568 569 570 571 572 574 575 576 578 582
-     586 588 590 591 592 597 600 612 613 615 618 620 621 622 623 625 626 628
-     630 632 633 635 637 638 640 641 642 643 644 647 649 650 651 653 654 658
-     666 671 672 673 674 676 677 690 691 693 694 695 696 697 699 716 719 720
-     722 726 729 731 736 740 742 743 744 745 746 747 748 750 751 749 752 754
-     755 756 761 762 763 779 782 783 789 790 791 797 799 800 801 802 803 804
-     806 807 808 812 813 815 816 817 829 834 836 837 840 842 843 844 845 847
-     848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865
-     866 867 869 870 871 872 873 874 875 876 877 878 879 880 886 887 888 893
-     894 896 897 900 901 902 932 933 934 943 947 948 949 950 951 952 954 955
-     957 958 959 960 961 963 964 965 966 967 968 969 975 976 977 979 980 981
-     982 984 986 987 989 990 992 994 1002 1005 1009 1019 1020 1023 1024 1025
-     1029 1030 1031 1034 1039 1046 1057 1058 1060 1062 1064 1065 1066 1067
-     1068 1071 1072 1074 1075 1080 1082 1085 1088 1093 1096 1097 1098 1106
-     1107 1112 1115 1128 1129 1130 1132 1134 1136 1139 1140 1142 1143 1147
-     1148 1152 1157 1159 1164 1165 1173 1174 1175 1176 1177 1179 1180 1181
-     1183 1186 1189 1196 1201 1202 1203 1214 1215 1217 1218 1219 1221 1222
-     1223 1224 1226 1227 1231 1233 1234 1235 1236 1239 1244 1245 1247 1249
-     1250 1253 1254 1257 1291 1293 1296 1297 1305 1308 1309 1311 1314 1315
-     1319 1320 1321 1322 1326 1327 1328 1329 1331 1333 1335 1337 1346 1355
-     1360 1365 1367 1370 1376 1377 1378 1381 1386 1389 1390 1391 1392 1395
-     1398 1401 1404 1406 1409 1411 1416 1418 1421 1423 1428 1429 1431 1432
-     1434 1439 1444 1447 1448 1450 1451 1457 1459 1460 1461 1463 1465 1467
-     1469 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523 1524
-     1526 1528 1532 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549 1551
-     1554 1558 1560 1563 1565 1566 1567 1569 1572 1573 1576 1578 1580 1581
-     1583 1585 1588 1591 1594 1597 1599 1602 1605 1608 1611 1616 1618 1619
-     1620 1624 1627 1630 1633 1634 1638 1639 1640 1645 1646 1647 1649 1650
-     1652 1654 1662 1664 1666 1667 1668 1671 1674 1675 1676 1681 1685 1686
-     1687 1689 1691 1693 1695 1703 1707 1708 1712 1713 1715 1716 1719 1722
-     1724)))
+     62 63 68 72 73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 111 112
+     115 116 117 123 125 126 127 132 133 137 138 139 158 161 164 166 168 169
+     170 171 172 176 177 179 180 181 194 201 205 206 208 209 210 214 220 221
+     223 225 227 228 231 233 238 239 241 242 243 244 247 250 257 259 258 260
+     261 263 265 268 269 280 281 298 303 304 305 306 307 310 317 332 346 354
+     355 358 359 360 361 362 363 365 366 367 369 370 371 372 373 374 404 409
+     410 411 413 416 418 419 420 421 433 434 435 439 440 441 444 452 453 454
+     455 462 464 465 466 470 473 476 479 481 482 483 486 491 492 493 494 503
+     505 506 507 509 510 511 512 531 532 533 534 535 536 538 543 544 553 554
+     555 559 560 561 562 563 565 571 573 574 575 576 577 579 580 581 583 587
+     591 593 595 596 597 602 605 617 618 620 621 623 624 625 626 628 629 631
+     633 635 636 638 640 641 643 644 645 646 647 650 652 653 654 656 657 661
+     669 674 675 676 677 679 680 694 695 697 698 699 700 701 703 720 723 724
+     726 730 733 735 740 744 746 748 749 750 752 753 754 756 757 755 758 760
+     761 762 767 768 769 785 788 789 797 798 799 805 807 808 809 810 811 812
+     814 815 816 820 821 823 824 825 837 842 844 845 848 850 851 852 853 855
+     856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873
+     874 875 877 878 879 880 881 882 883 884 885 886 887 888 894 895 896 901
+     902 904 905 908 909 910 940 941 942 950 954 955 956 957 958 959 961 962
+     964 965 966 967 968 970 971 972 973 974 975 976 982 983 984 986 987 988
+     989 991 993 994 996 997 999 1001 1009 1012 1016 1026 1027 1030 1031 1032
+     1036 1037 1038 1041 1046 1053 1064 1065 1067 1069 1071 1072 1073 1074
+     1075 1078 1079 1081 1082 1087 1089 1092 1095 1100 1103 1104 1105 1118
+     1119 1123 1126 1139 1140 1141 1143 1145 1147 1150 1151 1153 1154 1158
+     1159 1163 1168 1170 1175 1176 1184 1185 1186 1187 1188 1190 1191 1192
+     1194 1197 1200 1207 1212 1213 1214 1225 1226 1228 1229 1230 1232 1233
+     1234 1235 1237 1238 1242 1245 1246 1247 1248 1251 1256 1257 1259 1261
+     1262 1265 1266 1269 1303 1306 1309 1310 1318 1321 1322 1324 1327 1328
+     1332 1333 1334 1335 1339 1340 1341 1342 1344 1346 1348 1350 1359 1368
+     1373 1378 1381 1384 1390 1391 1392 1395 1400 1403 1404 1405 1406 1409
+     1412 1415 1418 1420 1424 1426 1431 1433 1436 1438 1443 1444 1446 1447
+     1449 1454 1459 1461 1462 1464 1465 1471 1473 1474 1475 1477 1479 1481
+     1483 1526 1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537 1538
+     1540 1542 1546 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1565
+     1568 1573 1575 1579 1581 1583 1585 1587 1590 1591 1594 1596 1598 1599
+     1601 1603 1606 1609 1612 1615 1617 1620 1623 1626 1629 1634 1637 1638
+     1639 1643 1646 1649 1652 1653 1657 1658 1659 1664 1665 1666 1668 1669
+     1671 1673 1681 1682 1684 1685 1686 1689 1692 1693 1694 1699 1703 1704
+     1705 1707 1709 1711 1713 1721 1725 1726 1729 1730 1731 1732 1735 1738
+     1740)))
 
 (define cadcraft-git-crates
   (git-crate-selection
@@ -3358,205 +3455,205 @@
      ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/win32")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/window")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xml")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
      ("hayro-cmap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-cmap")
      ("hayro-interpret" "0.7.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-interpret")
      ("hayro-jbig2" "0.3.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-jbig2")
      ("hayro-postscript" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-postscript")
      ("hayro-syntax" "0.7.2" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/hayro-syntax")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/krilla")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 "."))))
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 "."))))
 
 (define figcraft-cargo-inputs
   (crate-selection
    %crates
    '(5 8 13 15 18 21 24 27 30 36 37 41 42 43 44 46 51 52 54 55 57 58 59 60 61
-     62 68 69 72 73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 108 109
-     111 113 114 115 119 117 121 122 123 128 129 130 133 134 135 150 151 156
-     157 160 162 164 165 167 168 172 173 175 176 177 183 190 196 200 201 203
-     204 205 209 215 216 218 219 222 223 226 228 233 234 236 237 238 242 245
-     248 246 251 252 254 253 255 256 257 258 259 260 262 263 264 275 276 293
-     297 298 299 300 301 304 305 308 311 312 314 325 326 331 333 335 336 340
-     346 349 350 352 353 354 355 356 357 359 360 361 363 364 365 366 367 368
-     381 383 398 403 404 407 410 412 413 414 416 417 427 428 429 432 433 434
-     437 445 447 449 450 453 457 459 460 461 465 467 473 474 475 476 477 480
-     481 483 484 485 486 487 488 490 497 499 500 501 503 504 505 506 525 526
-     528 529 530 533 538 539 548 549 550 554 555 556 557 558 560 566 568 569
-     570 574 575 576 582 588 590 591 597 600 601 612 613 615 618 620 621 622
-     623 625 626 628 630 632 633 635 637 638 640 641 642 643 644 647 649 650
-     651 653 654 655 656 658 666 667 668 669 670 673 674 676 677 679 681 683
-     690 691 693 694 695 696 698 699 702 703 704 705 706 707 708 709 710 711
-     712 713 714 716 719 720 726 730 731 736 740 742 743 744 745 746 747 748
-     750 751 749 752 754 755 756 774 776 779 782 783 789 790 791 797 799 800
-     801 803 804 806 807 808 813 815 816 817 829 834 836 837 840 842 843 844
-     845 847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863
-     864 865 866 867 869 870 871 872 873 874 875 876 877 878 879 880 887 888
-     894 896 897 900 901 902 932 933 934 936 943 945 947 948 949 952 955 958
-     961 963 964 965 966 967 968 969 973 975 976 977 979 980 981 982 984 986
-     987 989 990 992 994 1002 1005 1009 1011 1019 1020 1022 1023 1024 1025
-     1029 1030 1031 1033 1040 1041 1039 1044 1045 1046 1057 1058 1060 1062
-     1064 1065 1066 1067 1071 1072 1074 1075 1079 1081 1084 1088 1093 1096
-     1097 1098 1106 1110 1112 1128 1129 1130 1132 1134 1135 1136 1139 1140
-     1142 1143 1147 1148 1149 1150 1151 1152 1154 1157 1159 1164 1165 1166
-     1173 1174 1175 1176 1177 1179 1180 1181 1183 1186 1189 1195 1196 1201
-     1202 1203 1204 1214 1215 1217 1218 1219 1221 1222 1223 1226 1227 1231
-     1233 1234 1235 1236 1238 1239 1240 1244 1245 1247 1248 1250 1253 1254
-     1256 1291 1293 1296 1297 1305 1308 1309 1311 1314 1315 1319 1320 1321
-     1322 1326 1327 1328 1329 1330 1331 1332 1333 1335 1337 1346 1355 1360
-     1365 1367 1370 1376 1377 1378 1381 1383 1384 1386 1389 1390 1391 1392
-     1393 1395 1396 1397 1398 1401 1406 1408 1409 1410 1411 1416 1418 1421
-     1423 1428 1429 1431 1432 1434 1439 1444 1447 1448 1450 1451 1456 1457
-     1459 1460 1461 1463 1465 1467 1469 1476 1479 1481 1483 1485 1487 1490
-     1507 1510 1512 1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523
-     1524 1526 1528 1532 1536 1539 1541 1542 1543 1544 1545 1546 1547 1548
-     1549 1550 1551 1554 1558 1560 1563 1565 1566 1567 1569 1572 1573 1576
-     1578 1580 1581 1583 1585 1588 1591 1594 1597 1599 1602 1605 1608 1611
-     1616 1618 1619 1620 1623 1624 1627 1630 1633 1634 1635 1638 1639 1640
-     1645 1646 1647 1649 1650 1652 1653 1654 1660 1662 1664 1666 1667 1668
-     1671 1674 1675 1676 1681 1685 1686 1687 1689 1690 1691 1693 1695 1706
-     1707 1708 1712 1713 1715 1716 1719 1722 1724)))
+     62 68 69 72 73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 111 112
+     114 116 117 118 123 120 125 126 127 132 133 134 137 138 139 154 155 160
+     161 164 166 168 169 171 172 176 177 179 180 181 187 194 201 205 206 208
+     209 210 214 220 221 223 224 227 228 231 233 238 239 241 242 243 247 250
+     253 251 256 257 259 258 260 261 262 263 264 265 267 268 269 280 281 298
+     303 304 305 306 307 310 311 314 317 318 320 331 332 337 339 341 342 346
+     352 355 356 358 359 360 361 362 363 365 366 367 369 370 371 372 373 374
+     387 389 404 409 410 413 416 418 419 420 422 423 433 434 435 439 440 441
+     444 452 453 454 455 458 462 464 465 466 470 473 479 480 481 482 483 486
+     487 489 490 491 492 493 494 496 503 505 506 507 509 510 511 512 531 532
+     534 535 536 538 543 544 553 554 555 559 560 561 562 563 565 571 573 574
+     575 579 580 581 587 593 595 596 602 605 606 617 618 620 621 623 624 625
+     626 628 629 631 633 635 636 638 640 641 643 644 645 646 647 650 652 653
+     654 656 657 658 659 661 669 670 671 672 673 676 677 679 680 683 685 687
+     694 695 697 698 699 700 702 703 706 707 708 709 710 711 712 713 714 715
+     716 717 718 720 723 724 730 734 735 740 744 746 748 749 750 752 753 754
+     756 757 755 758 760 761 762 780 782 785 788 789 797 798 799 805 807 808
+     809 811 812 814 815 816 821 823 824 825 837 842 844 845 848 850 851 852
+     853 855 856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871
+     872 873 874 875 877 878 879 880 881 882 883 884 885 886 887 888 895 896
+     902 904 905 908 909 910 940 941 942 943 950 952 954 955 956 959 962 965
+     968 970 971 972 973 974 975 976 980 982 983 984 986 987 988 989 991 993
+     994 996 997 999 1001 1009 1012 1016 1018 1026 1027 1029 1030 1031 1032
+     1036 1037 1038 1040 1047 1048 1046 1051 1052 1053 1064 1065 1067 1069
+     1071 1072 1073 1074 1078 1079 1081 1082 1086 1088 1091 1095 1100 1103
+     1104 1105 1118 1122 1123 1139 1140 1141 1143 1145 1146 1147 1150 1151
+     1153 1154 1158 1159 1160 1161 1162 1163 1165 1168 1170 1175 1176 1177
+     1184 1185 1186 1187 1188 1190 1191 1192 1194 1197 1200 1206 1207 1212
+     1213 1214 1215 1225 1226 1228 1229 1230 1232 1233 1234 1237 1238 1242
+     1245 1246 1247 1248 1250 1251 1252 1256 1257 1259 1260 1262 1265 1266
+     1268 1303 1306 1309 1310 1318 1321 1322 1324 1327 1328 1332 1333 1334
+     1335 1339 1340 1341 1342 1343 1344 1345 1346 1348 1350 1359 1368 1373
+     1378 1381 1384 1390 1391 1392 1395 1397 1398 1400 1403 1404 1405 1406
+     1407 1409 1410 1411 1412 1415 1420 1422 1424 1425 1426 1431 1433 1436
+     1438 1443 1444 1446 1447 1449 1454 1459 1461 1462 1464 1465 1470 1471
+     1473 1474 1475 1477 1479 1481 1483 1490 1493 1495 1497 1499 1501 1504
+     1521 1524 1526 1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537
+     1538 1540 1542 1546 1550 1553 1555 1556 1557 1558 1559 1560 1561 1562
+     1563 1564 1565 1568 1573 1575 1579 1581 1583 1585 1587 1590 1591 1594
+     1596 1598 1599 1601 1603 1606 1609 1612 1615 1617 1620 1623 1626 1629
+     1634 1637 1638 1639 1642 1643 1646 1649 1652 1653 1654 1657 1658 1659
+     1664 1665 1666 1668 1669 1671 1672 1673 1679 1681 1682 1684 1685 1686
+     1689 1692 1693 1694 1699 1703 1704 1705 1707 1708 1709 1711 1713 1724
+     1725 1726 1729 1730 1731 1732 1735 1738 1740)))
 
 (define figcraft-git-crates
   (git-crate-selection
    %git-checkouts
    '(("craft-ai-agents" "0.1.0" "git+https://github.com/storytold/craft-ai-integrations?rev=d94a3593adcff504eaaad9e5aee4c84fd2f07a72#d94a3593adcff504eaaad9e5aee4c84fd2f07a72" 1 "crates/app/ai-agents")
-     ("craft-appkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/appkit")
-     ("craft-atomic" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/atomic")
-     ("craft-behavior" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/behavior")
-     ("craft-cloud-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/cloud-ui")
-     ("craft-cms" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/cms")
-     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/codepage")
-     ("craft-color" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/color")
-     ("craft-color-transform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/color-transform")
-     ("craft-control" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/control")
-     ("craft-control-protocol" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/control-protocol")
-     ("craft-crw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/crw")
-     ("craft-dds" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/dds")
-     ("craft-develop" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/develop")
-     ("craft-develop-model" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/develop-model")
-     ("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/docpath")
-     ("craft-fig" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/fig")
-     ("craft-figcraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/figcraft-format")
-     ("craft-figma-rest" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/figma-rest")
-     ("craft-flags" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/flags")
-     ("craft-font-catalog" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/font-catalog")
-     ("craft-font-os-windows" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/font-os-windows")
-     ("craft-font-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/font-store")
-     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/fonts-build")
-     ("craft-geom" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/geom")
-     ("craft-gif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/gif")
-     ("craft-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/host")
-     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/i18n")
-     ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/image-codecs")
-     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/jpeg")
-     ("craft-keymap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/keymap")
-     ("craft-kiwi" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/kiwi")
-     ("craft-menu" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/menu")
-     ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/metadata")
-     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/pdf")
-     ("craft-penpot" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/penpot")
-     ("craft-platform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/platform")
-     ("craft-quit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/quit")
-     ("craft-raw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/raw")
-     ("craft-settings" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/settings")
-     ("craft-sketch" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/sketch")
-     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/svg")
-     ("craft-theme" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/theme")
-     ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/tiff")
-     ("craft-tracked" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/tracked")
-     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui")
-     ("craft-ui-canvas" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-canvas")
-     ("craft-ui-contract" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-contract")
-     ("craft-ui-macros" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-macros")
-     ("craft-ui-panels" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-panels")
-     ("craft-ui-patterns" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-patterns")
-     ("craft-ui-shell" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-shell")
-     ("craft-ui-widgets" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/ui-widgets")
-     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/update")
-     ("craft-vectordrawable" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/vectordrawable")
-     ("craft-web-api" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/web-api")
-     ("craft-web-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/web-host")
-     ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/win32")
-     ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/window")
-     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/xml")
-     ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_glow")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/epaint_default_fonts")
-     ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 22 "vendor/krilla")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_inspection")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_kittest")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 30 "crates/egui_system_font_provider"))))
+     ("craft-appkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/appkit")
+     ("craft-atomic" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/atomic")
+     ("craft-behavior" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/behavior")
+     ("craft-cloud-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/cloud-ui")
+     ("craft-cms" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/cms")
+     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/codepage")
+     ("craft-color" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/color")
+     ("craft-color-transform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/color-transform")
+     ("craft-control" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/control")
+     ("craft-control-protocol" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/control-protocol")
+     ("craft-crw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/crw")
+     ("craft-dds" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/dds")
+     ("craft-develop" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/develop")
+     ("craft-develop-model" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/develop-model")
+     ("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/docpath")
+     ("craft-fig" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/fig")
+     ("craft-figcraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/figcraft-format")
+     ("craft-figma-rest" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/figma-rest")
+     ("craft-flags" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/flags")
+     ("craft-font-catalog" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/font-catalog")
+     ("craft-font-os-windows" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/font-os-windows")
+     ("craft-font-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/font-store")
+     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/fonts-build")
+     ("craft-geom" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/geom")
+     ("craft-gif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/gif")
+     ("craft-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/host")
+     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/i18n")
+     ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/image-codecs")
+     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/jpeg")
+     ("craft-keymap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/keymap")
+     ("craft-kiwi" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/kiwi")
+     ("craft-menu" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/menu")
+     ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/metadata")
+     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/pdf")
+     ("craft-penpot" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/penpot")
+     ("craft-platform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/platform")
+     ("craft-quit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/quit")
+     ("craft-raw" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/raw")
+     ("craft-settings" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/settings")
+     ("craft-sketch" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/sketch")
+     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/svg")
+     ("craft-theme" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/theme")
+     ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/tiff")
+     ("craft-tracked" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/tracked")
+     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui")
+     ("craft-ui-canvas" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-canvas")
+     ("craft-ui-contract" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-contract")
+     ("craft-ui-macros" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-macros")
+     ("craft-ui-panels" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-panels")
+     ("craft-ui-patterns" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-patterns")
+     ("craft-ui-shell" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-shell")
+     ("craft-ui-widgets" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/ui-widgets")
+     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/update")
+     ("craft-vectordrawable" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/vectordrawable")
+     ("craft-web-api" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/web-api")
+     ("craft-web-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/web-host")
+     ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/win32")
+     ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/window")
+     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/xml")
+     ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "crates/zip")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_glow")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/epaint_default_fonts")
+     ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=d00725a7ad5f9aeecf32686d600ea4ba376b83ed#d00725a7ad5f9aeecf32686d600ea4ba376b83ed" 21 "vendor/krilla")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_inspection")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_kittest")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6121fec2a54fbbb50246b27a59cfcb818e6921f9#6121fec2a54fbbb50246b27a59cfcb818e6921f9" 29 "crates/egui_system_font_provider"))))
 
 (define deckcraft-cargo-inputs
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 36 37 39 40 46 48 49 52 54 55 57 59 63 66 68 70
-     72 73 74 75 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 99 100 108
-     109 113 114 119 122 123 124 128 129 133 134 135 161 162 164 165 167 168
-     172 173 175 176 177 186 192 195 196 200 201 203 204 205 209 215 227 233
-     234 236 237 239 241 245 252 254 253 255 256 258 260 263 264 265 270 275
-     276 292 297 298 299 300 301 304 311 324 326 340 341 348 349 352 353 354
-     355 356 357 359 360 361 363 364 365 366 367 368 398 403 404 405 407 410
-     412 413 414 423 425 426 428 429 432 433 434 438 445 447 449 450 457 458
-     460 461 465 467 473 475 476 477 479 485 486 487 488 497 499 500 501 503
-     504 505 506 525 526 527 528 529 530 533 538 539 548 549 550 554 555 556
-     557 558 560 566 568 569 570 574 575 576 579 581 582 584 588 590 591 597
-     600 606 607 608 610 611 612 613 615 618 620 621 622 623 625 626 628 630
-     631 633 635 637 638 640 641 644 647 649 650 651 653 654 658 663 666 671
-     672 674 675 676 677 689 690 691 693 694 695 696 699 716 719 720 722 726
-     729 735 738 740 742 743 744 745 746 747 748 750 751 749 752 753 755 756
-     768 775 779 781 783 788 789 790 791 797 799 802 803 804 806 807 808 809
-     813 814 815 816 817 820 823 825 829 830 831 833 834 836 837 840 842 843
-     844 845 846 847 848 849 850 851 852 853 854 855 856 857 858 859 860 861
-     862 863 864 865 866 867 869 870 871 872 873 874 875 876 877 878 879 880
-     887 890 892 894 896 897 898 899 901 902 932 933 934 939 940 943 947 948
-     949 952 955 958 961 963 964 965 966 967 968 969 975 976 977 979 980 981
-     982 984 986 987 989 990 992 993 994 1002 1005 1009 1010 1019 1023 1024
-     1025 1029 1030 1031 1036 1034 1038 1041 1039 1046 1053 1057 1058 1060
-     1062 1064 1065 1066 1067 1071 1072 1073 1075 1080 1082 1085 1088 1093
-     1096 1097 1098 1112 1128 1129 1130 1132 1134 1136 1139 1140 1142 1143
-     1147 1148 1150 1152 1157 1159 1164 1165 1173 1174 1175 1176 1177 1179
-     1180 1181 1183 1186 1188 1196 1201 1202 1203 1214 1215 1216 1217 1218
-     1219 1221 1222 1223 1226 1227 1229 1233 1234 1235 1236 1239 1244 1245
-     1247 1253 1254 1257 1258 1260 1262 1264 1266 1268 1270 1272 1275 1277
-     1279 1281 1283 1285 1287 1289 1291 1292 1296 1297 1305 1308 1311 1314
-     1315 1319 1320 1321 1322 1325 1326 1327 1328 1329 1331 1333 1334 1343
-     1354 1359 1364 1366 1369 1376 1377 1378 1381 1383 1386 1389 1390 1391
-     1392 1395 1396 1397 1398 1400 1402 1406 1408 1409 1411 1416 1418 1421
-     1423 1428 1429 1431 1432 1437 1440 1444 1447 1448 1450 1451 1457 1459
-     1460 1461 1463 1465 1467 1469 1471 1472 1473 1512 1513 1514 1515 1516
-     1517 1518 1519 1520 1521 1522 1523 1524 1526 1527 1532 1539 1541 1542
-     1543 1544 1545 1546 1547 1548 1549 1551 1554 1556 1558 1560 1561 1563
-     1565 1566 1567 1569 1572 1573 1574 1576 1578 1579 1580 1581 1583 1584
-     1585 1588 1590 1591 1593 1594 1596 1597 1599 1601 1602 1604 1605 1607
-     1608 1610 1611 1616 1618 1619 1620 1624 1627 1630 1633 1634 1638 1639
-     1640 1645 1646 1647 1649 1650 1652 1654 1655 1661 1664 1666 1667 1668
-     1671 1673 1675 1676 1679 1683 1686 1687 1689 1691 1692 1694 1697 1701
-     1707 1708 1709 1712 1715 1718 1721 1724)))
+     72 73 74 75 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 100 101 111
+     112 116 117 123 126 127 128 132 133 137 138 139 165 166 168 169 171 172
+     176 177 179 180 181 190 197 200 201 205 206 208 209 210 214 220 232 238
+     239 241 242 244 246 250 257 259 258 260 261 263 265 268 269 270 275 280
+     281 297 303 304 305 306 307 310 317 330 332 346 347 354 355 358 359 360
+     361 362 363 365 366 367 369 370 371 372 373 374 404 409 410 411 413 416
+     418 419 420 429 431 432 434 435 439 440 441 445 452 453 454 455 462 463
+     465 466 470 473 479 481 482 483 485 491 492 493 494 503 505 506 507 509
+     510 511 512 531 532 533 534 535 536 538 543 544 553 554 555 559 560 561
+     562 563 565 571 573 574 575 579 580 581 584 586 587 589 593 595 596 602
+     605 611 612 613 615 616 617 618 620 621 623 624 625 626 628 629 631 633
+     634 636 638 640 641 643 644 647 650 652 653 654 656 657 661 666 669 674
+     675 677 678 679 680 693 694 695 697 698 699 700 703 720 723 724 726 730
+     733 739 742 744 746 748 749 750 752 753 754 756 757 755 758 759 761 762
+     774 781 785 787 789 796 797 798 799 805 807 810 811 812 814 815 816 817
+     821 822 823 824 825 828 831 833 837 838 839 841 842 844 845 848 850 851
+     852 853 854 855 856 857 858 859 860 861 862 863 864 865 866 867 868 869
+     870 871 872 873 874 875 877 878 879 880 881 882 883 884 885 886 887 888
+     895 898 900 902 904 905 906 907 909 910 940 941 942 946 947 950 954 955
+     956 959 962 965 968 970 971 972 973 974 975 976 982 983 984 986 987 988
+     989 991 993 994 996 997 999 1000 1001 1009 1012 1016 1017 1026 1030 1031
+     1032 1036 1037 1038 1043 1041 1045 1048 1046 1053 1060 1064 1065 1067
+     1069 1071 1072 1073 1074 1078 1079 1080 1082 1087 1089 1092 1095 1100
+     1103 1104 1105 1123 1139 1140 1141 1143 1145 1147 1150 1151 1153 1154
+     1158 1159 1161 1163 1168 1170 1175 1176 1184 1185 1186 1187 1188 1190
+     1191 1192 1194 1197 1199 1207 1212 1213 1214 1225 1226 1227 1228 1229
+     1230 1232 1233 1234 1237 1238 1240 1245 1246 1247 1248 1251 1256 1257
+     1259 1265 1266 1269 1270 1272 1274 1276 1278 1280 1282 1284 1287 1289
+     1291 1293 1295 1297 1299 1301 1303 1305 1309 1310 1318 1321 1324 1327
+     1328 1332 1333 1334 1335 1338 1339 1340 1341 1342 1344 1346 1347 1356
+     1367 1372 1377 1380 1383 1390 1391 1392 1395 1397 1400 1403 1404 1405
+     1406 1409 1410 1411 1412 1414 1416 1420 1422 1424 1426 1431 1433 1436
+     1438 1443 1444 1446 1447 1452 1456 1459 1461 1462 1464 1465 1471 1473
+     1474 1475 1477 1479 1481 1483 1485 1486 1487 1526 1527 1528 1529 1530
+     1531 1532 1533 1534 1535 1536 1537 1538 1540 1541 1546 1553 1555 1556
+     1557 1558 1559 1560 1561 1562 1563 1565 1568 1570 1573 1575 1576 1579
+     1581 1583 1585 1587 1590 1591 1592 1594 1596 1597 1598 1599 1601 1602
+     1603 1606 1608 1609 1611 1612 1614 1615 1617 1619 1620 1622 1623 1625
+     1626 1628 1629 1634 1637 1638 1639 1643 1646 1649 1652 1653 1657 1658
+     1659 1664 1665 1666 1668 1669 1671 1673 1674 1680 1682 1684 1685 1686
+     1689 1691 1693 1694 1697 1701 1704 1705 1707 1709 1710 1712 1715 1719
+     1725 1726 1727 1729 1731 1734 1737 1740)))
 
 (define deckcraft-git-crates
   (git-crate-selection
@@ -3606,63 +3703,63 @@
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/window")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "crates/zip")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
      ("krilla" "0.8.2" "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21" 15 "vendor/krilla")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_system_font_provider"))))
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_system_font_provider"))))
 
 (define texturecraft-cargo-inputs
   (crate-selection
    %crates
-   '(5 8 13 15 18 21 24 27 30 36 46 51 52 54 55 67 73 74 76 79 80 81 84 85 86
-     88 89 90 91 94 95 96 97 98 107 108 109 114 119 120 122 123 129 133 134
-     135 162 164 165 166 167 168 173 176 183 184 193 201 203 204 209 227 233
-     234 236 241 245 254 253 255 256 258 275 292 297 298 299 300 301 304 311
-     317 319 321 340 349 354 355 356 357 359 360 361 368 369 398 407 413 414
-     415 427 428 429 432 433 434 436 445 447 449 450 457 458 460 461 465 475
-     476 480 485 486 487 490 494 495 497 498 499 500 501 502 503 504 525 526
-     528 529 530 539 540 542 548 550 551 552 553 554 555 556 557 558 560 566
-     568 569 574 575 576 590 591 597 600 612 613 620 622 623 625 626 628 630
-     632 633 635 637 638 640 641 646 650 651 658 659 667 668 669 670 676 677
-     690 691 693 694 695 696 699 716 719 720 722 726 729 731 735 740 742 743
-     747 750 749 752 754 755 756 764 774 779 781 783 786 790 791 794 797 799
-     803 804 806 807 808 813 815 817 822 828 829 834 836 837 840 842 843 844
-     845 849 851 854 856 857 858 860 864 865 866 868 869 870 872 873 874 875
-     876 877 878 879 880 887 895 897 899 901 902 932 933 934 939 941 947 948
-     949 952 955 958 961 964 965 966 967 975 976 977 979 980 981 982 984 986
-     987 989 990 992 994 1002 1005 1009 1017 1018 1019 1023 1024 1025 1029
-     1030 1031 1046 1056 1057 1058 1060 1062 1065 1068 1070 1071 1072 1073
-     1076 1077 1088 1096 1098 1100 1103 1107 1128 1129 1130 1132 1133 1135
-     1136 1139 1140 1142 1143 1147 1148 1157 1159 1161 1163 1164 1165 1173
-     1174 1175 1176 1177 1179 1180 1181 1182 1183 1186 1189 1196 1202 1203
-     1214 1215 1217 1219 1220 1222 1224 1226 1227 1230 1233 1236 1237 1239
-     1244 1245 1250 1254 1291 1293 1296 1297 1301 1308 1314 1315 1319 1320
-     1321 1322 1326 1327 1328 1329 1335 1340 1344 1347 1349 1351 1355 1360
-     1365 1367 1370 1376 1377 1378 1381 1386 1388 1390 1391 1392 1395 1398
-     1401 1407 1409 1411 1416 1419 1422 1425 1430 1431 1433 1435 1438 1444
-     1447 1449 1451 1457 1459 1460 1461 1463 1465 1467 1469 1512 1513 1514
-     1515 1516 1519 1520 1521 1523 1524 1526 1532 1539 1541 1542 1543 1544
-     1545 1546 1547 1548 1549 1552 1553 1554 1555 1558 1560 1563 1565 1566
-     1567 1569 1572 1573 1576 1578 1580 1581 1582 1583 1585 1586 1588 1591
-     1592 1594 1595 1597 1598 1599 1600 1602 1603 1605 1606 1608 1609 1611
-     1612 1616 1618 1619 1620 1623 1624 1628 1631 1633 1634 1638 1639 1640
-     1647 1649 1650 1652 1662 1664 1666 1667 1668 1671 1673 1675 1676 1681
-     1685 1686 1687 1689 1691 1693 1695 1700 1707 1708 1710 1712 1713 1715
-     1718 1721 1724)))
+   '(5 8 13 15 18 21 24 27 30 36 46 51 52 54 55 67 73 74 76 79 80 81 84 85 87
+     89 90 91 92 95 96 97 98 99 110 111 112 117 123 124 126 127 133 137 138
+     139 166 168 169 170 171 172 177 180 187 188 198 206 208 209 214 232 238
+     239 241 246 250 259 258 260 261 263 280 297 303 304 305 306 307 310 317
+     323 325 327 346 355 360 361 362 363 365 366 367 374 375 404 413 419 420
+     421 433 434 435 439 440 441 443 452 453 454 455 462 463 465 466 470 481
+     482 486 491 492 493 496 500 501 503 504 505 506 507 508 509 510 531 532
+     534 535 536 544 545 547 553 555 556 557 558 559 560 561 562 563 565 571
+     573 574 579 580 581 595 596 602 605 617 618 623 625 626 628 629 631 633
+     635 636 638 640 641 643 644 649 653 654 661 662 670 671 672 673 679 680
+     694 695 697 698 699 700 703 720 723 724 726 730 733 735 739 744 746 748
+     753 756 755 758 760 761 762 770 780 785 787 789 792 798 799 802 805 807
+     811 812 814 815 816 821 823 825 830 836 837 842 844 845 848 850 851 852
+     853 857 859 862 864 865 866 868 872 873 874 876 877 878 880 881 882 883
+     884 885 886 887 888 895 903 905 907 909 910 940 941 942 946 948 954 955
+     956 959 962 965 968 971 972 973 974 982 983 984 986 987 988 989 991 993
+     994 996 997 999 1001 1009 1012 1016 1024 1025 1026 1030 1031 1032 1036
+     1037 1038 1053 1063 1064 1065 1067 1069 1072 1075 1077 1078 1079 1080
+     1083 1084 1095 1103 1105 1107 1111 1119 1139 1140 1141 1143 1144 1146
+     1147 1150 1151 1153 1154 1158 1159 1168 1170 1172 1174 1175 1176 1184
+     1185 1186 1187 1188 1190 1191 1192 1193 1194 1197 1200 1207 1213 1214
+     1225 1226 1228 1230 1231 1233 1235 1237 1238 1241 1245 1248 1249 1251
+     1256 1257 1262 1266 1303 1306 1309 1310 1314 1321 1327 1328 1332 1333
+     1334 1335 1339 1340 1341 1342 1348 1353 1357 1360 1362 1364 1368 1373
+     1378 1381 1384 1390 1391 1392 1395 1400 1402 1404 1405 1406 1409 1412
+     1415 1421 1424 1426 1431 1434 1437 1440 1445 1446 1448 1450 1453 1459
+     1461 1463 1465 1471 1473 1474 1475 1477 1479 1481 1483 1526 1527 1528
+     1529 1530 1533 1534 1535 1537 1538 1540 1546 1553 1555 1556 1557 1558
+     1559 1560 1561 1562 1563 1566 1567 1568 1569 1573 1575 1579 1581 1583
+     1585 1587 1590 1591 1594 1596 1598 1599 1600 1601 1603 1604 1606 1609
+     1610 1612 1613 1615 1616 1617 1618 1620 1621 1623 1624 1626 1627 1629
+     1630 1634 1637 1638 1639 1642 1643 1647 1650 1652 1653 1657 1658 1659
+     1666 1668 1669 1671 1681 1682 1684 1685 1686 1689 1691 1693 1694 1699
+     1703 1704 1705 1707 1709 1711 1713 1718 1725 1726 1728 1729 1730 1731
+     1734 1737 1740)))
 
 (define texturecraft-git-crates
   (git-crate-selection
@@ -3676,70 +3773,70 @@
      ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/ui")
      ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/update")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/window")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-winit")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint_default_fonts")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 "."))))
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-winit")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint_default_fonts")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 "."))))
 
 (define craft-anything-cargo-inputs
   (crate-selection
    %crates
    '(3 6 9 10 11 16 19 22 25 29 30 32 36 37 46 52 54 55 57 58 59 60 61 62 63
-     66 67 71 72 73 74 76 79 80 81 83 84 85 86 88 89 90 91 94 95 96 97 98 105
-     108 109 110 111 113 114 119 122 123 125 129 131 133 134 135 162 163 164
-     165 166 167 168 169 173 175 176 177 187 188 193 196 199 201 202 203 204
-     205 209 213 215 216 218 222 223 227 233 234 236 237 238 239 241 243 245
-     248 250 252 254 253 255 256 258 263 269 272 275 276 277 278 279 280 281
-     282 283 284 285 286 287 288 289 290 291 292 297 298 299 300 301 302 304
-     308 311 326 327 328 336 340 348 349 351 353 354 355 356 357 359 360 361
-     362 363 364 365 366 367 368 369 377 379 385 387 389 391 393 394 396 398
-     399 401 403 404 405 407 409 411 413 414 415 418 420 426 428 429 431 432
-     433 434 445 447 449 450 451 456 457 458 465 467 474 475 476 479 485 486
-     487 488 493 494 495 497 499 500 501 502 503 504 505 506 525 526 527 528
-     529 530 533 535 538 539 547 549 550 554 555 556 557 558 560 561 566 568
-     569 574 575 576 577 588 590 591 593 595 597 600 614 620 623 625 626 628
-     630 635 637 638 642 643 645 647 649 650 651 652 658 660 671 672 673 674
-     675 676 677 690 691 693 694 695 696 699 701 716 717 719 720 721 725 726
-     729 730 735 737 740 742 743 744 745 746 747 750 751 749 752 754 755 756
-     766 769 779 780 781 783 789 790 791 797 799 802 803 804 806 807 808 810
-     811 813 815 816 817 819 824 825 826 827 828 829 831 832 833 834 836 837
-     840 842 843 844 845 847 848 849 850 851 852 853 854 855 856 857 858 859
-     860 861 862 863 864 865 866 867 869 870 871 872 873 874 875 876 877 878
-     879 880 882 884 887 888 892 895 896 897 899 901 905 907 908 909 910 911
-     912 913 914 915 916 917 918 919 920 921 922 923 924 926 932 933 934 945
-     947 948 951 952 954 955 957 958 960 961 963 964 965 966 967 968 969 970
-     973 975 976 977 978 979 980 981 982 984 986 987 988 989 990 992 993 994
-     998 1002 1005 1007 1009 1014 1015 1019 1023 1024 1025 1029 1030 1031 1032
-     1035 1033 1037 1040 1039 1046 1057 1058 1060 1062 1065 1071 1072 1073
-     1075 1076 1077 1078 1079 1081 1084 1088 1091 1094 1096 1097 1098 1107
-     1110 1114 1127 1128 1129 1130 1132 1133 1136 1139 1140 1142 1143 1146
-     1148 1151 1157 1159 1160 1162 1164 1165 1167 1170 1172 1173 1174 1175
-     1176 1178 1179 1180 1181 1182 1183 1185 1186 1189 1193 1194 1196 1199
-     1200 1201 1202 1203 1204 1214 1215 1217 1218 1219 1222 1226 1227 1230
-     1232 1233 1234 1235 1236 1238 1239 1240 1244 1245 1247 1250 1254 1255
-     1291 1293 1296 1297 1305 1307 1308 1311 1314 1315 1316 1319 1320 1321
-     1322 1326 1327 1328 1329 1330 1332 1334 1337 1343 1353 1355 1358 1360
-     1365 1367 1370 1376 1377 1378 1386 1389 1390 1391 1392 1398 1399 1401
-     1409 1411 1416 1417 1420 1423 1426 1431 1432 1434 1438 1443 1446 1449
-     1450 1451 1452 1454 1455 1457 1459 1460 1461 1463 1465 1467 1469 1474
-     1476 1478 1488 1489 1490 1492 1493 1494 1495 1496 1497 1498 1499 1500
-     1501 1502 1503 1504 1505 1507 1510 1512 1513 1514 1515 1516 1517 1518
-     1519 1520 1521 1522 1523 1524 1526 1527 1533 1538 1539 1541 1542 1543
-     1544 1545 1546 1548 1549 1551 1552 1553 1554 1555 1558 1560 1563 1565
-     1566 1567 1569 1572 1576 1578 1580 1581 1582 1583 1585 1586 1588 1591
-     1592 1594 1595 1597 1598 1599 1600 1602 1603 1605 1606 1608 1609 1611
-     1612 1613 1615 1616 1617 1618 1619 1620 1624 1625 1626 1634 1637 1638
-     1639 1640 1645 1646 1647 1648 1649 1650 1652 1653 1656 1658 1659 1661
-     1664 1665 1666 1667 1668 1670 1671 1672 1673 1675 1676 1680 1684 1686
-     1687 1689 1690 1691 1692 1694 1705 1707 1708 1712 1715 1717 1718 1720
-     1721 1723 1724)))
+     66 67 71 72 73 74 76 79 80 81 83 84 85 87 89 90 91 92 95 96 97 98 99 108
+     111 112 113 114 116 117 123 126 127 129 133 135 137 138 139 166 167 168
+     169 170 171 172 173 177 179 180 181 191 192 198 201 204 206 207 208 209
+     210 214 218 220 221 223 227 228 232 238 239 241 242 243 244 246 248 250
+     253 255 257 259 258 260 261 263 268 274 277 280 281 282 283 284 285 286
+     287 288 289 290 291 292 293 294 295 296 297 303 304 305 306 307 308 310
+     314 317 332 333 334 342 346 354 355 357 359 360 361 362 363 365 366 367
+     368 369 370 371 372 373 374 375 383 385 391 393 395 397 399 400 402 404
+     405 407 409 410 411 413 415 417 419 420 421 424 426 432 434 435 437 439
+     440 441 452 453 454 455 456 461 462 463 470 473 480 481 482 485 491 492
+     493 494 499 500 501 503 505 506 507 508 509 510 511 512 531 532 533 534
+     535 536 538 540 543 544 552 554 555 559 560 561 562 563 565 566 571 573
+     574 579 580 581 582 593 595 596 598 600 602 605 619 623 626 628 629 631
+     633 638 640 641 645 646 648 650 652 653 654 655 661 663 674 675 676 677
+     678 679 680 694 695 697 698 699 700 703 705 720 721 723 724 725 729 730
+     733 734 739 741 744 746 748 749 750 752 753 756 757 755 758 760 761 762
+     772 775 785 786 787 789 797 798 799 805 807 810 811 812 814 815 816 818
+     819 821 823 824 825 827 832 833 834 835 836 837 839 840 841 842 844 845
+     848 850 851 852 853 855 856 857 858 859 860 861 862 863 864 865 866 867
+     868 869 870 871 872 873 874 875 877 878 879 880 881 882 883 884 885 886
+     887 888 890 892 895 896 900 903 904 905 907 909 913 915 916 917 918 919
+     920 921 922 923 924 925 926 927 928 929 930 931 932 934 940 941 942 952
+     954 955 958 959 961 962 964 965 967 968 970 971 972 973 974 975 976 977
+     980 982 983 984 985 986 987 988 989 991 993 994 995 996 997 999 1000 1001
+     1005 1009 1012 1014 1016 1021 1022 1026 1030 1031 1032 1036 1037 1038
+     1039 1042 1040 1044 1047 1046 1053 1064 1065 1067 1069 1072 1078 1079
+     1080 1082 1083 1084 1085 1086 1088 1091 1095 1098 1101 1103 1104 1105
+     1119 1122 1125 1138 1139 1140 1141 1143 1144 1147 1150 1151 1153 1154
+     1157 1159 1162 1168 1170 1171 1173 1175 1176 1178 1181 1183 1184 1185
+     1186 1187 1189 1190 1191 1192 1193 1194 1196 1197 1200 1204 1205 1207
+     1210 1211 1212 1213 1214 1215 1225 1226 1228 1229 1230 1233 1237 1238
+     1241 1244 1245 1246 1247 1248 1250 1251 1252 1256 1257 1259 1262 1266
+     1267 1303 1306 1309 1310 1318 1320 1321 1324 1327 1328 1329 1332 1333
+     1334 1335 1339 1340 1341 1342 1343 1345 1347 1350 1356 1366 1368 1371
+     1373 1378 1381 1384 1390 1391 1392 1400 1403 1404 1405 1406 1412 1413
+     1415 1424 1426 1431 1432 1435 1438 1441 1446 1447 1449 1453 1458 1460
+     1463 1464 1465 1466 1468 1469 1471 1473 1474 1475 1477 1479 1481 1483
+     1488 1490 1492 1502 1503 1504 1506 1507 1508 1509 1510 1511 1512 1513
+     1514 1515 1516 1517 1518 1519 1521 1524 1526 1527 1528 1529 1530 1531
+     1532 1533 1534 1535 1536 1537 1538 1540 1541 1547 1552 1553 1555 1556
+     1557 1558 1559 1560 1562 1563 1565 1566 1567 1568 1569 1573 1575 1579
+     1581 1583 1585 1587 1590 1594 1596 1598 1599 1600 1601 1603 1604 1606
+     1609 1610 1612 1613 1615 1616 1617 1618 1620 1621 1623 1624 1626 1627
+     1629 1630 1631 1633 1634 1636 1637 1638 1639 1643 1644 1645 1653 1656
+     1657 1658 1659 1664 1665 1666 1667 1668 1669 1671 1672 1675 1677 1678
+     1680 1682 1683 1684 1685 1686 1688 1689 1690 1691 1693 1694 1698 1702
+     1704 1705 1707 1708 1709 1710 1712 1723 1725 1726 1729 1731 1733 1734
+     1736 1737 1739 1740)))
 
 (define craft-anything-git-crates
   (git-crate-selection
@@ -3750,146 +3847,146 @@
   (crate-selection
    %crates
    '(4 7 12 14 17 20 23 26 30 36 37 42 46 51 52 54 55 57 58 59 60 61 62 63 67
-     72 73 74 76 79 80 81 84 85 86 88 89 90 91 92 93 94 95 96 97 98 108 109
-     111 113 114 119 122 123 128 129 133 134 135 160 162 164 165 166 167 168
-     170 171 172 173 175 176 177 183 192 196 198 200 201 203 204 205 209 215
-     227 233 234 236 238 239 241 245 248 252 254 253 255 256 258 260 264 275
-     276 292 297 298 299 300 301 304 311 312 314 326 330 332 334 336 339 348
-     349 351 352 353 354 355 356 357 359 360 361 363 364 365 366 367 368 381
-     383 398 403 404 407 410 412 413 414 415 416 417 426 428 429 432 433 434
-     445 447 449 450 453 455 457 458 460 461 465 467 475 476 479 484 485 486
-     487 488 490 495 497 498 499 500 501 503 504 505 506 507 508 509 510 525
-     526 527 528 529 530 536 537 538 539 543 544 545 548 549 550 554 555 556
-     557 558 559 560 563 564 565 566 568 569 570 574 575 576 587 588 590 591
-     597 600 612 613 615 618 620 621 622 623 625 626 628 630 631 633 635 637
-     638 640 641 644 647 649 650 652 654 658 666 667 668 669 670 671 672 673
-     674 676 677 679 681 683 686 687 690 691 693 694 695 696 699 716 719 720
-     722 724 725 726 729 732 733 735 739 740 742 743 744 745 746 747 748 750
-     751 749 752 753 755 756 767 774 779 781 783 789 790 791 797 798 799 803
-     804 806 807 808 813 815 816 817 821 829 834 836 837 840 842 843 844 845
-     847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864
-     865 866 867 869 870 871 872 873 874 875 876 877 878 879 880 887 888 892
-     894 896 897 899 901 902 930 931 932 933 934 936 941 945 947 948 949 952
-     955 958 961 963 964 965 966 967 968 969 973 975 976 977 978 979 980 981
-     982 984 986 987 989 990 992 994 1000 1001 1002 1003 1004 1005 1009 1019
-     1023 1024 1025 1029 1030 1031 1034 1040 1039 1046 1057 1058 1060 1062
-     1065 1066 1067 1071 1072 1073 1075 1079 1081 1084 1088 1091 1093 1096
-     1097 1098 1107 1110 1112 1128 1129 1130 1132 1134 1135 1136 1138 1140
-     1142 1143 1147 1148 1151 1157 1158 1164 1165 1173 1174 1175 1176 1177
-     1179 1180 1181 1183 1186 1187 1189 1196 1201 1202 1203 1204 1214 1215
-     1217 1218 1219 1222 1223 1226 1227 1229 1233 1234 1235 1236 1239 1240
-     1244 1245 1247 1254 1255 1257 1290 1291 1292 1296 1297 1304 1305 1308
-     1310 1311 1312 1313 1314 1315 1319 1320 1321 1322 1326 1327 1328 1329
-     1330 1331 1332 1333 1334 1343 1352 1355 1357 1360 1362 1363 1365 1367
-     1370 1376 1377 1378 1380 1381 1386 1389 1390 1391 1392 1395 1398 1400
-     1406 1409 1411 1416 1418 1421 1423 1426 1428 1429 1431 1432 1434 1438
-     1444 1447 1448 1450 1451 1457 1459 1460 1461 1463 1465 1467 1469 1512
-     1513 1514 1515 1516 1517 1518 1519 1520 1521 1522 1523 1524 1526 1527
-     1534 1537 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549 1551 1552
-     1553 1554 1555 1558 1560 1563 1565 1566 1567 1569 1572 1573 1576 1578
-     1580 1581 1583 1585 1588 1589 1591 1594 1597 1599 1602 1605 1608 1611
-     1614 1616 1618 1619 1620 1623 1624 1627 1633 1634 1635 1638 1639 1640
-     1645 1646 1647 1649 1650 1652 1653 1660 1661 1664 1666 1667 1668 1671
-     1673 1675 1676 1680 1684 1686 1687 1689 1691 1692 1694 1703 1707 1708
-     1709 1712 1715 1718 1721 1724)))
+     72 73 74 76 79 80 81 84 85 87 89 90 91 92 93 94 95 96 97 98 99 111 112
+     114 116 117 123 126 127 132 133 137 138 139 164 166 168 169 170 171 172
+     174 175 176 177 179 180 181 187 197 201 203 205 206 208 209 210 214 220
+     232 238 239 241 243 244 246 250 253 257 259 258 260 261 263 265 269 280
+     281 297 303 304 305 306 307 310 317 318 320 332 336 338 340 342 345 354
+     355 357 358 359 360 361 362 363 365 366 367 369 370 371 372 373 374 387
+     389 404 409 410 413 416 418 419 420 421 422 423 432 434 435 439 440 441
+     452 453 454 455 458 460 462 463 465 466 470 473 481 482 485 490 491 492
+     493 494 496 501 503 504 505 506 507 509 510 511 512 513 514 515 516 531
+     532 533 534 535 536 541 542 543 544 548 549 550 553 554 555 559 560 561
+     562 563 564 565 568 569 570 571 573 574 575 579 580 581 592 593 595 596
+     602 605 617 618 620 621 623 624 625 626 628 629 631 633 634 636 638 640
+     641 643 644 647 650 652 653 655 657 661 669 670 671 672 673 674 675 676
+     677 679 680 683 685 687 690 691 694 695 697 698 699 700 703 720 723 724
+     726 728 729 730 733 736 737 739 743 744 746 748 749 750 752 753 754 756
+     757 755 758 759 761 762 773 780 785 787 789 797 798 799 805 806 807 811
+     812 814 815 816 821 823 824 825 829 837 842 844 845 848 850 851 852 853
+     855 856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872
+     873 874 875 877 878 879 880 881 882 883 884 885 886 887 888 895 896 900
+     902 904 905 907 909 910 938 939 940 941 942 943 948 952 954 955 956 959
+     962 965 968 970 971 972 973 974 975 976 980 982 983 984 985 986 987 988
+     989 991 993 994 996 997 999 1001 1007 1008 1009 1010 1011 1012 1016 1026
+     1030 1031 1032 1036 1037 1038 1041 1047 1046 1053 1064 1065 1067 1069
+     1072 1073 1074 1078 1079 1080 1082 1086 1088 1091 1095 1098 1100 1103
+     1104 1105 1119 1122 1123 1139 1140 1141 1143 1145 1146 1147 1149 1151
+     1153 1154 1158 1159 1162 1168 1169 1175 1176 1184 1185 1186 1187 1188
+     1190 1191 1192 1194 1197 1198 1200 1207 1212 1213 1214 1215 1225 1226
+     1228 1229 1230 1233 1234 1237 1238 1240 1245 1246 1247 1248 1251 1252
+     1256 1257 1259 1266 1267 1269 1302 1303 1305 1309 1310 1317 1318 1321
+     1323 1324 1325 1326 1327 1328 1332 1333 1334 1335 1339 1340 1341 1342
+     1343 1344 1345 1346 1347 1356 1365 1368 1370 1373 1375 1376 1378 1381
+     1384 1390 1391 1392 1394 1395 1400 1403 1404 1405 1406 1409 1412 1414
+     1420 1424 1426 1431 1433 1436 1438 1441 1443 1444 1446 1447 1449 1453
+     1459 1461 1462 1464 1465 1471 1473 1474 1475 1477 1479 1481 1483 1526
+     1527 1528 1529 1530 1531 1532 1533 1534 1535 1536 1537 1538 1540 1541
+     1548 1551 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1565 1566
+     1567 1568 1569 1573 1575 1579 1581 1583 1585 1587 1590 1591 1594 1596
+     1598 1599 1601 1603 1606 1607 1609 1612 1615 1617 1620 1623 1626 1629
+     1632 1634 1637 1638 1639 1642 1643 1646 1652 1653 1654 1657 1658 1659
+     1664 1665 1666 1668 1669 1671 1672 1679 1680 1682 1684 1685 1686 1689
+     1691 1693 1694 1698 1702 1704 1705 1707 1709 1710 1712 1721 1725 1726
+     1727 1729 1731 1734 1737 1740)))
 
 (define craft-launcher-git-crates
   (git-crate-selection
    %git-checkouts
    '(("craft-ai-agents" "0.1.0" "git+https://github.com/storytold/craft-ai-integrations?rev=0d76ea02a06299a5a6eee1993863fbcafe9c2cc3#0d76ea02a06299a5a6eee1993863fbcafe9c2cc3" 0 "crates/ai-agents")
      ("craft-ai-mcp" "0.1.0" "git+https://github.com/storytold/craft-ai-integrations?rev=0d76ea02a06299a5a6eee1993863fbcafe9c2cc3#0d76ea02a06299a5a6eee1993863fbcafe9c2cc3" 0 "crates/ai-mcp")
-     ("craft-appkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/appkit")
-     ("craft-atomic" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/atomic")
-     ("craft-behavior" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/behavior")
-     ("craft-cloud-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/cloud-ui")
-     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/codepage")
-     ("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/docpath")
-     ("craft-flags" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/flags")
-     ("craft-font-catalog" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/font-catalog")
-     ("craft-font-manager" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/font-manager")
-     ("craft-font-os-windows" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/font-os-windows")
-     ("craft-font-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/font-store")
-     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/fonts-build")
-     ("craft-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/host")
-     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/i18n")
-     ("craft-keymap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/keymap")
+     ("craft-appkit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/appkit")
+     ("craft-atomic" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/atomic")
+     ("craft-behavior" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/behavior")
+     ("craft-cloud-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/cloud-ui")
+     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/codepage")
+     ("craft-docpath" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/docpath")
+     ("craft-flags" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/flags")
+     ("craft-font-catalog" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/font-catalog")
+     ("craft-font-manager" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/font-manager")
+     ("craft-font-os-windows" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/font-os-windows")
+     ("craft-font-store" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/font-store")
+     ("craft-fonts-build" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/fonts-build")
+     ("craft-host" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/host")
+     ("craft-i18n" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/i18n")
+     ("craft-keymap" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/keymap")
      ("craft-nightly" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=1f6c3a21f85ed96f8fd4ddd5a959d4e1edbedb24#1f6c3a21f85ed96f8fd4ddd5a959d4e1edbedb24" 6 "crates/nightly")
-     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/pdf")
-     ("craft-platform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/platform")
-     ("craft-quit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/quit")
-     ("craft-settings" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/settings")
-     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/svg")
-     ("craft-theme" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/theme")
-     ("craft-tracked" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/tracked")
-     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui")
-     ("craft-ui-canvas" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-canvas")
-     ("craft-ui-contract" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-contract")
-     ("craft-ui-macros" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-macros")
-     ("craft-ui-panels" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-panels")
-     ("craft-ui-patterns" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-patterns")
-     ("craft-ui-shell" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-shell")
-     ("craft-ui-widgets" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/ui-widgets")
-     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/update")
-     ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/win32")
-     ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/window")
-     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 25 "crates/xml")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui-winit")
-     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_extras")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/epaint_default_fonts")
-     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/geom")
-     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 38 "crates/pathops")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 ".")
-     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_demo_lib")
-     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_inspection")
-     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 33 "crates/egui_system_font_provider"))))
+     ("craft-pdf" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/pdf")
+     ("craft-platform" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/platform")
+     ("craft-quit" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/quit")
+     ("craft-settings" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/settings")
+     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/svg")
+     ("craft-theme" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/theme")
+     ("craft-tracked" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/tracked")
+     ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui")
+     ("craft-ui-canvas" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-canvas")
+     ("craft-ui-contract" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-contract")
+     ("craft-ui-macros" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-macros")
+     ("craft-ui-panels" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-panels")
+     ("craft-ui-patterns" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-patterns")
+     ("craft-ui-shell" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-shell")
+     ("craft-ui-widgets" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/ui-widgets")
+     ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/update")
+     ("craft-win32" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/win32")
+     ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/window")
+     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de994d8ddfbd4cb78a1b05d690bd86e41c680ca4#de994d8ddfbd4cb78a1b05d690bd86e41c680ca4" 24 "crates/xml")
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui-winit")
+     ("egui_extras" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_extras")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/epaint_default_fonts")
+     ("vectorcraft-geom" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/geom")
+     ("vectorcraft-pathops" "0.18.0" "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e" 37 "crates/pathops")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 ".")
+     ("egui_demo_lib" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_demo_lib")
+     ("egui_inspection" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_inspection")
+     ("egui_system_font_provider" "0.37.0" "git+https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908e0f304896f9658d239a7b29cf8af1564" 32 "crates/egui_system_font_provider"))))
 
 (define materialcraft-cargo-inputs
   (crate-selection
    %crates
    '(5 8 13 15 18 21 24 27 30 36 46 51 52 54 55 63 66 68 72 73 74 76 78 79 80
-     81 84 85 86 88 89 90 91 94 95 96 97 98 107 108 109 114 119 120 122 123
-     129 133 134 135 162 164 165 166 167 168 173 176 183 184 190 201 203 204
-     209 228 233 234 236 237 239 242 245 250 254 253 255 256 258 275 293 297
-     298 299 300 301 304 311 317 319 321 326 329 340 341 348 349 354 355 356
-     357 359 360 361 368 369 398 407 413 414 415 427 428 429 432 433 434 436
-     445 447 449 450 457 459 460 461 465 467 475 476 480 485 486 487 490 494
-     495 497 498 499 500 501 502 503 504 525 526 527 528 529 530 533 539 540
-     541 542 548 550 551 552 553 554 555 556 557 558 560 566 568 569 574 575
-     576 590 591 597 600 612 613 620 622 623 625 626 628 630 632 633 635 637
-     638 640 641 646 650 651 653 658 659 667 668 669 670 671 672 676 677 690
-     691 693 694 695 696 700 716 719 720 722 726 729 731 736 740 742 743 747
-     750 749 752 754 755 757 774 779 782 783 786 790 791 794 797 799 803 804
-     806 807 808 813 815 817 828 829 834 836 837 840 842 843 844 845 849 851
-     854 856 857 858 860 864 865 866 869 870 872 873 874 875 876 877 878 879
-     880 887 893 895 897 900 901 902 932 933 934 939 941 947 948 949 952 955
-     958 961 963 964 965 966 967 975 976 977 979 980 981 982 984 986 987 989
-     990 992 994 1002 1005 1009 1017 1018 1019 1023 1024 1025 1029 1030 1031
-     1046 1056 1057 1058 1060 1062 1065 1070 1071 1072 1074 1076 1077 1088
-     1090 1092 1096 1097 1098 1102 1105 1108 1110 1112 1128 1129 1130 1132
-     1134 1135 1136 1139 1140 1142 1143 1147 1148 1157 1159 1161 1163 1164
-     1165 1173 1174 1175 1176 1177 1179 1180 1181 1182 1183 1186 1189 1196
-     1202 1203 1214 1215 1217 1218 1219 1222 1226 1227 1231 1233 1236 1237
-     1239 1244 1245 1247 1250 1254 1257 1291 1293 1296 1297 1308 1314 1315
-     1319 1320 1321 1322 1326 1327 1328 1329 1331 1333 1335 1340 1346 1347
-     1349 1351 1355 1360 1365 1367 1370 1376 1377 1378 1381 1386 1389 1390
-     1391 1392 1395 1398 1401 1407 1409 1412 1416 1419 1422 1425 1427 1430
-     1431 1433 1435 1439 1444 1447 1449 1451 1457 1459 1460 1462 1464 1466
-     1468 1470 1512 1513 1514 1515 1516 1519 1520 1521 1523 1525 1526 1532
-     1539 1541 1542 1543 1544 1545 1546 1547 1548 1549 1554 1558 1560 1563
-     1565 1566 1567 1569 1572 1573 1576 1578 1580 1581 1582 1583 1585 1586
-     1588 1591 1592 1594 1595 1597 1598 1599 1600 1602 1603 1605 1606 1608
-     1609 1611 1612 1616 1618 1619 1620 1623 1624 1628 1633 1634 1638 1639
-     1640 1647 1649 1650 1652 1653 1662 1664 1666 1667 1668 1671 1674 1675
-     1677 1681 1685 1686 1687 1689 1690 1691 1693 1695 1696 1704 1707 1708
-     1710 1712 1713 1715 1719 1722 1724)))
+     81 84 85 87 89 90 91 92 95 96 97 98 99 110 111 112 117 123 124 126 127
+     133 137 138 139 166 168 169 170 171 172 177 180 187 188 194 206 208 209
+     214 233 238 239 241 242 244 247 250 255 259 258 260 261 263 280 298 303
+     304 305 306 307 310 317 323 325 327 332 335 346 347 354 355 360 361 362
+     363 365 366 367 374 375 404 413 419 420 421 433 434 435 439 440 441 443
+     452 453 454 455 462 464 465 466 470 473 481 482 486 491 492 493 496 500
+     501 503 504 505 506 507 508 509 510 531 532 533 534 535 536 538 544 545
+     546 547 553 555 556 557 558 559 560 561 562 563 565 571 573 574 579 580
+     581 595 596 602 605 617 618 623 625 626 628 629 631 633 635 636 638 640
+     641 643 644 649 653 654 656 661 662 670 671 672 673 674 675 679 680 694
+     695 697 698 699 700 704 720 723 724 726 730 733 735 740 744 746 748 753
+     756 755 758 760 761 763 780 785 788 789 792 798 799 802 805 807 811 812
+     814 815 816 821 823 825 836 837 842 844 845 848 850 851 852 853 857 859
+     862 864 865 866 868 872 873 874 877 878 880 881 882 883 884 885 886 887
+     888 895 901 903 905 908 909 910 940 941 942 946 948 954 955 956 959 962
+     965 968 970 971 972 973 974 982 983 984 986 987 988 989 991 993 994 996
+     997 999 1001 1009 1012 1016 1024 1025 1026 1030 1031 1032 1036 1037 1038
+     1053 1063 1064 1065 1067 1069 1072 1077 1078 1079 1081 1083 1084 1095
+     1097 1099 1103 1104 1105 1109 1113 1120 1122 1123 1139 1140 1141 1143
+     1145 1146 1147 1150 1151 1153 1154 1158 1159 1168 1170 1172 1174 1175
+     1176 1184 1185 1186 1187 1188 1190 1191 1192 1193 1194 1197 1200 1207
+     1213 1214 1225 1226 1228 1229 1230 1233 1237 1238 1242 1245 1248 1249
+     1251 1256 1257 1259 1262 1266 1269 1303 1306 1309 1310 1321 1327 1328
+     1332 1333 1334 1335 1339 1340 1341 1342 1344 1346 1348 1353 1359 1360
+     1362 1364 1368 1373 1378 1381 1384 1390 1391 1392 1395 1400 1403 1404
+     1405 1406 1409 1412 1415 1421 1424 1427 1431 1434 1437 1440 1442 1445
+     1446 1448 1450 1454 1459 1461 1463 1465 1471 1473 1474 1476 1478 1480
+     1482 1484 1526 1527 1528 1529 1530 1533 1534 1535 1537 1539 1540 1546
+     1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1568 1573 1575 1579
+     1581 1583 1585 1587 1590 1591 1594 1596 1598 1599 1600 1601 1603 1604
+     1606 1609 1610 1612 1613 1615 1616 1617 1618 1620 1621 1623 1624 1626
+     1627 1629 1630 1634 1637 1638 1639 1642 1643 1647 1652 1653 1657 1658
+     1659 1666 1668 1669 1671 1672 1681 1682 1684 1685 1686 1689 1692 1693
+     1695 1699 1703 1704 1705 1707 1708 1709 1711 1713 1714 1722 1725 1726
+     1728 1729 1730 1731 1735 1738 1740)))
 
 (define materialcraft-git-crates
   (git-crate-selection
@@ -3903,90 +4000,90 @@
      ("craft-ui" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/ui")
      ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/update")
      ("craft-window" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6e03f65bf45181db77ba6229716e6624db9eb25b#6e03f65bf45181db77ba6229716e6624db9eb25b" 12 "crates/window")
-     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/ecolor")
-     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/eframe")
-     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui")
-     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-wgpu")
-     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui-winit")
-     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_glow")
-     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/egui_kittest")
-     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/emath")
-     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint")
-     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 31 "crates/epaint_default_fonts")
-     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 41 "."))))
+     ("ecolor" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/ecolor")
+     ("eframe" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/eframe")
+     ("egui" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui")
+     ("egui-wgpu" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-wgpu")
+     ("egui-winit" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui-winit")
+     ("egui_glow" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_glow")
+     ("egui_kittest" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/egui_kittest")
+     ("emath" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/emath")
+     ("epaint" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint")
+     ("epaint_default_fonts" "0.37.0" "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a" 30 "crates/epaint_default_fonts")
+     ("winit" "0.30.13" "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc" 40 "."))))
 
 (define anicraft-cargo-inputs
   (crate-selection
    %crates
    '(5 8 13 15 18 21 24 27 30 36 37 40 42 44 46 47 50 52 54 55 58 59 60 61 62
-     68 73 74 76 79 80 81 84 85 86 88 89 90 91 94 95 96 97 98 109 114 119 121
-     122 123 129 133 134 135 136 138 140 142 144 146 148 159 162 164 165 167
-     168 173 176 186 190 201 203 204 209 216 218 221 222 224 225 228 234 236
-     237 238 242 245 250 254 253 255 256 258 263 264 266 269 271 275 293 298
-     299 300 301 304 311 323 324 340 349 354 355 356 357 359 360 361 368 373
-     374 380 386 388 390 392 395 398 402 406 407 413 414 419 421 423 425 427
-     428 429 432 433 434 437 438 444 445 447 449 450 457 459 462 465 473 475
-     476 480 482 485 486 487 488 495 496 497 499 500 501 503 504 525 526 528
-     529 530 533 539 548 550 554 555 556 557 558 560 566 568 569 573 574 575
-     576 582 588 590 591 597 600 606 607 609 610 611 619 624 627 629 634 636
-     639 647 648 650 651 658 665 673 675 676 677 690 691 693 694 695 696 697
-     699 719 720 726 729 730 731 736 740 742 743 747 750 749 752 754 755 756
-     769 779 782 783 788 790 791 797 800 801 802 803 804 806 807 808 813 815
-     817 823 825 828 829 830 831 834 836 837 839 840 842 843 844 845 846 848
-     849 851 852 853 854 856 857 858 860 864 865 866 869 870 872 873 874 875
-     876 877 878 879 880 887 888 890 895 897 899 901 902 932 933 934 939 947
-     948 949 951 952 954 955 957 958 960 961 964 965 966 967 975 976 977 979
-     980 981 982 984 986 987 990 992 993 994 1002 1005 1009 1012 1013 1019
-     1020 1023 1024 1025 1029 1030 1031 1036 1038 1041 1046 1057 1058 1060
-     1062 1065 1071 1072 1074 1079 1081 1083 1084 1086 1088 1096 1098 1106
-     1112 1128 1129 1130 1132 1133 1136 1139 1141 1142 1143 1147 1148 1153
-     1157 1159 1164 1165 1173 1174 1175 1176 1177 1179 1180 1181 1183 1186
-     1190 1196 1202 1203 1214 1215 1217 1219 1222 1226 1227 1228 1231 1233
-     1236 1238 1239 1244 1245 1248 1250 1254 1259 1261 1263 1265 1267 1269
-     1271 1273 1274 1276 1278 1280 1282 1284 1286 1288 1291 1293 1295 1296
-     1297 1306 1307 1308 1309 1314 1315 1318 1319 1320 1321 1322 1326 1327
-     1328 1329 1335 1337 1346 1356 1361 1365 1367 1371 1376 1377 1378 1381
-     1383 1386 1389 1391 1392 1394 1395 1396 1398 1401 1407 1409 1411 1416
-     1419 1422 1423 1430 1431 1433 1434 1435 1439 1444 1447 1449 1451 1457
-     1459 1460 1461 1463 1465 1467 1469 1471 1472 1473 1477 1479 1481 1483
-     1485 1487 1491 1508 1511 1512 1513 1514 1515 1516 1519 1520 1521 1523
-     1524 1526 1530 1533 1539 1541 1542 1543 1544 1545 1546 1547 1548 1549
-     1554 1558 1560 1563 1565 1566 1567 1569 1572 1576 1578 1580 1581 1583
-     1585 1588 1591 1594 1597 1599 1602 1605 1608 1611 1613 1616 1618 1619
-     1620 1624 1628 1633 1634 1638 1639 1640 1647 1649 1650 1652 1662 1664
-     1666 1667 1668 1671 1674 1675 1676 1681 1685 1686 1687 1689 1690 1691
-     1693 1695 1705 1707 1708 1712 1713 1715 1716 1719 1722 1724)))
+     68 73 74 76 79 80 81 84 85 87 89 90 91 92 95 96 97 98 99 112 117 123 125
+     126 127 133 137 138 139 140 142 144 146 148 150 152 163 166 168 169 171
+     172 177 180 190 194 206 208 209 214 221 223 226 227 229 230 233 239 241
+     242 243 247 250 255 259 258 260 261 263 268 269 271 274 276 280 298 304
+     305 306 307 310 317 329 330 346 355 360 361 362 363 365 366 367 374 379
+     380 386 392 394 396 398 401 404 408 412 413 419 420 425 427 429 431 433
+     434 435 439 440 441 444 445 451 452 453 454 455 462 464 467 470 479 481
+     482 486 488 491 492 493 494 501 502 503 505 506 507 509 510 531 532 534
+     535 536 538 544 553 555 559 560 561 562 563 565 571 573 574 578 579 580
+     581 587 593 595 596 602 605 611 612 614 615 616 622 627 630 632 637 639
+     642 650 651 653 654 661 668 676 678 679 680 694 695 697 698 699 700 701
+     703 723 724 730 733 734 735 740 744 746 748 753 756 755 758 760 761 762
+     775 785 788 789 796 798 799 805 808 809 810 811 812 814 815 816 821 823
+     825 831 833 836 837 838 839 842 844 845 847 848 850 851 852 853 854 856
+     857 859 860 861 862 864 865 866 868 872 873 874 877 878 880 881 882 883
+     884 885 886 887 888 895 896 898 903 905 907 909 910 940 941 942 946 954
+     955 956 958 959 961 962 964 965 967 968 971 972 973 974 982 983 984 986
+     987 988 989 991 993 994 997 999 1000 1001 1009 1012 1016 1019 1020 1026
+     1027 1030 1031 1032 1036 1037 1038 1043 1045 1048 1053 1064 1065 1067
+     1069 1072 1078 1079 1081 1086 1088 1090 1091 1093 1095 1103 1105 1118
+     1123 1139 1140 1141 1143 1144 1147 1150 1152 1153 1154 1158 1159 1164
+     1168 1170 1175 1176 1184 1185 1186 1187 1188 1190 1191 1192 1194 1197
+     1201 1207 1213 1214 1225 1226 1228 1230 1233 1237 1238 1239 1242 1245
+     1248 1250 1251 1256 1257 1260 1262 1266 1271 1273 1275 1277 1279 1281
+     1283 1285 1286 1288 1290 1292 1294 1296 1298 1300 1303 1306 1308 1309
+     1310 1319 1320 1321 1322 1327 1328 1331 1332 1333 1334 1335 1339 1340
+     1341 1342 1348 1350 1359 1369 1374 1378 1381 1385 1390 1391 1392 1395
+     1397 1400 1403 1405 1406 1408 1409 1410 1412 1415 1421 1424 1426 1431
+     1434 1437 1438 1445 1446 1448 1449 1450 1454 1459 1461 1463 1465 1471
+     1473 1474 1475 1477 1479 1481 1483 1485 1486 1487 1491 1493 1495 1497
+     1499 1501 1505 1522 1525 1526 1527 1528 1529 1530 1533 1534 1535 1537
+     1538 1540 1544 1547 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563
+     1568 1573 1575 1579 1581 1583 1585 1587 1590 1594 1596 1598 1599 1601
+     1603 1606 1609 1612 1615 1617 1620 1623 1626 1629 1631 1634 1637 1638
+     1639 1643 1647 1652 1653 1657 1658 1659 1666 1668 1669 1671 1681 1682
+     1684 1685 1686 1689 1692 1693 1694 1699 1703 1704 1705 1707 1708 1709
+     1711 1713 1723 1725 1726 1729 1730 1731 1732 1735 1738 1740)))
 
 (define anicraft-git-crates
   (git-crate-selection
    %git-checkouts
-   '(("craft-anicraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=08da5e1486ee640de1d2cccd8fe8dd32b1d3b62c#08da5e1486ee640de1d2cccd8fe8dd32b1d3b62c" 4 "crates/anicraft-format")
-     ("craft-audio" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 26 "crates/audio")
+   '(("craft-anicraft-format" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=08da5e1486ee640de1d2cccd8fe8dd32b1d3b62c#08da5e1486ee640de1d2cccd8fe8dd32b1d3b62c" 3 "crates/anicraft-format")
+     ("craft-audio" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 25 "crates/audio")
      ("craft-cfb" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b67b9f90c50091a3090f93fa054c34e409edba11#b67b9f90c50091a3090f93fa054c34e409edba11" 20 "crates/cfb")
-     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/codepage")
-     ("craft-csv" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/csv")
-     ("craft-gif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/gif")
-     ("craft-html" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/html")
+     ("craft-codepage" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/codepage")
+     ("craft-csv" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/csv")
+     ("craft-gif" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/gif")
+     ("craft-html" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/html")
      ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=55b1d7f3c598b600a130ae63f4a40334a230ae7b#55b1d7f3c598b600a130ae63f4a40334a230ae7b" 10 "crates/image-codecs")
-     ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/image-codecs")
+     ("craft-image-codecs" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/image-codecs")
      ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=55b1d7f3c598b600a130ae63f4a40334a230ae7b#55b1d7f3c598b600a130ae63f4a40334a230ae7b" 10 "crates/jpeg")
-     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/jpeg")
+     ("craft-jpeg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/jpeg")
      ("craft-lottie" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=83cb1133dd2bdd0d655ba2300f88863f0f53db0b#83cb1133dd2bdd0d655ba2300f88863f0f53db0b" 13 "crates/lottie")
-     ("craft-media" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 26 "crates/media")
-     ("craft-media" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=fd91be74f078d7062945ff6512cf65afea0c73ac#fd91be74f078d7062945ff6512cf65afea0c73ac" 28 "crates/media")
+     ("craft-media" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 25 "crates/media")
+     ("craft-media" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=fd91be74f078d7062945ff6512cf65afea0c73ac#fd91be74f078d7062945ff6512cf65afea0c73ac" 27 "crates/media")
      ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=55b1d7f3c598b600a130ae63f4a40334a230ae7b#55b1d7f3c598b600a130ae63f4a40334a230ae7b" 10 "crates/metadata")
-     ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/metadata")
-     ("craft-mime" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/mime")
-     ("craft-palette" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de97c35f2b2af01c62371647e57a6affeab456fd#de97c35f2b2af01c62371647e57a6affeab456fd" 24 "crates/palette")
-     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d20a82481b1f7b1d32c818b19c620338af9755d3#d20a82481b1f7b1d32c818b19c620338af9755d3" 23 "crates/svg")
-     ("craft-text" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/text")
+     ("craft-metadata" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/metadata")
+     ("craft-mime" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/mime")
+     ("craft-palette" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=de97c35f2b2af01c62371647e57a6affeab456fd#de97c35f2b2af01c62371647e57a6affeab456fd" 23 "crates/palette")
+     ("craft-svg" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d20a82481b1f7b1d32c818b19c620338af9755d3#d20a82481b1f7b1d32c818b19c620338af9755d3" 22 "crates/svg")
+     ("craft-text" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/text")
      ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=55b1d7f3c598b600a130ae63f4a40334a230ae7b#55b1d7f3c598b600a130ae63f4a40334a230ae7b" 10 "crates/tiff")
-     ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 27 "crates/tiff")
+     ("craft-tiff" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=f0f4758c01581d79577b9bf5046c06f4e77b1f18#f0f4758c01581d79577b9bf5046c06f4e77b1f18" 26 "crates/tiff")
      ("craft-update" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=6ac2a6a34ae83fc0f0bfb25a569ba6388b72266a#6ac2a6a34ae83fc0f0bfb25a569ba6388b72266a" 11 "crates/update")
-     ("craft-video" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=fd91be74f078d7062945ff6512cf65afea0c73ac#fd91be74f078d7062945ff6512cf65afea0c73ac" 28 "crates/video")
+     ("craft-video" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=fd91be74f078d7062945ff6512cf65afea0c73ac#fd91be74f078d7062945ff6512cf65afea0c73ac" 27 "crates/video")
      ("craft-webp" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=0c144b7d983899d4b5b281046dd03a8b1ab35fbb#0c144b7d983899d4b5b281046dd03a8b1ab35fbb" 5 "crates/webp")
      ("craft-xfl" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b67b9f90c50091a3090f93fa054c34e409edba11#b67b9f90c50091a3090f93fa054c34e409edba11" 20 "crates/xfl")
      ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=b67b9f90c50091a3090f93fa054c34e409edba11#b67b9f90c50091a3090f93fa054c34e409edba11" 20 "crates/xml")
-     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d20a82481b1f7b1d32c818b19c620338af9755d3#d20a82481b1f7b1d32c818b19c620338af9755d3" 23 "crates/xml")
-     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 26 "crates/xml")
+     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=d20a82481b1f7b1d32c818b19c620338af9755d3#d20a82481b1f7b1d32c818b19c620338af9755d3" 22 "crates/xml")
+     ("craft-xml" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=e2bf53f2bdba4828e21097774a568ed9c74b0004#e2bf53f2bdba4828e21097774a568ed9c74b0004" 25 "crates/xml")
      ("craft-zip" "0.1.0" "git+https://github.com/storytold/craft-libs?rev=83cb1133dd2bdd0d655ba2300f88863f0f53db0b#83cb1133dd2bdd0d655ba2300f88863f0f53db0b" 13 "crates/zip"))))
