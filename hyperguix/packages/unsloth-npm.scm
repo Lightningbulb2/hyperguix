@@ -601,8 +601,8 @@
                      "064xj301n78kipsbh378w76a2jvikxg7i5cixckg4b0sikxl01m2")
         (npm-tarball "cose-base/-/cose-base-2.2.0.tgz"
                      "1a3dvq3j34y1lcfrawn6gylqjzqvxbp4cj6aihaxrwmp60dcjbk1")
-        (npm-tarball "cross-spawn/-/cross-spawn-7.0.6.tgz"
-                     "1siqxlydjwpihy7klgd15cah56vsmxrdm3q90gndyfj1vh63530q")
+        (npm-tarball "cross-spawn/-/cross-spawn-7.1.2.tgz"
+                     "00f1cipnj5w6kf3q2qziv4gaq5w2h16kqq33ml62ahrqxwx5a404")
         (npm-tarball "cssesc/-/cssesc-3.0.0.tgz"
                      "0hqp21y2h4089cwrfk6c2hszimk7k4nn74ciwx2hhmk4nwirb99i")
         (npm-tarball "csstype/-/csstype-3.2.3.tgz"
