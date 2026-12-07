@@ -434,8 +434,8 @@ engines.  @command{texturecraft-cli} bakes and exports from the command line,
 and includes an MCP server for AI agents."))
 
 (define-public materialcraft
-  (craft-app "materialcraft" "0.4.1" "65f7bfd3e5f40d695d03162285879f0f8079ff6c"
-             "0h6563l1235yrwgnasic8s0lzh5wj4lcmbss1flim1p5bdzkliw8"
+  (craft-app "materialcraft" "0.5.0" "c913d46dd0d04061be13b885212dc366e6a89123"
+             "0abyrvg5kg9rwglv34z78zrvw6163i280vh484s58gfy4myb04n2"
              #:cargo-inputs materialcraft-cargo-inputs
              #:git-crates materialcraft-git-crates
              #:fonts (craft-fonts "3d9ab3a132ed0eff457e424226a435a901da30d3"
