@@ -237,8 +237,8 @@ and a render queue.  @command{effectcraft-cli} renders projects from the
 command line."))
 
 (define-public filmcraft
-  (craft-app "filmcraft" "0.21.0" "1d72183dba1a424c16404741982472f98e294253"
-             "1n6zc8h5wlwli2vn035hyy3scpsf27g3ggkd7694zw54x32c7jvd"
+  (craft-app "filmcraft" "0.21.1" "b2853f13f27f3bafdaf96666f9c5f121bf98f7df"
+             "1vd4xb5q131nshlm5pc939zr83f486pvlc9cgjc6mzrq1xcv8abj"
              #:cargo-inputs filmcraft-cargo-inputs
              #:git-crates filmcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
