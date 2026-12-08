@@ -419,8 +419,8 @@ and saves PPTX presentations.  @command{deckcraft-cli} converts and renders
 decks from the command line."))
 
 (define-public texturecraft
-  (craft-app "texturecraft" "0.7.1" "f245cab2aa6789dc4fa0f0dc7d236ef9b1b68261"
-             "06q9lad7ffyb6a23nri2jrg775q2vdjk53w68rgd06qhqf0rifhr"
+  (craft-app "texturecraft" "0.7.2" "49d74b4ef81a6beb263d30ce4526777a29dc33cc"
+             "02zpsvazqaqkhgzwqcxd8b4i2jlhsrnrd64w5f5fly8b2ralkgsc"
              #:cargo-inputs texturecraft-cargo-inputs
              #:git-crates texturecraft-git-crates
              #:fonts (craft-fonts "aced4137c022f1f587624d48e81ec77e1914a9cc"
