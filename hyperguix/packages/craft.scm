@@ -465,8 +465,8 @@ onion skinning and a vector drawing stage.  @command{anicraft-cli} renders
 and converts animations from the command line."))
 
 (define-public craft-anything
-  (craft-app "craft-anything" "0.6.1" "48a9c5a60ff83ff620f98661339be6281a7debc6"
-             "0vislijzag60m3cw7nclqkg0n282mlhprljxwp5a2prwhfnnn9bp"
+  (craft-app "craft-anything" "0.7.0" "147ae6fec8af767c5e90dc190794c2610431d52e"
+             "16cdjd2fimgv6bsx4z49avms2bxrhdnfz58j08sdi68zbzzy39gx"
              #:cargo-inputs craft-anything-cargo-inputs
              #:git-crates craft-anything-git-crates
              ;; Its oxc crates (JavaScript analysis) use APIs stabilized in
