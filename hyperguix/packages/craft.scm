@@ -321,8 +321,8 @@ are kept.  @command{pdfcraft-cli} inspects and renders PDF files from the
 command line."))
 
 (define-public wordcraft
-  (craft-app "wordcraft" "0.20.2" "683cf4f8c89b7cad951f6189aa57696f8acd20a4"
-             "155l2rbd0p2z3khbrjzh25a69szlhkwg5v94kjl8p44nyd9i3b1y"
+  (craft-app "wordcraft" "0.21.0" "261c6192c03d90fe6de6ca2ccd4beae37f865159"
+             "03wjajlxlfp1h3b3v3jn9inw73zbv0pqvpbacpy3bq4ap6z3i2s2"
              #:cargo-inputs wordcraft-cargo-inputs
              #:git-crates wordcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
