@@ -39,7 +39,7 @@ The channel depends on nonguix (`.guix-channel`): several packages use its
 | `bfme.scm` | `bfme-aio-launcher` | BFME All In One Launcher under Wine (nonfree; upstream's own builds) |
 | `gamescope.scm` | `gamescope` 3.17.0, `heroic-nvidia-new-feature-gamescope` | Heroic with gamescope inside its FHS container |
 | `claude-desktop.scm` | `claude-desktop` | Anthropic's official Linux beta, repackaged (nonfree) |
-| `unsloth.scm` | `unsloth` 0.1.931-beta | Unsloth Desktop, running and training AI models locally, built from source; on the first start it downloads its Python backend (about 15 GB) into `~/.unsloth`, which needs `/lib64/ld-linux-x86-64.so.2` |
+| `unsloth.scm` | `unsloth` 0.1.932-beta | Unsloth Desktop, running and training AI models locally, built from source; on the first start it downloads its Python backend (about 15 GB) into `~/.unsloth`, which needs `/lib64/ld-linux-x86-64.so.2` |
 | `chrome-remote-desktop.scm` | `chrome-remote-desktop`, `chrome-remote-desktop-service-type` | Google's host, virtual Xfce desktop (nonfree; currently disabled in the config) |
 | `openrazer.scm` | `openrazer-kernel-modules`, `%openrazer-keyboard-services` | `razerkbd` only, patched to put the BlackWidow (1532:011a) in driver mode so M1–M5 send F13–F17 |
 | `gpu-unlock.scm` | `gpu-unlock`, `gpu-unlock-firmware`, `%gpu-unlock-services` | full-rate FP16/BF16/TF32 tensor cores on GeForce RTX 20/30/40 (kernel module; firmware from NVIDIA 610.43.03 is nonfree); see *Others* |

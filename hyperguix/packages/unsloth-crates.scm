@@ -186,7 +186,7 @@
      ("hex" "0.4.3" "0w1a4davm1lgzpamwnba907aysmlrnygbqmfis2mqjx5m552a93z")
      ("hmac" "0.13.0" "0gw6avmix6ah63lf70dapxhml4dlcakl9f2lnm6b0hdf6abvq0v3")
      ("html5ever" "0.39.0" "1f5pphabfbywvvf6xy86cc31803182zlp546kshwkk7s0wc7d8a6")
-     ("http" "1.5.0" "1q4wpz5hb4cf37g3jrdyffrpa6ngidmd9wrfph92fddzprl3b3ci")
+     ("http" "1.6.0" "01bwhmdilbfw6wznrrsikz44yfig4nncicx5za11fbc0hb8c4zd0")
      ("http-body" "1.0.1" "111ir5k2b9ihz5nr9cz7cwm7fnydca7dx4hc7vr16scfzghxrzhy")
      ("http-body-util" "0.1.3" "0jm6jv4gxsnlsi1kzdyffjrj8cfr3zninnxpw73mvkxy4qzdj8dh")
      ("httparse" "1.10.1" "11ycd554bw2dkgw0q61xsa7a4jn1wb1xbfacmf3dbwsikvkkvgvd")
