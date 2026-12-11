@@ -205,8 +205,8 @@ fonts it lists (CJK, Arabic, Thai, ...) through CRAFT_FONTS_DIR."
     (license (list license:expat license:asl2.0 license:silofl1.1))))
 
 (define-public photocraft
-  (craft-app "photocraft" "0.24.4" "62a9c809db93892fd8307ff9d35264e18452db34"
-             "130vhwsqddpi40chp7rdb6wwsx243m688z8lah615i1j4ljj4ncl"
+  (craft-app "photocraft" "0.24.6" "3d66f4ef4448acd3ff969884df052d4b8cacf2f7"
+             "1nn2gq6krqc89c1r7a44cdjvlgb8vcw8s5w6r0cq3fhh08nkrmn7"
              #:cargo-inputs photocraft-cargo-inputs
              #:git-crates photocraft-git-crates
              ;; As in upstream's release builds: open HEIC/HEIF photos.
