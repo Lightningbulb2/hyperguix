@@ -31,7 +31,7 @@ The channel depends on nonguix (`.guix-channel`): several packages use its
 | `craft.scm` | `photocraft`, `effectcraft`, `filmcraft`, `pdfcraft`, `lightcraft`, `vectorcraft`, `gridcraft`, `wordcraft`, `soundcraft`, `cadcraft`, `figcraft`, `designcraft`, `deckcraft`, `texturecraft`, `materialcraft`, `anicraft`, `craft-anything`, `craft-launcher` | the storytold "Craft" suite, each with its `*-cli` |
 | `solidcraft.scm` | `solidcraft` 0.61.0 (with `solidcraft-cli`) | Tangency Labs' parametric 3D CAD; crates in `solidcraft-crates.scm` |
 | `ladybird.scm` | `ladybird` 2026.49.2 (alpha releases), plus private Skia 148, ANGLE, ffmpeg 9, LLVM libc headers, curl+OpenSSL | Qt 6 UI; its sandbox needs Landlock (`lsm=landlock,...` kernel argument) |
-| `scrcpy.scm`, `scrcpy-gui.scm` | `scrcpy` 5.0.1, `scrcpy-gui` 4.1.0 | Android mirroring |
+| `scrcpy.scm`, `scrcpy-gui.scm` | `scrcpy` 5.1, `scrcpy-gui` 4.1.0 | Android mirroring |
 | `faforever.scm` | `faforever-client` 1.0.2 | Rust/Tauri FAF client |
 | `pandora-launcher.scm` | `pandora-launcher` 6.0.0 | Minecraft launcher on Guix JDKs |
 | `r2modman.scm` | `r2modman` 3.2.21 | built from source, runs on nonguix's Electron 38 |

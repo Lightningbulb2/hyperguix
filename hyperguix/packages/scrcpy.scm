@@ -22,7 +22,7 @@
   #:use-module (gnu packages video)
   #:use-module (gnu packages xdisorg))
 
-(define %scrcpy-version "5.0.1")
+(define %scrcpy-version "5.1")
 
 ;; Upstream pins this digest in install_release.sh.
 (define scrcpy-server-prebuilt
@@ -32,10 +32,10 @@
                         %scrcpy-version "/scrcpy-server-v" %scrcpy-version))
     (file-name (string-append "scrcpy-server-" %scrcpy-version))
     (sha256
-     (base32 "0dn57gjn5dizpzbrgf31g969ka9bi0h12d6zx4gj3m8ik3vvckkn"))))
+     (base32 "0f8pbkqlg3j3ds42lc2x5b6y9zd0l92fyzjdngrms0afcg4q5nvs"))))
 
 (define-public scrcpy
-  (let ((commit "a60891aea193d92e7e5c3942700eca63f9d19a5f"))
+  (let ((commit "3d624f8bab1295f3e8afc104296024128f62189a"))
     (package
       (name "scrcpy")
       (version %scrcpy-version)
@@ -47,7 +47,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "062fnhm5pj39cxygs276zqw780blfw6rf850r442iw587a63fsyf"))))
+          (base32 "0pa9iybpfrzmmnqc5yvsf7clvbkcdx74ryaqki319r9mhyl26vip"))))
       (build-system meson-build-system)
       (arguments
        (list
