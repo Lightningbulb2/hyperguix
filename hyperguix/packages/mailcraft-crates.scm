@@ -295,6 +295,8 @@
      ("hkdf" "0.13.0" "061halz93gjbshffck2xzrrz9rmkch95rvwn5ipqd2y6433jdaja")
      ("hmac" "0.12.1" "0pmbr069sfg76z7wsssfk5ddcqd9ncp79fyz6zcm6yn115yc6jbc")
      ("hmac" "0.13.0" "0gw6avmix6ah63lf70dapxhml4dlcakl9f2lnm6b0hdf6abvq0v3")
+     ("hybrid-array" "0.2.3" "1afjq3ap0p1lal70x5pmcpa6pqpzhqcddmlq59kgijad8l2milzj")
+     ("hybrid-array" "0.3.1" "1bvn7l7gm20kska9z48incsac6x0r6rsbbs7bkm1s2cm329ia7c9")
      ("hybrid-array" "0.4.15" "05wsyp2n5gyf49qk51mblj9qyb15aay74m6fwmf74mpv1pqn9y17")
      ("idea" "0.5.1" "0xv4hd9mgrwgzfl7cc5nlwyahm9yni5z9dwb3c1z5mqr8h05fm87")
      ("ident_case" "1.0.1" "0fac21q6pwns8gh1hz3nbq15j8fi441ncl6w4vlnd1cmc55kiq5r")
@@ -322,6 +324,7 @@
      ("js-sys" "0.3.106" "1icwmpjw54lb7vg5926k5y4y5jbiih0zxhwgjwnzn475v90xk0vq")
      ("k256" "0.13.4" "06s1lxjp49zgmbxnfdy2kajyklbkl4s3jvdvy0amg552padr3qzn")
      ("keccak" "0.1.6" "0lynp77kk3xw5kbdnmpc4wzx3qqn9cyfvg5prfb3sfnfik4ww9nb")
+     ("kem" "0.3.0-pre.0" "17r3vy8pmij1wqrps53lmvdzxfnhyzn6v5kz3aq6gnrp0d3lb1ib")
      ("keyboard-types" "0.8.3" "13dj6jsk4rr4kqghlxyr3ql7ajfrg65awc1h4c21mris80xqbghg")
      ("keyring-core" "1.1.0" "0xzfrnw9c5lk9qqw2r96qdnq5x3d29ix97990pa3dpp0p8fqa718")
      ("khronos-egl" "6.0.0" "0xnzdx0n1bil06xmh8i1x6dbxvk7kd2m70bbm6nw1qzc43r1vbka")
@@ -350,6 +353,8 @@
      ("minimal-lexical" "0.2.1" "16ppc5g84aijpri4jzv14rvcnslvlpphbszc7zzp6vfkddf4qdb8")
      ("miniz_oxide" "0.8.9" "05k3pdg8bjjzayq3rf0qhpirq9k37pxnasfn4arbs17phqn6m9qz")
      ("miniz_oxide" "0.9.1" "0k2bgjzk2sbsynpsv4wizwxbqp6vs7g08y5anbkrh3l6a15bqgxn")
+     ("ml-dsa" "0.0.4" "1nyn59m0802vl7bwbajpa3a75ssrqhgh6dycxfpiw07j79j4cjmc")
+     ("ml-kem" "0.2.3" "13x1jcwsaixbr1ln2yg22gwqk4szx2vin0rj0a64jdacywyrpr4d")
      ("moxcms" "0.8.1" "0jz4fd5f7pdn1rngqc96lxriqjkym1lswdhdbjr037s8p9ac31dv")
      ("muda" "0.22.0" "1ap0lybkf8f5qpk2blzxgps9g2zapgrvvvsn9jj2141qwmdnfxd7")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
@@ -576,6 +581,7 @@
      ("skrifa" "0.44.0" "0s5a3fnyrxfv514vjjrn268lyhihmh5nb9fyv7cp4ghx5gbbg6l1")
      ("skrifa" "0.50.0" "1zlxywq79xpg0lym44xg8vpp8rhn3h7pgj3q18yhcfh2lrwacnz8")
      ("slab" "0.4.12" "1xcwik6s6zbd3lf51kkrcicdq2j4c1fw0yjdai2apy9467i0sy8c")
+     ("slh-dsa" "0.0.3" "0rzjlmmh59z4vjc0324zsxjndsfryi968jhhn4yy15wi0ks20bxx")
      ("slotmap" "1.1.1" "0f20xf53zaysx9ydzkwwqm6hsjyb8lj2j6amhg57iln3jcy8rmdx")
      ("smallvec" "1.16.3" "06z0akmcq2zc9qg22dxda298p50gg3di5ggl3y2nllag8ypwhgav")
      ("smithay-client-toolkit" "0.19.2" "05h05hg4dn3v6br5jbdbs5nalk076a64s7fn6i01nqzby2hxwmrl")
@@ -781,7 +787,9 @@
      ("zbus_names" "4.3.4" "0kk250s3x1fxpz9fvhdr64ydbacpn8ah23hy021yhlzzlfs8igyq")
      ("zbus_xml" "5.2.1" "0ak849z0h42zrfvgmddsbim1abiq8vjp9n6w2s90mjh13816qn6i")
      ("zcheapstr" "1.1.0" "0wwlv70bi2rydvvzfq249q6i51mjx85c4m2wxcx1hra5c18yrbyi")
+     ("zerocopy" "0.7.35" "1w36q7b9il2flg0qskapgi9ymgg7p985vniqd09vi0mwib8lz6qv")
      ("zerocopy" "0.8.62" "17asjqfdkqmxsx42myw1x5jlb28m5axlf9ifldqpbiy7dbsjnl46")
+     ("zerocopy-derive" "0.7.35" "0gnf2ap2y92nwdalzz3x7142f2b83sni66l39vxp2ijd6j080kzs")
      ("zerocopy-derive" "0.8.62" "06lx0gigf0j5pvp4dhlrv636b4mib37ijzlcc3i62rdhailj0msl")
      ("zerofrom" "0.1.8" "0wjjdj7gdmd0iq91gzkxl7dlv0nhkk80l4bmdpzh3a1yh48mmh0f")
      ("zerofrom-derive" "0.1.8" "0jhdy4p9c6ja3dynsdck14g2iilq8ai5ch6nsi455x67ys1lcnzp")
@@ -822,7 +830,7 @@
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
-     316 317 318 319 320 321 322 323 324 325 326 327 328 330 329 331 332 333
+     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 333 332
      334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
@@ -831,9 +839,9 @@
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
-     479 478 480 482 481 483 484 485 486 487 488 489 490 491 492 493 494 495
-     496 497 498 499 500 501 502 503 504 505 506 507 508 509 511 510 512 513
-     514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
+     478 479 480 481 482 484 483 485 487 486 488 489 490 491 492 493 494 495
+     496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
+     514 516 515 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
      550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567
      568 569 570 571 572 573 574 575 576 577 578 579 580 581 582 583 584 585
@@ -843,12 +851,12 @@
      640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657
      658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675
      676 677 678 679 680 681 682 683 684 685 686 687 688 689 690 691 692 693
-     694 696 697 695 699 698 701 702 703 700 705 704 707 708 709 706 711 712
-     713 710 715 714 716 718 717 719 721 722 720 723 725 724 726 727 728 729
-     731 730 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747
+     694 695 696 697 698 699 700 702 703 701 705 704 707 708 709 706 711 710
+     713 714 715 712 717 718 719 716 721 720 722 724 723 725 727 728 726 729
+     731 730 732 733 734 735 737 736 738 739 740 741 742 743 744 745 746 747
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
      766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
-     784 785 786)))
+     784 785 786 787 788 789 790 791 792 793 794)))
 
 (define mailcraft-git-crates
   (git-crate-selection
