@@ -34,7 +34,7 @@ The channel depends on nonguix (`.guix-channel`): several packages use its
 | `scrcpy.scm`, `scrcpy-gui.scm` | `scrcpy` 5.1, `scrcpy-gui` 4.1.0 | Android mirroring |
 | `faforever.scm` | `faforever-client` 1.0.2 | Rust/Tauri FAF client |
 | `pandora-launcher.scm` | `pandora-launcher` 6.0.0 | Minecraft launcher on Guix JDKs |
-| `r2modman.scm` | `r2modman` 3.2.21 | built from source, runs on nonguix's Electron 38 |
+| `r2modman.scm` | `r2modman` 3.2.22 | built from source, runs on nonguix's Electron 38 |
 | `radmin-vpn.scm` | `radmin-vpn-linux`, `wine64-wow64`, `wine64-wow64/prefix-update` | Radmin VPN under Wine; the Wine variants are also used by `bfme.scm` |
 | `bfme.scm` | `bfme-aio-launcher` | BFME All In One Launcher under Wine (nonfree; upstream's own builds) |
 | `gamescope.scm` | `gamescope` 3.17.0, `heroic-nvidia-new-feature-gamescope` | Heroic with gamescope inside its FHS container |
