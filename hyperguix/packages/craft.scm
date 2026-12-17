@@ -368,8 +368,8 @@ instruments, and CLAP plug-ins.  @command{soundcraft-cli} edits, converts and
 bounces sessions from the command line."))
 
 (define-public cadcraft
-  (craft-app "cadcraft" "0.21.0" "8c0f7658a3cadea9c9b303bd1cc80b5108328bc6"
-             "1799ly77g65fdcz96mw16jn8axcfky0bhwnd0glanz457zq76n50"
+  (craft-app "cadcraft" "0.22.1" "298515c692d8e90ad93683275c3fbb76b3a4a687"
+             "0dxxxrack4whamxpkf3krq05p9yl86nvj3g1d9hx8sj5whfs5kva"
              #:cargo-inputs cadcraft-cargo-inputs
              #:git-crates cadcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
