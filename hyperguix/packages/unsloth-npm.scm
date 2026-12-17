@@ -75,6 +75,8 @@
                      "035bjfnkbzf1ybsw8kw45wsaw0mr61s2n8bp8k63kmpgi784knm6")
         (npm-tarball "@date-fns/tz/-/tz-1.4.1.tgz"
                      "0ahsi31fc0fxr7xx2ialprg7idjnm4h51rwvd35cl5gs67xpsp30")
+        (npm-tarball "@dimforge/rapier3d-compat/-/rapier3d-compat-0.12.0.tgz"
+                     "09kb12pikjadcrcnqczr8pd9hnzzi3aja6p60a5kh4jw6cx1cnc5")
         (npm-tarball "@emnapi/core/-/core-1.10.0.tgz"
                      "08575269hy74mc0kgfilsr49gw6fj80zmrdacwx707r3fch62d38")
         (npm-tarball "@emnapi/core/-/core-1.11.3.tgz"
@@ -371,6 +373,8 @@
                      "106spy2i0jmmjl7g0xyzlizswn91719zim31zn61q9h6vpgsiyy8")
         (npm-tarball "@toolwind/corner-shape/-/corner-shape-0.0.8-3.tgz"
                      "1ykmizynn6zrwsz1pv0c1r6dc6jxjfwbhys3mzhv3vl0wprxb83a")
+        (npm-tarball "@tweenjs/tween.js/-/tween.js-23.1.3.tgz"
+                     "12pbsi7k2r59hwbil1703hwk3x8fih0rls6jxwwr5libr54ahbp9")
         (npm-tarball "@tybys/wasm-util/-/wasm-util-0.10.2.tgz"
                      "04kagp51qh13j0bzm2ddsx16cvk4g0jsh4wsxg61hsnbjnz9r7k8")
         (npm-tarball "@types/canvas-confetti/-/canvas-confetti-1.9.0.tgz"
@@ -467,6 +471,10 @@
                      "0jqdpwav9lmsxiq5s9218vgx1s3972idzbnxb4fyc5pnwwqnjxh1")
         (npm-tarball "@types/react/-/react-19.2.14.tgz"
                      "1lmrdnw8vpymmvmxpcar92y5bmi1cwqxai5kdi6wkla0id9wy3gf")
+        (npm-tarball "@types/stats.js/-/stats.js-0.17.4.tgz"
+                     "1j3fyi8n79vzrbplwgavp90vlayax9gigar1y38yzc1bx4298w9l")
+        (npm-tarball "@types/three/-/three-0.187.0.tgz"
+                     "1jgp4xv1q0bf79kijcxkvsi954fcx6wiybn5shg6bdnwjbbfxgqs")
         (npm-tarball "@types/trusted-types/-/trusted-types-2.0.7.tgz"
                      "1ls194209pvkk4i1hrbwn60jw572x5396nzlgi9gjifbkdnisli8")
         (npm-tarball "@types/unist/-/unist-2.0.11.tgz"
@@ -475,6 +483,8 @@
                      "0hr858rqfsvrf7mv9i830k5zjgh0vp4v1w3fr7ld21wjfcpx63xm")
         (npm-tarball "@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz"
                      "0mskms71k2pzk98mp6j484732xj3y7j3spq3daxpw0xkv87rspfb")
+        (npm-tarball "@types/webxr/-/webxr-0.5.24.tgz"
+                     "0yj8r58c5miipzww0dhm4rkvkvw963mwk2bc3fbsnsbkg7r6r11w")
         (npm-tarball "@typescript-eslint/eslint-plugin/-/eslint-plugin-8.59.2.tgz"
                      "1iayy1cwvdq8y5wdiz9fi2pqjfj4y3jxasljhpv3bf6j40zy3hnx")
         (npm-tarball "@typescript-eslint/parser/-/parser-8.59.2.tgz"
@@ -995,6 +1005,8 @@
                      "1kvbsc4qxab2nvjy21m6qsqxry0pjx103w7y6irwka0g5zrvsyw2")
         (npm-tarball "mermaid/-/mermaid-11.17.2.tgz"
                      "1z8gjngqjlhrym7myfmkabm769cpk0cd3dnb8ngbysy27wng9lka")
+        (npm-tarball "meshoptimizer/-/meshoptimizer-1.1.1.tgz"
+                     "14rmlkzwyczdnvgig87172n2rralh5rnqi2xx2jch4vnyngfyfy2")
         (npm-tarball "micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz"
                      "0h5xnbs0yi7rjvfk207hk7c6r95m8h815q286lhllhpfhj5i3bh5")
         (npm-tarball "micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz"
@@ -1275,6 +1287,8 @@
                      "1s242g2021b0aw5mm6zj35dmmlimc0q5hm2if7sp3d50fysv0qys")
         (npm-tarball "tapable/-/tapable-2.3.3.tgz"
                      "1kcj2yyxxqfy5784s8vq5s3d6313s8sqaqnfi36hx0lrha6w8mss")
+        (npm-tarball "three/-/three-0.187.0.tgz"
+                     "0a07x50ki2ag7r17dy036gr0aaiyizca692dfqcykkyhvqr0hm7z")
         (npm-tarball "tiny-invariant/-/tiny-invariant-1.3.3.tgz"
                      "0j1xbk46bfqr3l8jsc8b637cxnhhzlihl84yfsb3zynsk0f0nskl")
         (npm-tarball "tinyexec/-/tinyexec-1.1.2.tgz"
