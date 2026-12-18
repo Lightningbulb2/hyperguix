@@ -414,7 +414,7 @@
      ("system-configuration" "0.8.0" "1yi80d63xr58482cyv9sm1x4cr8hfa2sj3va18q1gr59ggmkc4sh")
      ("system-configuration-sys" "0.6.0" "1i5sqrmgy58l4704hibjbl36hclddglh73fb3wx95jnmrq81n7cf")
      ("system-deps" "6.2.2" "0j93ryw031n3h8b0nfpj5xwh3ify636xmv8kxianvlyyipmkbrd3")
-     ("tao" "0.37.1" "004lp8d2jyqa2ilbjvnlg6111b8lrzw0amwb0ggnr3h49qgkhzzk")
+     ("tao" "0.37.3" "0wc3lq32lq4lhl0dh70ivfh6y3nkx2jrqi7l9vf71zd2w869rjh2")
      ("tao-macros" "0.1.4" "0jaqpl3n2xsdwzrabcnyg30wjspi8mcpk8ahc7d4am8mk5nynzjz")
      ("tar" "0.4.46" "0h68bc0y1nma3h2ypj28vxc84msjydlrj8rviqwphg00lvcj2qiz")
      ("target-lexicon" "0.12.16" "1cg3bnx1gdkdr5hac1hzxy64fhw4g7dqkd0n3dxy5lfngpr1mi31")
