@@ -81,14 +81,20 @@
                      "08575269hy74mc0kgfilsr49gw6fj80zmrdacwx707r3fch62d38")
         (npm-tarball "@emnapi/core/-/core-1.11.3.tgz"
                      "1pinj41z4adw6vqb41hx2smqqkzr9b7vxnpxb8p74r6gjyhjm41g")
+        (npm-tarball "@emnapi/core/-/core-2.0.0-beta.2.tgz"
+                     "1psygxy9xxlldrri4z52rigjg3hr1ymvgmyg1vjmj7l4pj8983zy")
         (npm-tarball "@emnapi/runtime/-/runtime-1.10.0.tgz"
                      "1s000zngg031kfjw0m7p39p2zcwf9w4jvi2f24ss1pj722198blc")
         (npm-tarball "@emnapi/runtime/-/runtime-1.11.3.tgz"
                      "0jaykdkjap399v92d0krwrc6y068vkxmr6jzsqv18mcbl09qksz6")
+        (npm-tarball "@emnapi/runtime/-/runtime-2.0.0-beta.2.tgz"
+                     "1jq0nzlykyimygyr9ldwk69kqgj40aq6aq4hbbw4dgbhdl25qadj")
         (npm-tarball "@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz"
                      "1fcbx8f56gmnzngg864an4yk6n8y9f9ck7jpayixnbnijszf7r1h")
         (npm-tarball "@emnapi/wasi-threads/-/wasi-threads-1.2.3.tgz"
                      "0cyymjb7zjf7ln2b7mlwqn8cc8hs3asgkzbazl9i7pngivfikz71")
+        (npm-tarball "@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz"
+                     "0471ajhnj4d9qrlc9yn0z54sbwn81xblxnm12lqpcq4a1as39jgl")
         (npm-tarball "@eslint-community/eslint-utils/-/eslint-utils-4.9.1.tgz"
                      "1n6mkwzkdldxvxi6smqjragx38vr33dirsa703qxifg5j56kmp38")
         (npm-tarball "@eslint-community/regexpp/-/regexpp-4.12.2.tgz"
@@ -161,12 +167,12 @@
                      "08yg9n6jhjpcr8qx6xg1yd1kna8gzjp3bagc0wl0rky6sz8941yh")
         (npm-tarball "@napi-rs/canvas/-/canvas-0.1.100.tgz"
                      "1yjv3qwk5mm8lav8cfjz6cackmgfa0z685kdhhvgvrxdsh2cazgc")
-        (npm-tarball "@napi-rs/wasm-runtime/-/wasm-runtime-1.1.5.tgz"
-                     "1w4psmx21470w2452vrd8cwy7liaqc78cqsvpbga1hxn7xdnlk5j")
+        (npm-tarball "@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz"
+                     "058qn3q5pyy8nwfcl4cs57dhn0497k7sryg35m2l6wvi0xzmkz29")
         (npm-tarball "@oxc-project/types/-/types-0.133.0.tgz"
                      "0an3d3piza6whdpnqjxrzvkblbsijv9rgy9dawhznsrr1viqs28j")
-        (npm-tarball "@oxc-project/types/-/types-0.154.0.tgz"
-                     "0d2mqs2iqwjyq50ja17srksg8k60msqli5ndmnbm699swq5xvj38")
+        (npm-tarball "@oxc-project/types/-/types-0.156.0.tgz"
+                     "1g3xi72vcrzja9yhd40x5gfq28aggmxyp3sskfycgjgl4zzy98wy")
         (npm-tarball "@radix-ui/number/-/number-1.1.1.tgz"
                      "1fxfjj54m80k8gbhzc93kh0bmyp6vlwfm288iqspwfsxpk3gr32c")
         (npm-tarball "@radix-ui/primitive/-/primitive-1.1.3.tgz"
@@ -291,16 +297,18 @@
                      "04gz6an3z96gh8m3mz49ifvavkwcmdxz5gi3735yc4s992wvz49r")
         (npm-tarball "@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.0.3.tgz"
                      "0xpyb1ykll8xa0wcjyp3hja8d72vsncsb6j1r5h8d4n5av4bljvq")
-        (npm-tarball "@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.14.tgz"
-                     "0kjr2411r8wjbgjiq8wrdz2w5dvafpb0l8avj1mwg4sjkzyp4m1n")
+        (npm-tarball "@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.19.tgz"
+                     "0gnqf4ph37d83pgy54cl2pdl0rvgamr26wb5gdqfr4is8a6hy68f")
         (npm-tarball "@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.0.3.tgz"
                      "0rx72n59g2lahx668847brydfdv0cgii9kjdlrbvgsxjqv7wzblz")
-        (npm-tarball "@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.14.tgz"
-                     "0w5ls4d7mdr2m6jspzhsp609yyc5xg06aqxy71iqmxnv63bpwh34")
+        (npm-tarball "@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.19.tgz"
+                     "0m3pm44gxjpy96z6gfr9ywl7p6b6gspdmvmvniqmisar8s7j7hdi")
         (npm-tarball "@rolldown/pluginutils/-/pluginutils-1.0.0-rc.7.tgz"
                      "1j3scm70mzb6y8v3fi7d60qkb9lsh7hbzcl0k12rz82ppagap4by")
         (npm-tarball "@rolldown/pluginutils/-/pluginutils-1.0.1.tgz"
                      "001ldr3l4winhwh98kmy28jg497xc95jw5qwhs75my9p7m1b7z0k")
+        (npm-tarball "@rolldown/pluginutils/-/pluginutils-1.1.2.tgz"
+                     "1x9pkgyc7izxb6q14k01j5r57xy6ikrkhkz7a4i8wxac2ppvf18p")
         (npm-tarball "@shikijs/core/-/core-3.23.0.tgz"
                      "144ddbrwga53qq4qp56la50yaadys5gnb88n5w3l6j6nzpkipyfg")
         (npm-tarball "@shikijs/engine-javascript/-/engine-javascript-3.23.0.tgz"
@@ -375,8 +383,8 @@
                      "1ykmizynn6zrwsz1pv0c1r6dc6jxjfwbhys3mzhv3vl0wprxb83a")
         (npm-tarball "@tweenjs/tween.js/-/tween.js-23.1.3.tgz"
                      "12pbsi7k2r59hwbil1703hwk3x8fih0rls6jxwwr5libr54ahbp9")
-        (npm-tarball "@tybys/wasm-util/-/wasm-util-0.10.2.tgz"
-                     "04kagp51qh13j0bzm2ddsx16cvk4g0jsh4wsxg61hsnbjnz9r7k8")
+        (npm-tarball "@tybys/wasm-util/-/wasm-util-0.10.5.tgz"
+                     "16alr54xhn2ivw88p1vh24sizfjn2j3bvdllqpsk69fx7y435pig")
         (npm-tarball "@types/canvas-confetti/-/canvas-confetti-1.9.0.tgz"
                      "1hjq8qqgw8bjy7n0ch7ffw5bf6398003x4gnf6qpwdpvr10ca9pv")
         (npm-tarball "@types/d3-array/-/d3-array-3.2.2.tgz"
@@ -1137,8 +1145,8 @@
                      "0i3fmvdn7arlr7w87iwxpy50vkkacqdnwhfrr35p6kkd2nxxsmzb")
         (npm-tarball "postcss-selector-parser/-/postcss-selector-parser-7.1.6.tgz"
                      "1djpnvs1n97ng6d20if6fja4ad9lrgaqkwqndz9di4amikwh7ja8")
-        (npm-tarball "postcss/-/postcss-8.5.30.tgz"
-                     "1ha23hcgcpjz38f6biq5k49yak9njaxqvkw6d5jgnskvf6w2jps9")
+        (npm-tarball "postcss/-/postcss-8.5.35.tgz"
+                     "1w0gz6bbgpgry57h4m9fr7x114kxlxmwc6nx75arfg64xl89kdl8")
         (npm-tarball "prelude-ls/-/prelude-ls-1.2.1.tgz"
                      "14fjp2mzgn4a705pkwggdy3dib854q0rvlmylpyjz18zgwwzrs0l")
         (npm-tarball "process-nextick-args/-/process-nextick-args-2.0.1.tgz"
@@ -1221,8 +1229,8 @@
                      "0736p9krss2aljck6a02fzvjqj385awvy2dyz42f8scyiim2x5al")
         (npm-tarball "rolldown/-/rolldown-1.0.3.tgz"
                      "106akvida31xf790vn3w5cf3yrh6qqskgkd6qcw7qi4xfvhrb4ik")
-        (npm-tarball "rolldown/-/rolldown-1.2.14.tgz"
-                     "0gg50v47dfbm9bcpi1vg7q7x7nbmvcbdm8sqdfd9rysv3p52y54w")
+        (npm-tarball "rolldown/-/rolldown-1.2.19.tgz"
+                     "0g6lm4nzm84jd32n7g9n7p8zsy73lj6vrjn5khf3d34kbh3gba7r")
         (npm-tarball "roughjs/-/roughjs-4.6.6.tgz"
                      "1357ic0hc7q8p9zhqy19h20wamv0h5scf9c5hyxdvdziqfr76f1p")
         (npm-tarball "rw/-/rw-1.3.3.tgz"
@@ -1253,8 +1261,8 @@
                      "0vk5z074q5dnwbgd15q6jh43zx5wrqnnqb8siy17f5w36sn682rf")
         (npm-tarball "sonner/-/sonner-2.0.7.tgz"
                      "13yflz7rhk8l9y8sl0icr5fg9363k8p286xsvkl3h3c9bp9ms3zb")
-        (npm-tarball "source-map-js/-/source-map-js-1.2.2.tgz"
-                     "18vi9pzfif85palsp4pwbri4n3xi8a9zws3nvb55csrsgj7czj05")
+        (npm-tarball "source-map-js/-/source-map-js-1.3.0.tgz"
+                     "13g0xqd41d66rshgp40jp5nn8r7jvcc95yj146275w1xwf72rd4k")
         (npm-tarball "space-separated-tokens/-/space-separated-tokens-2.0.2.tgz"
                      "0rqbjdjw5d96g9pl3vyn9h02wp5igql8wjh5pgmmr5wkcplwr1mk")
         (npm-tarball "sprintf-js/-/sprintf-js-1.0.3.tgz"
@@ -1373,8 +1381,8 @@
                      "036zw2hdpk4hj7mjrv588cldpd8xkaj6pvidcngsxjfwv0psvnx0")
         (npm-tarball "victory-vendor/-/victory-vendor-37.3.6.tgz"
                      "10sl5580j4yrqdn60j9j1b22qrp7hqz7r9wjk144rjhgln411lzw")
-        (npm-tarball "vite/-/vite-8.3.4.tgz"
-                     "1radkfqlcjhrb6fppakj9c1wvnbn9f8ixhclm5w3drfj8cn5nwzq")
+        (npm-tarball "vite/-/vite-8.3.8.tgz"
+                     "12vk142wjw4drrrm0b33x3y1cn1n3s3dakgprjqp16w83yj4xccn")
         (npm-tarball "warning/-/warning-4.0.3.tgz"
                      "16nlh84yi3zdqagry16p2rnnij0238k1w6bw9vf5a4lahdmx8szd")
         (npm-tarball "web-namespaces/-/web-namespaces-2.0.1.tgz"
