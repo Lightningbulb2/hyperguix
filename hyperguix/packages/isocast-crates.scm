@@ -10,8 +10,11 @@
    '(("ab_glyph" "0.2.32" "1hkc7y8yjd261d5cm9771dawnwc26rgdlniv3jysb3n3f9s4bh01")
      ("ab_glyph_rasterizer" "0.1.10" "065n6bj7kqk6f12336lm87fqmvf4lxg7rkg2j56nix228jmgnvrn")
      ("accesskit" "0.24.1" "0863s1yvjk5f0a3ka46jhkaayaaqahi7dv80004nhpvybbwggdyk")
+     ("accesskit" "0.25.2" "1gjin3fwx41nyp84x5y88lwzvwnr92yx5llyqxl5bzf550fkv22f")
+     ("accesskit_android" "0.9.1" "1ma51ba8mnilmv1rdf98nnpff7yh7f53hgzfrv1x0813l8hj97q3")
      ("accesskit_atspi_common" "0.19.1" "0dnnazin69358bnyrnlq6bczifxrxw10na6mj9qdyikz17js0g82")
      ("accesskit_consumer" "0.38.0" "0ic2z39avgqp2c26pkav3pq1whw5cw220ig4683xg1vgz4va442x")
+     ("accesskit_consumer" "0.39.3" "0gd4zkqgk1y93skadxmqrv1wifm384g3mai7rxn2bg5yyzvlrhnk")
      ("accesskit_ios" "0.1.2" "10s066xx26cjj5s9sms6zma7hsk4xdf1n3qcl7ldz278djglw33m")
      ("accesskit_macos" "0.26.3" "0xk0bg2xlw89c0nlv9np4x283j1d58qldjcsmyb9431zniixq0nf")
      ("accesskit_unix" "0.22.1" "0brnj55m13xlw6si1qd7v01r723cpiqjdvwlx3pmxqq273nmdq83")
@@ -24,6 +27,8 @@
      ("aes-gcm" "0.10.3" "1lgaqgg1gh9crg435509lqdhajg1m2vgma6f7fdj1qa2yyh10443")
      ("ahash" "0.8.12" "0xbsp9rlm5ki017c0w6ay8kjwinwm8knjncci95mii30rmwz25as")
      ("aho-corasick" "1.1.5" "1fhjkp2nbs7gg4y1b68hpc8028rpax8aiscfh9b60q78m4pn90n9")
+     ("alloc-no-stdlib" "2.0.4" "1cy6r2sfv5y5cigv86vms7n5nlwhx1rbyxwcraqnmm1rxiib2yyc")
+     ("alloc-stdlib" "0.2.4" "159iyap790nflvdhl1gbkxp9l5w4x7qp5ybg01wx490jx4cs0xhf")
      ("allocator-api2" "0.2.21" "08zrzs022xwndihvzdn78yqarv2b9696y67i6h78nla3ww87jgb8")
      ("android-activity" "0.6.1" "1k8v4mw8kijvmjmqwr05cjvk2arklx2968bjjpa5szc5aaq1nahg")
      ("android-build" "0.1.4" "1draxp3bf45k3jafvabgjc84ghhgmz5fmqngq71rgl1aml29kz7r")
@@ -38,6 +43,7 @@
      ("anstyle-wincon" "3.0.11" "0zblannm70sk3xny337mz7c6d8q8i24vhbqi42ld8v7q1wjnl7i9")
      ("anyhow" "1.0.104" "0w34jjcm02p5g9kvsjr1dvpw0zs2fi7igi6nr414fkm5gz85w2ik")
      ("anymap3" "1.1.0" "1ya900mqwway69i1m32zc9sr0hgj3pb0ykdyrj4maryjv33gnpgv")
+     ("ar_archive_writer" "0.5.5" "1v65ddqp4vywcrzha5l32lyyqhyalh6cz76is6wgqdpzgwc5wgjj")
      ("arbitrary" "1.5.0" "1v8a080p8z746w8pi7lggaa5791qpk1i9mb313sj2cy3gk4jmiiv")
      ("arboard" "3.6.1" "1byx6q5iipxkb0pyjp80k7c4akp4n5m7nsmqdbz4n7s9ak0a2j03")
      ("array-init" "2.1.0" "1z0bh6grrkxlbknq3xyipp42rasngi806y92fiddyb2n99lvfqix")
@@ -77,12 +83,14 @@
      ("bit-vec" "0.9.1" "0l9zc1dkjmqykbfx1j14rnfy9rl1pjj5hwjs8j311zn1lby9h5xp")
      ("bitflags" "1.3.2" "12ki6w8gn1ldq7yz9y680llwk5gmrhrzszaa17g1sbrw2r2qvwxy")
      ("bitflags" "2.13.2" "01hbgjwvid66850fzi76mvn5f2bqycx6sf165ng1kfjqq9bl1v9x")
+     ("blake3" "1.8.9" "1mk4cbarp61njvjbvvvg3sw9jgfz77zp76djzw03v6yxhzl7kzk8")
      ("block-buffer" "0.10.4" "0w9sa2ypmrsqqvc20nhwr75wbb5cjr4kkyhpjm1z1lv2kdicfy1h")
      ("block-buffer" "0.12.1" "1ak0cvmxz3yifqmzv6aba9606brsz7d5g3piv5xdcvjsx7dwgxnj")
      ("block2" "0.5.1" "0pyiha5his2grzqr3mynmq244laql2j20992i59asp0gy7mjw4rc")
      ("block2" "0.6.2" "1xcfllzx6c3jc554nmb5qy6xmlkl6l6j5ib4wd11800n0n3rvsyd")
      ("blocking" "1.7.0" "1ykd0gj18r4v4b8r692hds5dsg2w6y9fq4nlxs2l7fbcvwll63m7")
      ("borsh" "1.8.1" "02p2lhz49944wc6j5dzr42y1mkrv0znbicg3cl61b9bbda25sg2m")
+     ("brotli-decompressor" "5.0.3" "10rm4pyqnznh192nzsjl4dh6bjgzglsadcl676y6f6gy2nnaqcis")
      ("bumpalo" "3.20.3" "0jc6va3nwcqikm7chnpdv1s87my3gs2j7g1sc7g3k91brg3arxbj")
      ("by_address" "1.2.1" "01idmag3lcwnnqrnnyik2gmbrr34drsi97q15ihvcbbidf2kryk4")
      ("bytemuck" "1.25.2" "15rp2m7j7kq22s76cbjwmrkd5r8lvacnm0mnrj013cnzka22x0wm")
@@ -97,6 +105,7 @@
      ("calloop-wayland-source" "0.3.0" "086x5mq16prrcwd9k6bw9an0sp8bj9l5daz4ziz5z4snf2c6m9lm")
      ("cc" "1.8.0" "0f6q6vc8fj6xn4j1wd4yakiza6lhgwai49gp1zdwgzggh3nwjlb6")
      ("ccm" "0.5.0" "0irqnk2lqcc730bgsvrynsd6jcwqw9qca4k2fmklf8sm8cpciqws")
+     ("cesu8" "1.1.0" "0g6q58wa7khxrxcxgnqyi9s1z2cjywwwd3hzr5c55wskhx6s0hvd")
      ("cexpr" "0.6.0" "0rl77bwhs5p979ih4r0202cn5jrfsrbgrksp40lkfz5vk1x3ib3g")
      ("cfg-expr" "0.20.10" "17vc10w7wlw3qhr77g80zn59m3p142vrgy5ihmv04iy42vnfkacv")
      ("cfg-if" "1.0.5" "0026j56901nzjraap3da0a8njw42j66zcxnn6s2s9aa5bcblhxjf")
@@ -121,10 +130,12 @@
      ("colorchoice" "1.0.5" "0w75k89hw39p0mnnhlrwr23q50rza1yjki44qvh2mgrnj065a1qx")
      ("combine" "4.6.8" "0ppwzwdmszpan9ybx1myc6ldg5zih2sazf9idckdxrh9gn9j1hyg")
      ("concurrent-queue" "2.5.0" "0wrr3mzq2ijdkxwndhf79k952cp4zkz35ray8hvsxl96xrx1k82c")
+     ("console_error_panic_hook" "0.1.7" "1g5v8s0ndycc10mdn6igy914k645pgpcl8vjpz6nvxkhyirynsm0")
      ("const-field-offset" "0.2.1" "176bd9w00587f2dk7kffhr0cadhrm4vmnnr02ygcdqxlfngccdfm")
      ("const-field-offset-macro" "0.2.1" "0x7v2yakzfgsma0chllxlzgx7mb89v8vzmpxihkaq8d28f489mck")
      ("const-oid" "0.10.2" "0p7m286mp8aai4sa72g7ji6qm0d4ns8wg4i4b2hj9p9615zm3vx6")
      ("const-oid" "0.9.6" "1y0jnqaq7p2wvspnx7qj76m7hjcqpz73qzvr9l2p9n2s51vr6if2")
+     ("constant_time_eq" "0.6.2" "1dspvd3vvml6bff86h3gmagrf55lk3v4fvc1nx045647w0fpykhl")
      ("convert_case" "0.10.0" "1fff1x78mp2c233g68my0ag0zrmjdbym8bfyahjbfy4cxza5hd33")
      ("cookie-factory" "0.3.3" "18mka6fk3843qq3jw1fdfvzyv05kx7kcmirfbs2vg2kbw9qzm1cq")
      ("core-foundation" "0.10.1" "1xjns6dqf36rni2x9f47b65grxwdm20kwdg9lhmzdrrkwadcv9mj")
@@ -218,6 +229,7 @@
      ("event-listener" "5.4.2" "1lk9sv7r07l58jk263s18896l55mx9jv0g1rm4hj2mpi3paas8ss")
      ("event-listener-strategy" "0.5.4" "14rv18av8s7n8yixg38bxp5vg2qs394rl1w052by5npzmbgz7scb")
      ("fastrand" "2.5.0" "08q2r30y62winysimnlpbvw9kiwn0rmdlidqlmzd6z90mv764z6s")
+     ("fax" "0.2.7" "0nmc65jjdym0f7lr4qm2q7awz1p5arm8i19wv1cmsg92cfahgwfa")
      ("fdeflate" "0.3.7" "130ga18vyxbb5idbgi07njymdaavvk6j08yh1dfarm294ssm6s0y")
      ("femtovg" "0.27.0" "06lvzzrq73im087c89wi9p3249vbgixc0l7qsp65jqxpn4xbzvii")
      ("ff" "0.13.1" "14v3bc6q24gbcjnxjfbq2dddgf4as2z2gd4mj35gjlrncpxhpdf0")
@@ -239,6 +251,7 @@
      ("fontdb" "0.23.0" "0199vry9x8zn9ix4x4rqvv53dy2ryhy68l53jwr580hj7ndphzj5")
      ("fontdb" "0.24.0" "03r9lf9863cd128vb8qr11hyy156xfgllki9n4nnvxvv2plwaq16")
      ("fontique" "0.11.1" "0sjim6fw1m1h114sym39asfb4s81919nqywki3bifwgyjh9br236")
+     ("fontique" "0.12.0" "0xwb8kqq2dghzi6l8af4yyg74azr45shg5m3gn5r30rp4qbdzwdv")
      ("foreign-types" "0.3.2" "1cgk0vyd7r45cj769jym4a6s7vwshvd0z4bqrb92q1fwibmkkwzn")
      ("foreign-types" "0.5.0" "0rfr2zfxnx9rz3292z5nyk8qs2iirznn5ff3rd4vgdwza6mdjdyp")
      ("foreign-types-macros" "0.2.4" "09aj8wl64pqvm6ix1800khgypdhinwinxhfv7n3yn5b95qc90lga")
@@ -378,12 +391,14 @@
      ("itoa" "1.0.18" "10jnd1vpfkb8kj38rlkn2a6k02afvj3qmw054dfpzagrpl6achlg")
      ("javascriptcore6" "0.6.0" "1nrd6rrygxr6r1vg6xdnar6rbkwahgvnwfvjd1hdriknv5j4z3cd")
      ("javascriptcore6-sys" "0.6.0" "1xlwwgdj1pwkfxn3qr75wl7lpbqz9ly5kf69c5q9m568h5spifgj")
+     ("jni" "0.21.1" "15wczfkr2r45slsljby12ymf2hij8wi5b104ghck9byjnwmsm1qs")
      ("jni" "0.22.4" "161lza8gz071h22pgyqyx4n91ixd691z2dbb1pq2g97k5i49mzay")
      ("jni-macros" "0.22.4" "18v02mcn5c7mb2yw6r930xg6ynsn7hwkxv8z2kdhn3qprjn0j0d0")
      ("jni-sys" "0.3.1" "0n1j8fbz081w1igfrpc79n6vgm7h3ik34nziy5fjgq5nz7hm59j1")
      ("jni-sys" "0.4.1" "1wlahx6f2zhczdjqyn8mk7kshb8x5vsd927sn3lvw41rrf47ldy6")
      ("jni-sys-macros" "0.4.1" "0r32gbabrak15a7p487765b5wc0jcna2yv88mk6m1zjqyi1bkh1q")
      ("jobserver" "0.1.35" "1crwgbb0wjph42ni4hqryjxlv4vlr0hyk81g76id9fpa56ysq00w")
+     ("jpeg-decoder" "0.3.2" "01qs04rnackrc5xhw7w9difn2h3pqsdbhgdz7nqn9gklicfhz080")
      ("js-sys" "0.3.106" "1icwmpjw54lb7vg5926k5y4y5jbiih0zxhwgjwnzn475v90xk0vq")
      ("keyboard-types" "0.7.0" "12jjfk7dwa1cqp6wzw0xl1zzg3arsrnqy4afsynxn2csqfnxql5p")
      ("khronos-egl" "6.0.0" "0xnzdx0n1bil06xmh8i1x6dbxvk7kd2m70bbm6nw1qzc43r1vbka")
@@ -395,7 +410,7 @@
      ("lazy_static" "1.5.1" "1yqaqmp510xw2ldpw88mx9b5s5qj8flb4rw0wd9ks1zpk9j0z1r0")
      ("leb128fmt" "0.1.0" "1chxm1484a0bly6anh6bd7a99sn355ymlagnwj3yajafnpldkv89")
      ("lewton" "0.10.2" "0c60fn004awg5c3cvx82d6na2pirf0qdz9w3b93mbcdakbglhyvp")
-     ("libc" "0.2.190" "0y5yap4bfp7rfsldcbk9pb5alcgygca5xn1n2pmh181zdpf3spff")
+     ("libc" "0.2.191" "02i4j7pjh129y92rijaia4576131fa2xjsii1dc3c1fnlv4qgkb5")
      ("libloading" "0.8.9" "0mfwxwjwi2cf0plxcd685yxzavlslz7xirss3b9cbrzyk4hv1i6p")
      ("libm" "0.2.16" "10brh0a3qjmbzkr5mf5xqi887nhs5y9layvnki89ykz9xb1wxlmn")
      ("libopus_sys" "0.3.3" "0q6zisnqj37dqgi9q962gvdyjfs936cppyckg8s0f9gv6gr3475q")
@@ -433,7 +448,6 @@
      ("muda" "0.19.3" "0y5qmsw665dgch9bd2bzpkmzd64gd7hhwwbicy5461qbpih4xl0x")
      ("muldiv" "1.0.1" "1c6ljsp41n8ijsx7zicwfm135drgyhcms12668ivvsbm1r98frwm")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
-     ("naga" "30.0.1" "0c71da763r85ngb1nxpddc27d1f1srliyn1sfb16llc9ikxx45m6")
      ("naga-types" "30.0.1" "0jcdfqnw4ds5jp69kwydl6plp131h13g9kym7j3n4kvgibszn2jr")
      ("native-tls" "0.2.18" "1wmv0g5p6jwyyslyw88w5fv9kc9qvjd1hi2d4sfl4qm19vhh0ma6")
      ("natord" "1.0.9" "0z75spwag3ch20841pvfwhh3892i2z2sli4pzp1jgizbipdrd39h")
@@ -493,6 +507,7 @@
      ("objc2-user-notifications" "0.2.2" "1cscv2w3vxzaslz101ddv0z9ycrrs4ayikk4my4qd3im8bvcpkvn")
      ("objc2-video-toolbox" "0.3.2" "0gnzymb4pa5mgpigvchjl0wf4glivn3ivn5h86b7s6l32hy9mgq5")
      ("objc2-web-kit" "0.3.2" "0zqyflb4r2igpg5s48fmjbcajikvdbwpm7fzf3s3qhqck2msmrdj")
+     ("object" "0.39.1" "16vkcaamik55jd9f04g73hvgsm5w636gb4w06x3nafvsih4nqnif")
      ("object" "0.40.0" "170br99f2pl58gaadjmpxbmpwj3zi5jjvq3nc4wx9l5rc41rl8nx")
      ("oid-registry" "0.8.1" "1dxm6qkkkk4dq3ln1v83d80k8bvicm6mspsxrj3n06yy7pzhrx0j")
      ("once_cell" "1.21.4" "0l1v676wf71kjg2khch4dphwh1jp3291ffiymr2mvy1kxd5kwz4z")
@@ -520,16 +535,23 @@
      ("parking_lot_core" "0.9.12" "1hb4rggy70fwa1w9nb0svbyflzdc69h047482v2z3sx2hmcnh896")
      ("parlance" "0.1.1" "0vki3kq2r5bxjl05cqxvma522q9667ifrb3q8xwqwk2mf2a2l1vk")
      ("parley" "0.11.1" "1i9qf2qykwmwl9052ac8a30fia7r15i7x75hv78nhz9zpn4gzli2")
+     ("parley" "0.12.0" "1kn60shi61k7w6x4yglic4xj3bw3a0i6ph3dfb9v7w1p2w60rgb1")
      ("parley_data" "0.11.1" "12f8zhf0dbhhzgfld46rrfrsn3xxlylin8hrvqy2vfnn6i9m6rqm")
+     ("parley_data" "0.12.0" "0jsy5vwqxflkksyk5hmm1cpdvgbpm5i0vph77d58zk7n13w66fy4")
+     ("parley_emoji" "0.12.0" "1lqf1w1gll6d1zxk10kkiigmzfzk1vwr95q8s9y1lryp2bcq4i4w")
      ("pastey" "0.2.3" "1d1mk45ma9w54ppws8x096q96qhqirxmj9j3hchj7fmi1087zrif")
      ("pem-rfc7468" "0.7.0" "04l4852scl4zdva31c1z6jafbak0ni5pi0j38ml108zwzjdrrcw8")
      ("pem-rfc7468" "1.0.0" "1nck8ig71axy21lsick2f9vcw7329mlx2hs88d382wz7w0im8c56")
      ("percent-encoding" "2.3.2" "083jv1ai930azvawz2khv7w73xh8mnylk7i578cifndjn5y64kwv")
      ("petgraph" "0.8.3" "0mblnaqbx1y20h5y7pz6y11hk9jjk6k87lsmn7jxaq3hm67ba0c7")
      ("phf" "0.13.1" "1pzswx5gdglgjgp4azyzwyr4gh031r0kcnpqq6jblga72z3jsmn1")
+     ("phf" "0.14.0" "1xm2nbg5c59b5wvvv4v3sd3sknrlg2z17bkzk440p2090dw7h0q1")
      ("phf_generator" "0.13.1" "0dwpp11l41dy9mag4phkyyvhpf66lwbp79q3ik44wmhyfqxcwnhk")
+     ("phf_generator" "0.14.0" "003i8qw6ghkcvs6bmxdhnq1a1kmpwbciakazjsybx8fmb44jxdmf")
      ("phf_macros" "0.13.1" "1vv9h8pr7xh18sigpvq1hxc8q9nmjmv6gdpqsp65krxiahmh6bw1")
+     ("phf_macros" "0.14.0" "11g0wm4xric3nf9b9czpign7svk94ik0qq6s61vd496l4v5d1a2z")
      ("phf_shared" "0.13.1" "0rpjchnswm0x5l4mz9xqfpw0j4w68sjvyqrdrv13h7lqqmmyyzz5")
+     ("phf_shared" "0.14.0" "12dalcsaq83pfydhq81195aal0ld9vdx3swz6kk9ncfrw8kr1zf6")
      ("pico-args" "0.5.0" "05d30pvxd6zlnkg2i3ilr5a70v3f3z2in18m67z25vinmykngqav")
      ("pin-project" "1.1.13" "09091qp946lpmjz4yp0xil1r5v4hgc91fi19dg5csayhdqrv4ri4")
      ("pin-project-internal" "1.1.13" "12rzlh07i1sdgrvzj6wgkka5bjqyvbfsl8knq6qi7g16m7q9aqy9")
@@ -543,6 +565,7 @@
      ("plain" "0.2.3" "19n1xbxb4wa7w891268bzf6cbwq4qvdb86bik1z129qb0xnnnndl")
      ("png" "0.18.1" "0qca282xp8a6d7mikxrwji3f52mjn4vnqxz2v9iz5adj665rnxk0")
      ("polling" "3.11.0" "0622qfbxi3gb0ly2c99n3xawp878fkrd1sl83hjdhisx11cly3jx")
+     ("pollster" "1.0.3" "1ash6mwszizi9va8hc72ismyrq96ikajfmxwdybmnvqk03v9r6vy")
      ("poly1305" "0.8.0" "1grs77skh7d8vi61ji44i8gpzs3r9x7vay50i6cg8baxfa8bsnc1")
      ("polycool" "0.4.0" "19m52bzlr779l2ci8vpqp9qxyrlfaq4h5m5cbkvxanpb17f6snah")
      ("polyval" "0.6.2" "09gs56vm36ls6pyxgh06gw2875z2x77r8b2km8q28fql0q6yc7wx")
@@ -559,6 +582,7 @@
      ("proc-macro-crate" "3.5.0" "0kv1g1d1zjwxlgcaba2qlshzyy32j03xic8rskqlcr5mnblsfyz6")
      ("proc-macro2" "1.0.107" "1nb6ly8kp65f724kj73ippc7lvydss24sm2vagk6qpklpg4pwplq")
      ("profiling" "1.0.18" "1xdwlvxlgy99nn1dra7arzinkc8lbqljvcwpq70m7g16lda5wn9x")
+     ("psm" "0.1.32" "08m67yndaikwq8kviipphi50lfb25ph7j3gp4w3rffz6k52h7kad")
      ("pulldown-cmark" "0.13.4" "0kii5zdm7nvdjh7rjkjpvxd0sx1cyd21p0qijmgiq1z7m3mniw79")
      ("pulley-interpreter" "49.0.2" "18ic2a6xiz03nk1vkmp613mf8p2vpasripi456gp0bdrii2bfrhv")
      ("pulley-macros" "49.0.2" "0yripyycnrm6bq2r2p8gqi4bpcnzax3k3h7q907i318zv569nnqq")
@@ -595,7 +619,9 @@
      ("regex-syntax" "0.8.11" "1m25h5q2wp976fb9gc3dsc9l99svcvd5cri8lncb51c46ydgzxnn")
      ("renderdoc-sys" "1.1.0" "0cj8zjs7k0gvchcx3jhpg8r9bbqy8b1hsgbz0flcq2ydn12hmcqr")
      ("resvg" "0.48.1" "1gcn2590qwl3hzs3qqz1j96j00l1gb8csvkwpw6fi6drjwzq1qv7")
+     ("resvg" "0.50.0" "037sa69gmd6g58mv7pbg3795bdvz719sz50mfapci9gq9hl4pfvp")
      ("rfc6979" "0.4.0" "1chw95jgcfrysyzsq6a10b1j5qb7bagkx8h0wda4lv25in02mpgq")
+     ("rfd" "0.17.2" "0802ahz8x97a0yyryavd3payf4gwibydwz9mzzhk8sn1f6nzxni0")
      ("rgb" "0.8.53" "1i0c55whln68zs6f5qqrkbg1mzai0p3qk1mwkwzdgr9i3dw4pcs7")
      ("ring" "0.17.14" "1dw32gv19ccq4hsx3ribhpdzri1vnrlcfqb2vj41xn4l49n9ws54")
      ("rmcp" "3.5.1" "0l1k46h2yp616pvkp5d2zz8a1825wqbar5v1w35h80xy9j026l5b")
@@ -626,7 +652,6 @@
      ("scoped-tls" "1.0.1" "15524h04mafihcvfpgxd8f4bgc3k95aclz8grjkg9a0rxcvn9kz1")
      ("scoped-tls-hkt" "0.1.5" "0kajk5808574ydmza0nj02j4ggbd5467j95nkk1kmpz5zxqkhq79")
      ("scopeguard" "1.2.0" "0jcz9sd47zlsgcnm1hdw0664krxwb5gczlif4qngj2aif8vky54l")
-     ("sctk-adwaita" "0.10.1" "1v14vqp7k39jk7pgaibwc06qq9vcmi82k7zlv3qpfvq52w17y9xn")
      ("sctp-proto" "0.10.7" "0qpjrwkj9x3yg3sl2994mripf9piw3x4z9ssmch5h00ra7z1i8mv")
      ("sec1" "0.7.3" "1p273j8c87pid6a1iyyc7vxbvifrw55wbxgr0dh3l8vnbxb7msfk")
      ("security-framework" "3.7.0" "07fd0j29j8yczb3hd430vwz784lx9knb5xwbvqna1nbkbivvrx5p")
@@ -671,13 +696,13 @@
      ("snafu-derive" "0.8.9" "0lg4s58jzx6w48ig4qp8jasrrs886pifqqd58k5b2jzlvd3pgjf1")
      ("socket2" "0.6.5" "1m7diygswpvlpvrxd6ap169nxgax014jr8220nqlr3bzyb3y5lf3")
      ("softbuffer" "0.4.8" "1hznrcdzhhlr2x84926g28ybnlx649y1anr7mc4m3w5v3sl8vhda")
-     ("soup3" "0.9.0" "0alnb9h78786wh5cc8y2ks85n76n0ify2dykxww2ac3dzxcqplwj")
      ("soup3-sys" "0.9.0" "1slvdxd7zmmvsbb6xbr1vpy4avdmfdcw737zg0xzh1mv4m9d5mbr")
      ("spake2" "0.4.0" "0fl93f5r71m5hw51v9bvqy9palmwimch2m4ldjawxdm0hpz2lj65")
      ("spin_on" "0.1.1" "18idc7jfa4m2cap721nh5lva19z3ykjyz1w2hfm6960vshz10vh7")
      ("spirv" "0.4.0+sdk-1.4.341.0" "0kvlfqliwrrbdca9cpvwy43avimxkmzx4gjbmy34rn7b22liwmyr")
      ("spki" "0.7.3" "17fj8k5fmx4w9mp27l970clrh5qa7r5sjdvbsln987xhb34dc7nr")
      ("stable_deref_trait" "1.2.1" "15h5h73ppqyhdhx6ywxfj88azmrpml9gl6zp3pwy2malqa6vxqkc")
+     ("stacker" "0.1.25" "0rwrws4iyh8cay7pghzf2dy55pprwfn1vm805f5czfh6cza4jzvh")
      ("static_assertions" "1.1.0" "0gsl6xmw10gvn3zs1rv99laj5ig7ylffnh71f9l34js4nr4r7sx2")
      ("str0m" "0.24.1" "03wc53qj1lhsb45qh6czfa37xnbnyg3jb5avs6glm3hlxyjc901y")
      ("str0m-proto" "0.7.0" "1p85p7ygpb0mnb6lnx78xn3lgrbixabbizj55r86mizn5jgxkwz8")
@@ -688,7 +713,7 @@
      ("strum" "0.28.0" "1ggr0if083c1mz9w33hkdjsp0iqk2fz9n49bvb73knwihydxwa4n")
      ("strum_macros" "0.28.0" "0r7n6v5b3x85m52isyc8wq78irmr22g0hmj1xn3pbq8f4yhfx1db")
      ("subtle" "2.6.1" "14ijxaymghbl1p0wql9cib5zlwiina7kall6w7g89csprkgbvhhk")
-     ("svgtypes" "0.16.1" "0gdw5a7znyv5sh4a575ddlhkvnvf45dd5grvkflsy78knf85fnv9")
+     ("svgtypes" "0.16.2" "03hjj5rmv2n50xgnfsvhdxm2yc35rsqsq7wcc5q8qqz3jllv24lz")
      ("swash" "0.2.10" "0bprhdib5yjpzvfb0nkqplwpm47di9qnh8ibhy416lr6v319j93c")
      ("syn" "2.0.119" "15vjy620l91a3q4n4f4gzhnflmdr6pnm38v2m6cpk86i8av32a47")
      ("syn" "3.0.8" "08n64gc43mrcq1b8il3dcj6vlcawkwq9dxr44vqpx3ydffins081")
@@ -698,6 +723,7 @@
      ("system-deps" "7.0.8" "1rwnfw9dm6ck65a7lfjfpn2c91gwj88brz2i09z3fdbknvz3asir")
      ("system-deps" "9.0.1" "0zf60c6fww4mjljs1di39rf13qrv2sqfw3iy6khdaqdcib9ilmfv")
      ("taffy" "0.10.1" "0nc8r1kv1kr8ryns7chm255l5q8b2yi77i1s9prw65kw0ia218mf")
+     ("taffy" "0.15.1" "0zgabz7ybmydg69by8iwic7g8ib860y3lfprhr8z138rjwnvvxri")
      ("tar" "0.4.46" "0h68bc0y1nma3h2ypj28vxc84msjydlrj8rviqwphg00lvcj2qiz")
      ("target-lexicon" "0.13.5" "1jm6lmf9hsn7ri2d6v9gg6fy24lylhskh6pbxh71f82wdxd97dmd")
      ("tempfile" "3.27.0" "1gblhnyfjsbg9wjg194n89wrzah7jy3yzgnyzhp56f3v9jd7wj9j")
@@ -707,6 +733,7 @@
      ("thiserror" "2.0.21" "17hq1lh5dyr3bkc7zzjrbrp4qgkvhc48kgq1n5fdxkindaw2rr89")
      ("thiserror-impl" "1.0.69" "1h84fmn2nai41cxbhk6pqf46bxqq1b344v8yz089w1chzi76rvjg")
      ("thiserror-impl" "2.0.21" "0945n8agp7kg6n6b35yyjb4g5xv2q22vrw15h6jj1nw76a99flgy")
+     ("tiff" "0.11.3" "0lmw68ic77sixk17r4rl2vsv00rqhja3yj2h9p5bcd9x6krylgxn")
      ("time" "0.3.55" "0d6iyws47z50zlksf5m3cflxvjrcgfhjglhn112gmpahxjappf6d")
      ("time-core" "0.1.9" "028ix0ax7ixp1h1k5zsqwgw85w6y1q32irslma7ci6ddd5kr074y")
      ("time-macros" "0.2.32" "11gdd3b81mj8i0h114qfjjzm8j2rz2mhr9byr0ksjbldli196s3y")
@@ -753,6 +780,7 @@
      ("ureq-proto" "0.6.5" "08p98vprc5bxqy3vm0as5qxa19a3gwasws4m85cpv7886vy865c4")
      ("url" "2.5.8" "1v8f7nx3hpr1qh76if0a04sj08k86amsq4h8cvpw6wvk76jahrzz")
      ("usvg" "0.48.1" "149y95i3g0dwlcbg1ipb1awqkq3napwhkzlr9913z4zgpm50lzcp")
+     ("usvg" "0.50.0" "00l8r7cc90z78bfpfigiw2n3zw2bgv2iy6f3pc2pif9h8zq9df5x")
      ("utf8-zero" "0.8.1" "0vjsmwd1k2wwlsn1phi7mrcjxn4bv8fzk24caxyaw2slr51s1h5q")
      ("utf8_iter" "1.0.4" "1gmna9flnj8dbyd8ba17zigrp9c4c3zclngf5lnb5yvz1ri41hdn")
      ("utf8parse" "0.2.2" "088807qwjq46azicqwbhlmzwrbkz7l4hpw43sdkdyyk524vdxaq6")
@@ -798,7 +826,6 @@
      ("web-sys" "0.3.106" "195bd1m14w3hsw5fg3sr938mh7y4cb260d0sq6a6brffxjfin9l8")
      ("web-time" "1.1.0" "1fx05yqx83dhx628wb70fyy10yjfq1jpl20qfqhdkymi13rq0ras")
      ("webbrowser" "1.2.4" "151gb2nnp2hbn7898hh0q1vffly811lw4brnpi6j26l2f3kmphv2")
-     ("webkit6" "0.6.1" "0w1blamii4hy2g6pjkwv33zvqc1hl12i7rrlw4m4ngc1j8mdsna9")
      ("webkit6-sys" "0.6.0" "1095y3falmhpkigw2rvjjl7rw3lvd9z2bj04g7w1n17z0g77hq13")
      ("webview2-com" "0.39.1" "1rnplwvyqnzpi8sif69g2f1if7clp3dw2m1nrc6y3kh4lykzr29z")
      ("webview2-com-macros" "0.8.1" "0m4vkg7pgcwv3743ka9hgp3ywszrwv6x8g425dxkck4inv0j3ab7")
@@ -810,7 +837,6 @@
      ("wgpu-core-deps-emscripten" "30.0.1" "11hb3wdljc4fnh88yz44x4mgq21zdb51hpyk5n84llmz9b7qd2yr")
      ("wgpu-core-deps-wasm" "30.0.1" "1bksb7ggh590jkb06y7qsfwgaiqbmhybysd82gsm9imdm0nclq6j")
      ("wgpu-core-deps-windows-linux-android" "30.0.1" "0kq0nrzik2kqv70kyzl3y70b5akc1ps73fz4kk5q3n7nsmgid1km")
-     ("wgpu-hal" "30.0.1" "0n1gspk030pdnl9my57yzqcf8b9k5rws12v26z12ny8sarcgpdxn")
      ("wgpu-naga-bridge" "30.0.1" "10f0ap8d4sg2is02li66crjkz0la8d0mhnlwzlmsddvv25rjxxnj")
      ("wgpu-types" "30.0.1" "11lj4r0178s6b808vxyxxdf8ys24kl2qnl56g31b9gfvzgqxdnlr")
      ("wide" "1.7.1" "0kycv850zdsmjcg5ps6w25h04vad6axpvl5q1h8wxvf8qfcsq86r")
@@ -823,41 +849,50 @@
      ("windows-interface" "0.59.3" "0n73cwrn4247d0axrk7gjp08p34x1723483jxjxjdfkh4m56qc9z")
      ("windows-link" "0.2.1" "1rag186yfr3xx7piv5rg8b6im2dwcf8zldiflvb22xbzwli5507h")
      ("windows-numerics" "0.3.1" "09hgbg8pf89r4090yyhh9q29ppi7yyxkgmga9ascshy19a240bkf")
+     ("windows-registry" "0.6.1" "082p7l615qk8a4g8g15yipc5lghga6cgfhm74wm7zknwzgvjnx82")
      ("windows-result" "0.4.1" "1d9yhmrmmfqh56zlj751s5wfm9a2aa7az9rd7nn5027nxa4zm0bp")
      ("windows-strings" "0.5.1" "14bhng9jqv4fyl7lqjz3az7vzh8pw0w4am49fsqgcz67d67x0dvq")
+     ("windows-sys" "0.45.0" "1l36bcqm4g89pknfp8r9rl1w4bn017q6a8qlx8viv0xjxzjkna3m")
      ("windows-sys" "0.48.0" "1aan23v5gs7gya1lc46hqn9mdh8yph3fhxmhxlw36pn6pqc28zb7")
      ("windows-sys" "0.52.0" "0gd3v4ji88490zgb6b5mq5zgbvwv7zx1ibn8v3x83rwcdbryaar8")
      ("windows-sys" "0.59.0" "0fw5672ziw8b3zpmnbp9pdv1famk74f1l9fcbc3zsrzdg56vqf0y")
      ("windows-sys" "0.60.2" "1jrbc615ihqnhjhxplr2kw7rasrskv9wj3lr80hgfd42sbj01xgj")
      ("windows-sys" "0.61.2" "1z7k3y9b6b5h52kid57lvmvm05362zv1v8w0gc7xyv5xphlp44xf")
+     ("windows-targets" "0.42.2" "0wfhnib2fisxlx8c507dbmh97kgij4r6kcxdi0f9nk6l1k080lcf")
      ("windows-targets" "0.48.5" "034ljxqshifs1lan89xwpcy1hp0lhdh4b5n0d2z4fwjx2piacbws")
      ("windows-targets" "0.52.6" "0wwrx625nwlfp7k93r2rra568gad1mwd888h1jwnl0vfg5r4ywlv")
      ("windows-targets" "0.53.5" "1wv9j2gv3l6wj3gkw5j1kr6ymb5q6dfc42yvydjhv3mqa7szjia9")
      ("windows-threading" "0.2.1" "0dsvsy33vxs0153z4n39sqkzx382cjjkrd46rb3z3zfak5dvsj9r")
+     ("windows_aarch64_gnullvm" "0.42.2" "1y4q0qmvl0lvp7syxvfykafvmwal5hrjb4fmv04bqs0bawc52yjr")
      ("windows_aarch64_gnullvm" "0.48.5" "1n05v7qblg1ci3i567inc7xrkmywczxrs1z3lj3rkkxw18py6f1b")
      ("windows_aarch64_gnullvm" "0.52.6" "1lrcq38cr2arvmz19v32qaggvj8bh1640mdm9c2fr877h0hn591j")
      ("windows_aarch64_gnullvm" "0.53.1" "0lqvdm510mka9w26vmga7hbkmrw9glzc90l4gya5qbxlm1pl3n59")
+     ("windows_aarch64_msvc" "0.42.2" "0hsdikjl5sa1fva5qskpwlxzpc5q9l909fpl1w6yy1hglrj8i3p0")
      ("windows_aarch64_msvc" "0.48.5" "1g5l4ry968p73g6bg6jgyvy9lb8fyhcs54067yzxpcpkf44k2dfw")
      ("windows_aarch64_msvc" "0.52.6" "0sfl0nysnz32yyfh773hpi49b1q700ah6y7sacmjbqjjn5xjmv09")
      ("windows_aarch64_msvc" "0.53.1" "01jh2adlwx043rji888b22whx4bm8alrk3khjpik5xn20kl85mxr")
+     ("windows_i686_gnu" "0.42.2" "0kx866dfrby88lqs9v1vgmrkk1z6af9lhaghh5maj7d4imyr47f6")
      ("windows_i686_gnu" "0.48.5" "0gklnglwd9ilqx7ac3cn8hbhkraqisd0n83jxzf9837nvvkiand7")
      ("windows_i686_gnu" "0.52.6" "02zspglbykh1jh9pi7gn8g1f97jh1rrccni9ivmrfbl0mgamm6wf")
      ("windows_i686_gnu" "0.53.1" "18wkcm82ldyg4figcsidzwbg1pqd49jpm98crfz0j7nqd6h6s3ln")
      ("windows_i686_gnullvm" "0.52.6" "0rpdx1537mw6slcpqa0rm3qixmsb79nbhqy5fsm3q2q9ik9m5vhf")
      ("windows_i686_gnullvm" "0.53.1" "030qaxqc4salz6l4immfb6sykc6gmhyir9wzn2w8mxj8038mjwzs")
+     ("windows_i686_msvc" "0.42.2" "0q0h9m2aq1pygc199pa5jgc952qhcnf0zn688454i7v4xjv41n24")
      ("windows_i686_msvc" "0.48.5" "01m4rik437dl9rdf0ndnm2syh10hizvq0dajdkv2fjqcywrw4mcg")
      ("windows_i686_msvc" "0.52.6" "0rkcqmp4zzmfvrrrx01260q3xkpzi6fzi2x2pgdcdry50ny4h294")
      ("windows_i686_msvc" "0.53.1" "1hi6scw3mn2pbdl30ji5i4y8vvspb9b66l98kkz350pig58wfyhy")
+     ("windows_x86_64_gnu" "0.42.2" "0dnbf2xnp3xrvy8v9mgs3var4zq9v9yh9kv79035rdgyp2w15scd")
      ("windows_x86_64_gnu" "0.48.5" "13kiqqcvz2vnyxzydjh73hwgigsdr2z1xpzx313kxll34nyhmm2k")
      ("windows_x86_64_gnu" "0.52.6" "0y0sifqcb56a56mvn7xjgs8g43p33mfqkd8wj1yhrgxzma05qyhl")
      ("windows_x86_64_gnu" "0.53.1" "16d4yiysmfdlsrghndr97y57gh3kljkwhfdbcs05m1jasz6l4f4w")
+     ("windows_x86_64_gnullvm" "0.42.2" "18wl9r8qbsl475j39zvawlidp1bsbinliwfymr43fibdld31pm16")
      ("windows_x86_64_gnullvm" "0.48.5" "1k24810wfbgz8k48c2yknqjmiigmql6kk3knmddkv8k8g1v54yqb")
      ("windows_x86_64_gnullvm" "0.52.6" "03gda7zjx1qh8k9nnlgb7m3w3s1xkysg55hkd1wjch8pqhyv5m94")
      ("windows_x86_64_gnullvm" "0.53.1" "1qbspgv4g3q0vygkg8rnql5c6z3caqv38japiynyivh75ng1gyhg")
+     ("windows_x86_64_msvc" "0.42.2" "1w5r0q0yzx827d10dpjza2ww0j8iajqhmb54s735hhaj66imvv4s")
      ("windows_x86_64_msvc" "0.48.5" "0f4mdp895kkjh9zv8dxvn4pc10xr7839lf5pa9l0193i2pkgr57d")
      ("windows_x86_64_msvc" "0.52.6" "1v7rb5cibyzx8vak29pdrk8nx9hycsjs4w0jgms08qk49jl6v7sq")
      ("windows_x86_64_msvc" "0.53.1" "0l6npq76vlq4ksn4bwsncpr8508mk0gmznm6wnhjg95d19gzzfyn")
-     ("winit" "0.30.13" "13cpylyvdl066fivncw96pn29y15rhzlqba73sym10wziajmyxd6")
      ("winnow" "1.0.4" "10fzxipa7lx16172p3aca9j60hzbqgjki2f95kqksd5qywcp7f93")
      ("wit-bindgen" "0.57.1" "0vjk2jb593ri9k1aq4iqs2si9mrw5q46wxnn78im7hm7hx799gqy")
      ("wit-component" "0.258.3" "19kqm0cvqqjg41nin5s0hgbbi647whap7qbppi11y35ga24siz7h")
@@ -911,7 +946,11 @@
 
 ;;; Git checkouts, by index.
 (define %git-checkouts
-  (vector))
+  (vector
+   ;; rune-4d9368a-checkout
+   (git-checkout "rune" "https://github.com/anomalyco/rune"
+                 "4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2"
+                 "0kax04d214vvxks5gqa3154n4j73qh0jq18hsax3zlv2s9rx5a73")))
 
 (define isocast-cargo-inputs
   (crate-selection
@@ -919,9 +958,9 @@
    '(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
      28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
      52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
-     76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 95 97 98 99
-     100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 117 116
-     118 119 121 120 122 123 124 125 126 127 128 129 130 131 132 133 134 135
+     76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99
+     100 101 102 103 105 104 106 107 108 109 110 111 112 113 114 115 116 117
+     118 119 120 121 122 123 124 125 127 126 128 129 130 132 131 133 134 135
      136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153
      154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171
      172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189
@@ -931,13 +970,13 @@
      244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
-     298 299 300 301 303 302 304 305 306 307 308 309 310 311 312 313 314 315
-     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333
+     298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 316
+     315 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333
      334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
-     388 389 390 391 392 393 394 395 396 397 398 399 401 402 400 403 404 405
-     406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423
+     388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405
+     406 407 408 409 410 411 412 413 414 416 417 415 418 419 420 421 422 423
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
@@ -945,9 +984,9 @@
      496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
      514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
-     550 551 552 553 554 555 556 557 558 559 560 562 561 563 565 566 564 567
-     568 569 570 571 572 573 574 575 576 577 578 579 580 581 582 583 584 585
-     586 587 588 589 590 591 592 593 594 595 596 597 598 599 600 601 602 603
+     550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567
+     568 569 570 571 572 573 574 575 576 577 578 579 580 581 582 583 584 586
+     585 587 589 590 588 591 592 593 594 595 596 597 598 599 600 601 602 603
      604 605 606 607 608 609 610 611 612 613 614 615 616 617 618 619 620 621
      622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639
      640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657
@@ -964,6 +1003,38 @@
      838 839 840 841 842 843 844 845 846 847 848 849 850 851 852 853 854 855
      856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873
      874 875 876 877 878 879 880 881 882 883 884 885 886 887 888 889 890 891
-     892 893 894 895 896 897 898 899 900)))
+     892 893 894 895 896 897 898 899 900 901 902 903 904 905 906 907 908 909
+     910 911 912 913 914 915 916 917 918 919 920 921 922 923 924 925 926 927
+     928 929 930 931 932 933 934 935)))
 
-(define isocast-git-crates '())
+(define isocast-git-crates
+  (git-crate-selection
+   %git-checkouts
+   '(("naga" "30.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/naga")
+     ("parley_engine" "0.12.0" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/parley_engine")
+     ("procwatch" "0.1.0" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/procwatch")
+     ("rune" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune")
+     ("rune-accesskit-atspi-common" "0.21.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/accesskit_atspi_common")
+     ("rune-accesskit-macos" "0.27.2" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/accesskit_macos")
+     ("rune-accesskit-unix" "0.24.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/accesskit_unix")
+     ("rune-accesskit-windows" "0.35.2" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/accesskit_windows")
+     ("rune-core" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-core")
+     ("rune-edit" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-edit")
+     ("rune-gpu" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-gpu")
+     ("rune-image" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-image")
+     ("rune-justify" "0.1.0" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-justify")
+     ("rune-media" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-media")
+     ("rune-motion" "0.1.0" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-motion")
+     ("rune-paint" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-paint")
+     ("rune-present" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-present")
+     ("rune-preview" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-preview")
+     ("rune-render" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-render")
+     ("rune-spell" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-spell")
+     ("rune-staging" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-staging")
+     ("rune-taffy" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-taffy")
+     ("rune-text" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-text")
+     ("rune-tiny-skia-path" "0.11.4" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/tiny-skia-path")
+     ("rune-transfer" "0.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "crates/rune-transfer")
+     ("sctk-adwaita" "0.10.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/sctk-adwaita")
+     ("wgpu-hal" "30.0.1" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/wgpu-hal")
+     ("winit" "0.30.13" "git+https://github.com/anomalyco/rune?rev=4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2#4d9368a5a311007ffed924d9f6bd9e6b8c7e4dd2" 0 "vendor/winit"))))

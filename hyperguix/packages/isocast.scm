@@ -84,9 +84,9 @@
         openh264 pipewire vulkan-loader wayland))
 
 (define-public isocast
-  (let ((commit "dd2d1038f10ae90e07bd08582881ba21aaeaa0cc")
+  (let ((commit "e2b4f98f16521af163c8bbb1a74068e1f086d6f9")
         (revision "0")
-        (base-version "0.0.10")
+        (base-version "0.0.11")
         (binaries '("isocast" "isocastd" "isocast-ui" "isocast-browser"
                     "isocast-media")))
     (package
@@ -100,7 +100,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "1ivi423aamilqzhw8mjsbk4gs1s7km3qa4wq8ab8lpsymlhsiqyw"))
+          (base32 "0cr6450m0s84dxl4bj8dw6v5zjc186k5bg4akrfrlwcg8m72q06g"))
          (patches
           (list
            ;; Settings in $XDG_CONFIG_HOME, logs in $XDG_STATE_HOME.
