@@ -222,8 +222,8 @@ including HEIC/HEIF.  It also ships @command{photocraft-cli} for batch
 processing."))
 
 (define-public effectcraft
-  (craft-app "effectcraft" "0.26.0" "c9339144c4ed1c5fc58292273b1c2c81c6116b58"
-             "1s0my2b6qf2mhkf2nvz1v9zppn8kayc80w8s834w1i5mih7b83q3"
+  (craft-app "effectcraft" "0.27.0" "f34b176a0ced3c852ecc5be9addffcfdbbdc1573"
+             "0inh4k87m8ml1ifhw6ydnjl59r017w6xklc1fgvyil5b7cxrr3v2"
              #:cargo-inputs effectcraft-cargo-inputs
              #:git-crates effectcraft-git-crates
              ;; cpal (audio preview).
