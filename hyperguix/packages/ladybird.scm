@@ -66,8 +66,8 @@
 
 ;; Ladybird's releases (alpha since 2026.47.7) are tagged on release/YYYY.WW
 ;; branches cut from master; the tag is annotated, so the commit is pinned.
-(define %ladybird-version "2026.49.2")
-(define %ladybird-commit "644a06c792919bb565c5be0ca1f76de49fd60783")
+(define %ladybird-version "2026.52.0")
+(define %ladybird-commit "839165a3e293f736395ac4268ce3c5ea1f489e99")
 
 (define %ladybird-source
   (origin
@@ -77,14 +77,14 @@
           (commit %ladybird-commit)))
     (file-name (git-file-name "ladybird" %ladybird-version))
     (sha256
-     (base32 "1mky67z2iqmjmdg45g2ipz16q0i79fcsdkk6b8fzv617cwg5d2hj"))))
+     (base32 "0yydpsz0p8zjk9fhl1lg5g96mmyacpavbxawa19c86idpn8a9ky6"))))
 
 ;; The tree the dependencies below take their vcpkg overlay port patches
 ;; from.  It has its own pin so that moving %ladybird-commit doesn't rebuild
 ;; Skia, ANGLE, FFmpeg and pdf.js when those patches haven't changed; move it
 ;; when `git diff OLD NEW -- Meta/CMake/vcpkg/overlay-ports' shows that the
 ;; ports of the packages below have (contrib/updates.toml lists them).
-(define %ladybird-ports-commit "644a06c792919bb565c5be0ca1f76de49fd60783")
+(define %ladybird-ports-commit "839165a3e293f736395ac4268ce3c5ea1f489e99")
 
 (define %ladybird-ports-source
   (origin
@@ -94,7 +94,7 @@
           (commit %ladybird-ports-commit)))
     (file-name (git-file-name "ladybird" (string-take %ladybird-ports-commit 7)))
     (sha256
-     (base32 "048k2xn6najm1fm44nybz9z3j7kmpxir10i9r35b1csypp5168fn"))))
+     (base32 "0yydpsz0p8zjk9fhl1lg5g96mmyacpavbxawa19c86idpn8a9ky6"))))
 
 (define (ladybird-file file)
   "FILE from Ladybird's source tree (a vcpkg overlay port patch, say)."
@@ -134,7 +134,12 @@
                 (file-name (git-file-name "skia" version))
                 (sha256
                  (base32
-                  "0dls4zrz2czwzy04w2bcmy3jyk5a9iy66yd96xl2n18dm5dg3ryv"))))
+                  "0dls4zrz2czwzy04w2bcmy3jyk5a9iy66yd96xl2n18dm5dg3ryv"))
+                ;; The overlay port's patches that Ladybird's Flatpak build
+                ;; applies too; the others are for Windows and macOS.
+                (patches
+                 (list (ladybird-file "Meta/CMake/vcpkg/overlay-ports/skia/\
+015-dont-merge-dmsaa-and-texture-barrier-ops-tasks.patch")))))
       (build-system gnu-build-system)   ;actually GN + Ninja
       (arguments
        (list
@@ -385,20 +390,20 @@ EGL on top of other graphics APIs.  This build, made with the CMake build
 system Ladybird uses, provides the OpenGL backend only.")
       (license license:bsd-3))))
 
-;; vcpkg.json: "ffmpeg" 9.0.2 with "ladybird-components": only the decoders
+;; vcpkg.json: "ffmpeg" 9.1 with "ladybird-components": only the decoders
 ;; LibMedia uses, with a -ladybird library suffix and own symbol versions so
 ;; that a system FFmpeg can be loaded next to it.  Guix has 8.1.2.
 (define ffmpeg-for-ladybird
   (package
     (name "ffmpeg-for-ladybird")
-    (version "9.0.2")
+    (version "9.1")
     (source (origin
               (method url-fetch)
               (uri (string-append "https://ffmpeg.org/releases/ffmpeg-"
                                   version ".tar.xz"))
               (sha256
                (base32
-                "0bh0dslibv4vhjh83vq9gcs1ggp0a50a0y1090ka0pxj7ql50f4c"))))
+                "0cr4vs7hppm786myydyzwb2vamn12m2fnlnhdi90l69xwr53jk8s"))))
     (build-system gnu-build-system)
     (arguments
      (list
@@ -407,6 +412,8 @@ system Ladybird uses, provides the OpenGL backend only.")
       #~(list "--enable-shared" "--disable-static" "--enable-pic"
               "--disable-doc" "--enable-runtime-cpudetect"
               "--disable-autodetect" "--build-suffix=-ladybird"
+              ;; As the overlay port: the install phases strip.
+              "--disable-stripping"
               "--disable-everything" "--disable-network"
               "--disable-programs"
               "--enable-avcodec" "--disable-avdevice" "--disable-avformat"
@@ -439,14 +446,8 @@ system Ladybird uses, provides the OpenGL backend only.")
                                  "Meta/CMake/vcpkg/overlay-ports/ffmpeg/"
                                  name)))
                              '("0100-ladybird-symbol-version-nodes.patch"
-                               "0101-vulkan-decode-dpb-distinct-no-drm-\
-modifiers.patch"
                                "0102-vulkan-av1-clear-unused-ref-frame-\
-mvs.patch"
-                               "0103-vulkan-dont-skip-switch-layout-in-\
-prepare-frame.patch"
-                               "0104-vulkan-wait-for-decode-before-export-\
-layout-transition.patch"))))))
+mvs.patch"))))))
           (replace 'configure
             ;; FFmpeg's configure is not Autoconf's.
             (lambda* (#:key configure-flags #:allow-other-keys)
@@ -549,19 +550,35 @@ libraries carry a @code{-ladybird} suffix.")
               (sha256
                (base32
                 "0gdsf5n44kad22x53nkrm6p237s3kwqmr8chjmdl94866wwqrnng"))
-              ;; The overlay port's (port version 1): mimalloc.pc lists
-              ;; libstdc++ when built as C++.
+              ;; The overlay port's (port version 5): mimalloc.pc lists
+              ;; libstdc++ when built as C++; a medium page may hold as few
+              ;; as 2 blocks; mi_thread_reseed_heaps(), which Ladybird calls
+              ;; after fork().
               (patches
-               (list (ladybird-file "Meta/CMake/vcpkg/overlay-ports/mimalloc/\
-pkgconfig-cxx.diff")))))
+               (map (lambda (name)
+                      (ladybird-file
+                       (string-append
+                        "Meta/CMake/vcpkg/overlay-ports/mimalloc/" name)))
+                    '("pkgconfig-cxx.diff" "medium-pages.diff"
+                      "reseed-heaps.diff")))))
     (arguments
-     ;; The options of Ladybird's Flatpak build.
+     ;; The options of Ladybird's Flatpak build, and the overlay port's
+     ;; release options for Linux: no padding after blocks, the compiler's
+     ;; default target, smaller pages (16 KiB small and 64 KiB medium; on
+     ;; AArch64, whose OS pages can be 64 KiB, only 128 KiB medium pages).
      (list #:build-type "Release"
            #:configure-flags
            #~(list "-DMI_BUILD_OBJECT=OFF" "-DMI_BUILD_TESTS=OFF"
                    "-DMI_BUILD_STATIC=OFF" "-DMI_BUILD_SHARED=ON"
                    "-DMI_INSTALL_TOPLEVEL=ON" "-DMI_OVERRIDE=OFF"
-                   "-DMI_SECURE=ON" "-DMI_USE_CXX=ON")
+                   "-DMI_SECURE=ON" "-DMI_USE_CXX=ON"
+                   "-DMI_DEBUG_FULL=OFF" "-DMI_NO_PADDING=ON"
+                   "-DMI_NO_OPT_ARCH=ON"
+                   (string-append
+                    "-DMI_EXTRA_CPPDEFS="
+                    #$(if (target-aarch64?)
+                          "MI_MEDIUM_PAGE_SHIFT=17"
+                          "MI_SEGMENT_SLICE_SHIFT=14;MI_MEDIUM_PAGE_SHIFT=16")))
            #:tests? #f))
     (properties '((hidden? . #t)))))
 
@@ -741,6 +758,27 @@ holds the viewer files Ladybird embeds.")
     (sha256
      (base32 "0qz11ra9f2cncmmydnzdzpwvi7vmgwsvsdy3dcj9i8bi2l2hz9sc"))))
 
+;; Noto Emoji's COLRv1 font, which Ladybird embeds, otherwise downloaded at
+;; configure time (Meta/CMake/noto_emoji.cmake pins the revision).
+(define %noto-emoji-revision "8998f5dd683424a73e2314a8c1f1e359c19e8742")
+
+(define (noto-emoji-file file hash)
+  (origin
+    (method url-fetch)
+    (uri (string-append "https://raw.githubusercontent.com/googlefonts/"
+                        "noto-emoji/" %noto-emoji-revision "/fonts/" file))
+    (file-name (string-append "noto-emoji-"
+                              (string-take %noto-emoji-revision 7) "-" file))
+    (sha256 (base32 hash))))
+
+(define %noto-emoji-font
+  (noto-emoji-file "Noto-COLRv1.ttf"
+                   "1li838g1pj00azgq9jwsk99r5lir6zcqiwrmp8iqaqs5hvjpzr8a"))
+
+(define %noto-emoji-license
+  (noto-emoji-file "LICENSE"
+                   "1wibzqzcb77cszr93w8bg1d4yxzgb056pkz7q1c43rrd3iagjwva"))
+
 
 ;;;
 ;;; Ladybird.
@@ -832,7 +870,14 @@ holds the viewer files Ladybird embeds.")
               (mkdir-p "Build/caches/HSTSPreload")
               (copy-file #$%hsts-preload-list
                          (string-append "Build/caches/HSTSPreload/"
-                                        "transport_security_state_static.json"))))
+                                        "transport_security_state_static.json"))
+              (let ((dir (string-append "Build/caches/NotoEmoji/"
+                                        #$%noto-emoji-revision)))
+                (mkdir-p dir)
+                (copy-file #$%noto-emoji-font
+                           (string-append dir "/Noto-COLRv1.ttf"))
+                (copy-file #$%noto-emoji-license
+                           (string-append dir "/LICENSE")))))
           (add-after 'patch-sources 'vendor-rust-crates
             ;; Set up a vendored crate directory as `cargo vendor' would,
             ;; keeping Cargo.lock (CMake looks for it, and its checksums
@@ -889,6 +934,13 @@ offline = true~%" vendor))))))
                                (string-split (getenv "CPLUS_INCLUDE_PATH")
                                              #\:))
                        ":"))))
+          (add-after 'hide-default-gcc 'fenv-for-cargo
+            ;; The fenv flag of #:configure-flags for the C++ that cargo
+            ;; compiles itself (the cc crate reads CXXFLAGS): the ak crate
+            ;; builds AK/MathFunctions.cpp against LLVM libc's headers for
+            ;; host tools such as ua_stylesheet_compiler.
+            (lambda _
+              (setenv "CXXFLAGS" "-D_GLIBCXX_HAVE_FENV_H=1")))
           (add-after 'install 'remove-commit-file
             ;; Meant for upstream's release tarballs of the js and wasm tools.
             (lambda _
@@ -901,8 +953,10 @@ offline = true~%" vendor))))))
                                    "/lib/qt6/plugins")))))))))
     (native-inputs
      (list gcc-15
-           `(,rust-1.96 "cargo")
-           rust-1.96
+           ;; rust-toolchain.toml: 1.98.  The build passes -Dwarnings, so an
+           ;; older rustc fails on lint expectations it doesn't fulfil.
+           `(,rust-1.98 "cargo")
+           rust-1.98
            git-minimal
            glslang
            ninja
@@ -962,4 +1016,5 @@ offline = true~%" vendor))))))
 web standards rather than reusing code from other browsers.  It is in an
 early stage of development (pre-alpha).  This package provides its Qt user
 interface.")
-    (license license:bsd-2)))
+    ;; The embedded Noto Emoji font is under the OFL.
+    (license (list license:bsd-2 license:silofl1.1))))

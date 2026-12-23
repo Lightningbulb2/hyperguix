@@ -272,7 +272,8 @@ url = "https://github.com/LadybirdBrowser/ladybird"
 # Releases (alpha), tagged YYYY.WW.N on release branches.
 tags = '^(\d{4}\.\d+\.\d+)$'
 # Skia, ANGLE, FFmpeg, pdf.js, mimalloc, zmij, LLVM libc and wuffs are pinned
-# by hand to what these overlay ports ask for (their version, their patches).
+# by hand to what these overlay ports ask for (their version, their patches),
+# and so is the emoji font the build would download.
 # The other ports (curl, ICU...) are Guix's packages, unpatched.
 unchanged = [
   "Meta/CMake/vcpkg/overlay-ports/angle",
@@ -283,8 +284,10 @@ unchanged = [
   "Meta/CMake/vcpkg/overlay-ports/skia",
   "Meta/CMake/vcpkg/overlay-ports/wuffs",
   "Meta/CMake/vcpkg/overlay-ports/zmij",
+  # The Noto Emoji revision whose font the build embeds.
+  "Meta/CMake/noto_emoji.cmake",
 ]
-unchanged-hint = "update the packages they pin in ladybird.scm (version, hash, overlay patches) and move %ladybird-ports-commit (or the ANGLE ports pin) to the new release, then update the package by hand"
+unchanged-hint = "update what they pin in ladybird.scm (the dependencies' version, hash and overlay patches; %noto-emoji-revision and its files' hashes) and move %ladybird-ports-commit (or the ANGLE ports pin) to the new release, then update the package by hand"
 
 # COSMIC is released as a whole ("epoch"): every component gets the tag.
 [group.cosmic]
