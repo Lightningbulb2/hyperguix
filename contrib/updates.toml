@@ -72,6 +72,10 @@ url = "https://github.com/storytold/filmcraft"
 url = "https://github.com/storytold/lightcraft"
 [group.craft.packages.vectorcraft]
 url = "https://github.com/storytold/vectorcraft"
+# 0.26 and later need Rust 1.100 (rust-version), which Guix doesn't have
+# yet: kept at 0.25.3 until it does.  Unfreeze, update by hand and build it
+# then.
+frozen = true
 [group.craft.packages.designcraft]
 url = "https://github.com/storytold/designcraft"
 [group.craft.packages.pdfcraft]

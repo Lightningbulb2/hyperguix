@@ -272,8 +272,9 @@ vignette and grain.  It opens camera raw files, JPEG, PNG, TIFF, WebP and
 HEIC/HEIF.  @command{lightcraft-cli} renders photos without a window."))
 
 (define-public vectorcraft
-  (craft-app "vectorcraft" "0.27.0" "afcec8a0331eda50a9f2fd5063b6bf8b846bb099"
-             "0lx5zgp4lanxd29kwiz2606d1yhlaq9ybki67i2jyqc9zac6y733"
+  ;; 0.25.3: later releases need Rust 1.100 (see updates.toml).
+  (craft-app "vectorcraft" "0.25.3" "c390b247d77ec5ee50ac5e2bde6acb41c7fa8b9d"
+             "1sxrbgkbcavpx36xi83ih9g49m7wf7nx5ayh2rada2cmn7v8xnzj"
              #:cargo-inputs vectorcraft-cargo-inputs
              #:git-crates vectorcraft-git-crates
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
