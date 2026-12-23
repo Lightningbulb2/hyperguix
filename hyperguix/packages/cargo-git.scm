@@ -138,12 +138,16 @@ checkout, as it does for a git dependency."
                   (rename-file crate (string-append "guix-vendor/" place))
                   (symlink place crate))))
             entry))
-         (list #$@(map (lambda (c)
-                         (apply (lambda (name version source checkout subdir)
-                                  #~(list #$name #$version #$checkout
-                                          #$subdir))
-                                c))
-                       crates))))))
+         ;; A crate at the root of its checkout has no folder outside its
+         ;; own to reach, and stays where it was vendored.
+         (list #$@(filter-map
+                   (lambda (c)
+                     (apply (lambda (name version source checkout subdir)
+                              (and (not (member subdir '("." "")))
+                                   #~(list #$name #$version #$checkout
+                                           #$subdir)))
+                            c))
+                   crates))))))
 
 (define (vendor-git-crates-clauses crates)
   "The clauses that vendor CRATES (see vendor-git-crates-phases)."
