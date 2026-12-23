@@ -2,8 +2,9 @@
 ;;;
 ;;; A Rust workspace built on egui/wgpu with its own geometry kernel (a fork
 ;;; of truck, kept in the source's vendor/ directory and wired in with
-;;; [patch.crates-io]).  Needs Rust 1.95.  Its crates.io dependencies come
-;;; from solidcraft-crates.scm; it takes none from git.
+;;; [patch.crates-io]).  Needs Rust 1.95.  Its dependencies come from
+;;; solidcraft-crates.scm: crates.io crates, and wgpu, which 0.70 takes from
+;;; git.
 
 (define-module (hyperguix packages solidcraft)
   #:use-module (hyperguix packages cargo-git)
@@ -17,6 +18,7 @@
   #:use-module (gnu packages freedesktop)
   #:use-module (gnu packages gl)
   #:use-module (gnu packages pkg-config)
+  #:use-module (gnu packages python)
   #:use-module (gnu packages rust)
   #:use-module (gnu packages vulkan)
   #:use-module (gnu packages xdisorg)
@@ -59,6 +61,7 @@
         `'("--release" "--package" "solidcraft" "--package" "solidcraft-cli")
         #:phases
         #~(modify-phases %standard-phases
+            #$@(vendor-git-crates-phases solidcraft-git-crates)
             #$@(fast-cargo-release-phases)
             #$@(cargo-progress-phases)
             (replace 'install
@@ -115,7 +118,8 @@
                      (invoke "patchelf" "--add-rpath" runpath
                              (string-append #$output "/bin/" program)))
                    '#$binaries)))))))
-      (native-inputs (list patchelf pkg-config))
+      ;; python: the vendor-git-crates phase.
+      (native-inputs (list patchelf pkg-config python))
       ;; zstd: cargo-build-system sets ZSTD_SYS_USE_PKG_CONFIG for zstd-sys.
       (inputs (append (list `(,zstd "lib")) %solidcraft-runtime-libraries
                       solidcraft-cargo-inputs))
