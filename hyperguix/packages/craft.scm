@@ -70,6 +70,8 @@ fonts it lists (CJK, Arabic, Thai, ...) through CRAFT_FONTS_DIR."
 
 (define* (craft-app name version commit hash
                     #:key cargo-inputs git-crates
+                    ;; See vendor-git-crates-phases (cargo-git.scm).
+                    git-crates-in-checkouts?
                     (revision "0")
                     (rust rust-1.95)
                     (repository name)
@@ -110,7 +112,9 @@ fonts it lists (CJK, Arabic, Thai, ...) through CRAFT_FONTS_DIR."
                        binaries))
       #:phases
       #~(modify-phases %standard-phases
-          #$@(vendor-git-crates-phases git-crates)
+          #$@(vendor-git-crates-phases git-crates
+                                       #:in-checkouts?
+                                       git-crates-in-checkouts?)
           #$@(fast-cargo-release-phases)
           #$@(cargo-progress-phases)
           #$@(if fonts
@@ -326,6 +330,8 @@ command line."))
              "03wjajlxlfp1h3b3v3jn9inw73zbv0pqvpbacpy3bq4ap6z3i2s2"
              #:cargo-inputs wordcraft-cargo-inputs
              #:git-crates wordcraft-git-crates
+             ;; harfbuzz-subset-sys compiles ../../src of its checkout.
+             #:git-crates-in-checkouts? #t
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
                                   "0ix1yqh09iwmrzlqi14j33ix6lp6jmhyq4pv8rxg18a3082db7cd")
              #:synopsis "Word processor with DOCX support"
