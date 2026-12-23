@@ -438,8 +438,11 @@ and includes an MCP server for AI agents."))
              "04x4j0jw3k4lwsk5qfgjpfsmgp5kwlwhj6m8nzh8zf107gbq714w"
              #:cargo-inputs materialcraft-cargo-inputs
              #:git-crates materialcraft-git-crates
-             #:fonts (craft-fonts "3d9ab3a132ed0eff457e424226a435a901da30d3"
-                                  "0c89azfbjmn9w8737fr3hkpin28449nqkrnws7smb9qf2z6c7ncq")
+             ;; The revision its CI and releases use: it has the Latin
+             ;; catalog (fonts/latin-manifest.txt) that 0.5's SBS fallback
+             ;; font comes from.
+             #:fonts (craft-fonts "c1db6d1a8ed772191241c3d185e2104be84d8691"
+                                  "01c51xigrdwy9nxy04qp8lfp2z902fdk6z6mlvz68i8l2lr12m5i")
              #:synopsis "Node-based designer of procedural PBR materials"
              #:description
              "MaterialCraft builds procedural materials from primitives and
