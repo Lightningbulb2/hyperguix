@@ -31,7 +31,7 @@
      ("android_system_properties" "0.1.6" "1g3z4ga15a9022vbgi31qqyb7pgk23saq7xfarn6yslpr54ic8mf")
      ("anyhow" "1.0.104" "0w34jjcm02p5g9kvsjr1dvpw0zs2fi7igi6nr414fkm5gz85w2ik")
      ("arbitrary" "1.5.0" "1v8a080p8z746w8pi7lggaa5791qpk1i9mb313sj2cy3gk4jmiiv")
-     ("arboard" "3.6.1" "1byx6q5iipxkb0pyjp80k7c4akp4n5m7nsmqdbz4n7s9ak0a2j03")
+     ("arboard" "3.7.0" "05vr0gvk5fgs6xqf38c6b7mvpa3xdpy594lplmb8fb1ic8z5bfdf")
      ("argon2" "0.5.3" "0wn0kk97k49wxidfigmz1pdqmygqzi4h6w72ib7cpq765s4i0diw")
      ("arrayref" "0.3.9" "1jzyp0nvp10dmahaq9a2rnxqdd5wxgbvp8xaibps3zai8c9fi8kn")
      ("arrayvec" "0.7.8" "0mmd8lrijbvg1qp4c5zis5dq41a3mjv2rb6bxkyj9kwaw2k6gyyk")
@@ -39,7 +39,7 @@
      ("ash" "0.38.0+1.3.281" "0vx4yf689v1rc680jvy8bnysx5sgd8f33wnp2vqaizh0v0v4kd0b")
      ("async-broadcast" "0.7.2" "0ckmqcwyqwbl2cijk1y4r0vy60i89gqc86ijrxzz5f2m4yjqfnj3")
      ("async-channel" "2.5.0" "1ljq24ig8lgs2555myrrjighycpx2mbjgrm3q7lpa6rdsmnxjklj")
-     ("async-executor" "1.14.0" "0al1rmxjy7p7r6h50z698q5lwssqs5a2vzmqbazm1z2sv1rgjsy9")
+     ("async-executor" "1.14.1" "0dsg3ijjbrky4qas8g7nyjpryg1646jsfpmwjxi14df74q8s69pl")
      ("async-fs" "2.2.0" "1iclw9970mh4ndb0bd68a6901kqy81rf9yypvf78pvaavy0scd40")
      ("async-io" "2.6.0" "1z16s18bm4jxlmp6rif38mvn55442yd3wjvdfhvx4hkgxf7qlss5")
      ("async-lock" "3.4.2" "04c3xrrdrfrvh9v0ajxrangpy38qi76qq268zslphnxxjqjpy3r9")
@@ -81,6 +81,7 @@
      ("byteorder" "1.5.0" "0jzncxyf404mwqdbspihyzpkndfgda450l0893pz5xj685cg5l0z")
      ("byteorder-lite" "0.1.0" "15alafmz4b9az56z6x7glcbcb6a8bfgyd109qc3bvx07zx4fj7wg")
      ("bytes" "1.12.1" "017z19dpg4f942h051m7bpnzcgng042hhcpd7bmg7bjjqd42lrgw")
+     ("cadmpeg-codec-creo" "0.7.3" "0ksq8fw7qav7vjc6lgz8y1sashkgm3qk3gbkabqqx5hv5gc2lx7f")
      ("cadmpeg-codec-freecad" "0.7.3" "1sxcyp9pfziwgp8hx1zrkc73n8cgcfk30ijpylcrgx7bkcsss0xb")
      ("cadmpeg-codec-iges" "0.7.3" "1mkavr0jj40fxfv31am6j70laf0hrr9qnz5kfldyncpyi1js40n2")
      ("cadmpeg-codec-rhino" "0.7.3" "07bc1fg77calhlh6jw48faw8h32fv50qf355pz0xm8zlww92gr9j")
@@ -116,7 +117,7 @@
      ("ciborium-io" "0.2.2" "0my7s5g24hvp1rs1zd1cxapz94inrvqpdf1rslrvxj8618gfmbq5")
      ("ciborium-ll" "0.2.2" "1n8g4j5rwkfs3rzfi6g1p7ngmz6m5yxsksryzf5k72ll7mjknrjp")
      ("cipher" "0.4.4" "1b9x9agg67xq5nq879z66ni4l08m6m3hqcshk37d4is4ysd3ngvp")
-     ("clipboard-win" "5.4.1" "1m44gqy11rq1ww7jls86ppif98v6kv2wkwk8p17is86zsdq3gq5x")
+     ("clipboard-win" "5.5.0" "0vxznji1ba2kzd5hbxp2b3flf6h4v1fcl95b05y5szrfhg3yyxlv")
      ("cmac" "0.7.2" "1an1vcala24grlyhvk71ikxk2kmgcbal9kgrzzpjcl9z7i74ahw5")
      ("cobs" "0.3.0" "18f0kxxa1fqb8pz2dxwssnhsrvhrs5j4p8xllgin5d7h36sn3a8g")
      ("codespan-reporting" "0.13.1" "10gnryisncjpfv7wi3jv9mhmrvqz6ksvfzddw3gf99q9k5b1sjdg")
@@ -204,7 +205,6 @@
      ("ed25519-dalek" "2.2.0" "1agcwij1z687hg26ngzwhnmpz29b2w56m8z1ap3pvrnfh709drvh")
      ("either" "1.19.0" "1gjq21g0sgk5ylpj85zafcinwhh3jj91i6drhb4278vw2v17370f")
      ("elliptic-curve" "0.13.8" "0ixx4brgnzi61z29r3g1606nh2za88hzyz8c5r3p6ydzhqq09rmm")
-     ("embed-resource" "3.0.12" "17r4794rvg84pwqq02yalqvf85l0hjqh04pydqz6gckybrxlhs31")
      ("embedded-io" "0.4.0" "1v9wrc5nsgaaady7i3ya394sik5251j0iq5rls7mrx7fv696h6pg")
      ("embedded-io" "0.6.1" "0v901xykajh3zffn6x4cnn4fhgfw3c8qpjwbsk6gai3gaccg3l7d")
      ("encoding_rs" "0.8.42" "0ycnbndly2jw5j69jl1r1lm512h2w9vb1dnjp0px46l7a425x64f")
@@ -221,7 +221,8 @@
      ("fastrand" "2.5.0" "08q2r30y62winysimnlpbvw9kiwn0rmdlidqlmzd6z90mv764z6s")
      ("fax" "0.2.7" "0nmc65jjdym0f7lr4qm2q7awz1p5arm8i19wv1cmsg92cfahgwfa")
      ("fdeflate" "0.3.7" "130ga18vyxbb5idbgi07njymdaavvk6j08yh1dfarm294ssm6s0y")
-     ("fearless_simd" "0.4.1" "14yn91164g195hgbzbdn3ifcb8av6dsaqy1qjilz77jvdrinayxr")
+     ("fearless_simd" "1.3.0" "16g5k4gm2inql5kprw8qmph8nd04zvdz7594x7zs9scbd98hfwba")
+     ("fearless_simd_macros" "0.1.0" "059k6mlg9k15vr0b7a1kff836fsqsq7yczidg20hnfc5d16dk49y")
      ("ff" "0.13.1" "14v3bc6q24gbcjnxjfbq2dddgf4as2z2gd4mj35gjlrncpxhpdf0")
      ("fiat-crypto" "0.2.9" "07c1vknddv3ak7w89n85ik0g34nzzpms6yb845vrjnv9m4csbpi8")
      ("find-msvc-tools" "0.1.14" "112ljldlv150fpl8xr2jl5czg51k3kdfn6cy5fqdsvkl14sgpp5f")
@@ -231,7 +232,7 @@
      ("fnv" "1.0.7" "1hc2mcqha06aibcaza94vbi81j6pr9a1bbxrxjfhc91zin8yr7iz")
      ("foldhash" "0.1.5" "1wisr1xlc2bj7hk4rgkcjkz3j2x4dhd1h9lwk7mj8p71qpdgbi6r")
      ("foldhash" "0.2.0" "1nvgylb099s11xpfm1kn2wcsql080nqmnhj1l25bp3r2b35j9kkp")
-     ("font-types" "0.12.6" "0x323bz4q4b4jrvhchg77ip9cg8g16nxzv0yxy1vvcvs3h4dk4kc")
+     ("font-types" "0.12.7" "0pgks8skqzhjidjpxkyp154rl335pjf7yf6ydh17jjj6h7byjnl3")
      ("fontdb" "0.24.0" "03r9lf9863cd128vb8qr11hyy156xfgllki9n4nnvxvv2plwaq16")
      ("foreign-types" "0.5.0" "0rfr2zfxnx9rz3292z5nyk8qs2iirznn5ff3rd4vgdwza6mdjdyp")
      ("foreign-types-macros" "0.2.4" "09aj8wl64pqvm6ix1800khgypdhinwinxhfv7n3yn5b95qc90lga")
@@ -249,8 +250,6 @@
      ("futures-task" "0.3.34" "1zfilqs8nwlfqz4prk7ihvpp5avvzins87ibzlxzq5fhs7ipshfd")
      ("futures-util" "0.3.34" "1g3r9ghzq7c2fh34lis43i72xavk9p84npgfwgb5vfpqcwjajl0d")
      ("generic-array" "0.14.7" "16lyyrzrljfq424c3n8kfwkqihlimmsg5nhshbbp48np3yjrqr45")
-     ("gerber-types" "0.7.0" "1ajha71vlnhrc4b6wzii8za3nqw07a6kp9qparslc53kiw43y422")
-     ("gerber_parser" "0.5.0" "1hcdmxfy7k9d0n0sxrnl564pahz7jrfw8xpjncw2xnhd1h0pbxkk")
      ("gethostname" "1.1.0" "1n6bj9gh503ggjblfjcai96gmxynxsrykaynljlrfdra34q95m0v")
      ("getrandom" "0.2.17" "1l2ac6jfj9xhpjjgmcx6s1x89bbnw9x6j9258yy6xjkzpq0bqapz")
      ("getrandom" "0.3.4" "1zbpvpicry9lrbjmkd4msgj3ihff1q92i334chk7pzf46xffz7c9")
@@ -260,7 +259,7 @@
      ("gimli" "0.33.0" "0v0jgyxdakhn8z74dvm9l38a0bwvfhrc9b3wiigq0ncmz11z1xqb")
      ("gimli" "0.34.0" "047xmabk4x75a2i47m860d7z9p8bryrbz5jk7di1iia9ngqclcqh")
      ("gl_generator" "0.14.0" "0k8j1hmfnff312gy7x1aqjzcm8zxid7ij7dlb8prljib7b1dz58s")
-     ("glifo" "0.3.0" "1gk1csdzdf5qp4b2ay9pcywpk93pz2v22jp3ngd4pq1xwb0jcai8")
+     ("glifo" "0.5.0" "1ypyc8gn9gh27azf3lv7m35d80a92paf81d4jk4lbk51ksqf7qls")
      ("glow" "0.17.0" "1dddw6wh5lm4apn1w6ikgh92w00n33pgwy6gndmwqr1k90f8w0r9")
      ("gltf" "1.4.1" "1xxcijdpjw6dlmbijb0n4qmhr94nb8n5902fqxmcw8sp34c1kkp3")
      ("gltf-derive" "1.4.1" "0lac9yrbbyhdx9fvz8qijaxmskmqpisdnzl0difvmbrq2mqhw1ql")
@@ -275,6 +274,7 @@
      ("guillotiere" "0.7.0" "1ayh4kjj6wsl6qs6b9ca8i8iqx60938mhymj8z8vldlwk06ff5vb")
      ("half" "2.7.1" "0jyq42xfa6sghc397mx84av7fayd4xfxr4jahsqv90lmjr5xi8kf")
      ("harfrust" "0.12.0" "1ybn0c0yq6f1xw1749g45126hzwa95mdfz9g52xrn25a2jd98gf0")
+     ("harfrust" "0.15.0" "053ir7xhl7c55z478gv1ypfyrj79nmsjvfzdiwyk476m0m0wqpc6")
      ("hashbrown" "0.15.5" "189qaczmjxnikm9db748xyhiw04kpmhm9xj9k9hg0sgx7pjwyacj")
      ("hashbrown" "0.16.1" "004i3njw38ji3bzdp9z178ba9x3k0c1pgy8x69pj7yfppv4iq7c4")
      ("hashbrown" "0.17.1" "0jmqz7i4yl6cm7rbn0i2ffkfrmwi6xkmzkaldr2v8bcsx2v0jngd")
@@ -333,8 +333,6 @@
      ("khronos-egl" "6.0.0" "0xnzdx0n1bil06xmh8i1x6dbxvk7kd2m70bbm6nw1qzc43r1vbka")
      ("khronos_api" "3.1.0" "1p0xj5mlbagqyvvnv8wmv3cr7l9y1m153888pxqwg3vk3mg5inz2")
      ("kurbo" "0.13.1" "1qjhhjgwr9admlz6r1s7kp38dl8nbd95abhryrnr4av55z1xyq2b")
-     ("lazy-regex" "3.6.2" "0rwz871b2b2cw9baigpqpjgxv7njll51gjf8vjgs4819lblcr8ph")
-     ("lazy-regex-proc_macros" "3.6.2" "19mshs9gbnjmfq4xqzgnvp95yi068vn5089bzysfswcc3lgln7kg")
      ("lazy_static" "1.5.1" "1yqaqmp510xw2ldpw88mx9b5s5qj8flb4rw0wd9ks1zpk9j0z1r0")
      ("leb128fmt" "0.1.0" "1chxm1484a0bly6anh6bd7a99sn355ymlagnwj3yajafnpldkv89")
      ("libc" "0.2.190" "0y5yap4bfp7rfsldcbk9pb5alcgygca5xn1n2pmh181zdpf3spff")
@@ -348,7 +346,7 @@
      ("litemap" "0.8.3" "1bpgpj87560hmckh3875fbahpmfxbk4g8pzns84h3ykf3nfx3na7")
      ("litrs" "1.0.0" "14p0kzzkavnngvybl88nvfwv031cc2qx4vaxpfwsiifm8grdglqi")
      ("lock_api" "0.4.14" "0rg9mhx7vdpajfxvdjmgmlyrn20ligzqvn8ifmaz7dc79gkrjhr2")
-     ("log" "0.4.34" "1ihkzn0m33ab79fcl4mkb04n5iwqzbxzyw7l7hazqkffaqzbvy7r")
+     ("log" "0.4.35" "0p002750b2hab9bnlxxrvk5g9dvyaf23kiy39s6wsi6s29nzh5ax")
      ("mach2" "0.6.0" "0asmmmvsvf9ipn2jszazhhlrqv8qgcglwdh0n3r470pna70hirns")
      ("maybe-owned" "0.3.4" "1d3sqiv59i06k73x6p7mf294zgdfb2qkky127ipfnjj9mr9wgb2g")
      ("md-5" "0.10.6" "1kvq5rnpm4fzwmyv5nmnxygdhhb2369888a06gdc9pxyrzh7x7nq")
@@ -363,8 +361,6 @@
      ("moxcms" "0.8.1" "0jz4fd5f7pdn1rngqc96lxriqjkym1lswdhdbjr037s8p9ac31dv")
      ("muda" "0.21.2" "00xwp28wx0v9i8brdr0kwjdkc6chd5znphy5g4lfc5l92yffhh23")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
-     ("naga" "30.0.2" "0qyig8h0n0bifw8jyj7zdqcpwa2xl9kdmxix2kfzzh16pxid63gx")
-     ("naga-types" "30.0.2" "0v8w4cg5wgy5d74rxywhsb0pqyb9k0d12r9mifqwywxnzrq42iql")
      ("ndk" "0.9.0" "1m32zpmi5w1pf3j47k6k5fw395dc7aj8d0mdpsv53lqkprxjxx63")
      ("ndk-context" "0.1.1" "12sai3dqsblsvfd1l1zab0z6xsnlha3xsfl7kagdnmj3an3jvc17")
      ("ndk-sys" "0.6.0+11769913" "0wx8r6pji20if4xs04g73gxl98nmjrfc73z0v6w1ypv6a4qdlv7f")
@@ -459,7 +455,7 @@
      ("pico-args" "0.5.0" "05d30pvxd6zlnkg2i3ilr5a70v3f3z2in18m67z25vinmykngqav")
      ("pin-project" "1.1.13" "09091qp946lpmjz4yp0xil1r5v4hgc91fi19dg5csayhdqrv4ri4")
      ("pin-project-internal" "1.1.13" "12rzlh07i1sdgrvzj6wgkka5bjqyvbfsl8knq6qi7g16m7q9aqy9")
-     ("pin-project-lite" "0.2.17" "1kfmwvs271si96zay4mm8887v5khw0c27jc9srw1a75ykvgj54x8")
+     ("pin-project-lite" "0.2.19" "1zhg936sbx39c5mxhs1y9b2xdg3wd2bfxmzzyb9and0v0bawh87i")
      ("piper" "0.2.5" "1hd3j94mw5dwc457gs9ssb2r5b9iipywndf5srqx7pj38jd4fdf8")
      ("pkcs1" "0.7.5" "0zz4mil3nchnxljdfs2k5ab1cjqn7kq5lqp62n9qfix01zqvkzy8")
      ("pkcs8" "0.10.2" "1dx7w21gvn07azszgqd3ryjhyphsrjrmq5mmz1fbxkj5g0vv4l7r")
@@ -503,6 +499,7 @@
      ("rayon" "1.12.0" "0vcj63xgnk72c30vdrak7dhl53snnaqv9x2faf1d94hzg1kb2fgv")
      ("rayon-core" "1.13.0" "14dbr0sq83a6lf1rfjq5xdpk5r6zgzvmzs5j6110vlv2007qpq92")
      ("read-fonts" "0.41.0" "02c7q458gz6cfsyryiss5w6xp0k8dl2n4l1gncjrhidg9mkpssh4")
+     ("read-fonts" "0.46.0" "0c5kh4p62q7qh6hgapv94kiv7f8551wjk5zsag1s4g7zx7zlzamx")
      ("recvmsg" "1.0.0" "0xa173gbg1cx8q7wyzi6c4kmcsz5rka68r4jb6kg14icskax9vfk")
      ("redox_syscall" "0.4.1" "1aiifyz5dnybfvkk4cdab9p2kmphag1yad6iknc7aszlxxldf8j7")
      ("redox_syscall" "0.5.18" "0b9n38zsxylql36vybw18if68yc9jczxmbyzdwyhb9sifmag4azd")
@@ -526,7 +523,7 @@
      ("ring" "0.17.14" "1dw32gv19ccq4hsx3ribhpdzri1vnrlcfqb2vj41xn4l49n9ws54")
      ("ripemd" "0.1.3" "17xh5yl9wjjj2v18rh3m8ajlmdjg1yj13l6r9rj3mnbss4i444mx")
      ("robust" "1.2.0" "0fcqw67hgs1k9parr6rbkhzkjbd1my9n44fb1v7sv80wp65yw9sf")
-     ("ron" "0.12.2" "1czbkmp4wz87ngrqrf9k6b5bqd94dd5qw8pb3b2an7nn66ann4c1")
+     ("ron" "0.12.3" "1byflg4fn78h9rzk3j0bzdk45cryd72h5y2nxacl5wlgq6bzxcwp")
      ("roxmltree" "0.21.1" "1fxc3jgvl2rk05bw0hj86azqg6mzlijh06gyi9pw69b1qw84p5pi")
      ("rquickjs" "0.15.0" "1szmxvzansi0v3nz4s7pv377m9x9qg0wwpk02sd85278n5ywqkbs")
      ("rquickjs-core" "0.15.0" "1iaviwvi0hhq1fiv93aybf8dxpd7xi50qncyak01gxf0dh4l27af")
@@ -589,7 +586,7 @@
      ("simdutf8" "0.1.5" "0vmpf7xaa0dnaikib5jlx6y4dxd3hxqz6l830qb079g7wcsgxag3")
      ("simplecss" "0.2.2" "0v0kid7b2602kcka2x2xs9wwfjf8lnvpgpl8x287qg4wra1ni73s")
      ("siphasher" "1.0.4" "0mn28y43123jdpskdn6r9wibmn066f7h30zkkqn88bd6hj8zxx1k")
-     ("skrifa" "0.44.0" "0s5a3fnyrxfv514vjjrn268lyhihmh5nb9fyv7cp4ghx5gbbg6l1")
+     ("skrifa" "0.49.0" "17bkkdm7ssnndkynpajinhn19pxr5zx97lkx6rgrmbc812v9yid7")
      ("slab" "0.4.12" "1xcwik6s6zbd3lf51kkrcicdq2j4c1fw0yjdai2apy9467i0sy8c")
      ("slotmap" "1.1.1" "0f20xf53zaysx9ydzkwwqm6hsjyb8lj2j6amhg57iln3jcy8rmdx")
      ("smallvec" "1.16.2" "13iai5hhwyp8z0pbn8r11q4j5956jaxhcbvvf2drm17f1q7myfgr")
@@ -612,8 +609,6 @@
      ("static_assertions" "1.1.0" "0gsl6xmw10gvn3zs1rv99laj5ig7ylffnh71f9l34js4nr4r7sx2")
      ("strict-num" "0.1.1" "0cb7l1vhb8zj90mzm8avlk815k40sql9515s865rqdrdfavvldv6")
      ("strsim" "0.11.1" "0kzvqlw8hxqb7y598w1s0hxlnmi84sg5vsipp3yg5na5d1rvba3x")
-     ("strum" "0.27.2" "1ksb9jssw4bg9kmv9nlgp2jqa4vnsa3y4q9zkppvl952q7vdc8xg")
-     ("strum_macros" "0.27.2" "19xwikxma0yi70fxkcy1yxcv0ica8gf3jnh5gj936jza8lwcx5bn")
      ("subtle" "2.6.1" "14ijxaymghbl1p0wql9cib5zlwiina7kall6w7g89csprkgbvhhk")
      ("svgtypes" "0.16.2" "03hjj5rmv2n50xgnfsvhdxm2yc35rsqsq7wcc5q8qqz3jllv24lz")
      ("syn" "2.0.119" "15vjy620l91a3q4n4f4gzhnflmdr6pnm38v2m6cpk86i8av32a47")
@@ -639,7 +634,7 @@
      ("tiny-skia-path" "0.12.0" "1fgfzl0mzf2vfcqk3817wxynhmvcza05jg2r0rysdk5c7xf3djpd")
      ("tinystr" "0.8.5" "06l0g5wy57a43bd1qvk92xd5dpnz3qk949vbx3wmhk8m73141j5b")
      ("tinyvec" "1.13.3" "1vphg4gnlpykjy5h4v7r8nl38ij4zr9qyh7qd34ddvwjyqaa6g7x")
-     ("tokio" "1.53.2" "0i202ksji8q2asvii0adzgi8m0z93z3j7apn62qfh8d6qzy92pz9")
+     ("tokio" "1.54.1" "18wn0c3yvy6ld8yis0fw6rqkc4rwnmv5mav4fan6zljqa8jx6bxm")
      ("toml" "0.9.12+spec-1.1.0" "0qwqbrymqn88mg2yqyq3rj52z6p20448z0jxdbpjsbpwg5g894ng")
      ("toml" "1.1.8+spec-1.1.0" "13b7kqvw7aa4x08i03d2fpima1i75v0lqxl0wrmisx6qwh09wj10")
      ("toml_datetime" "0.7.5+spec-1.1.0" "0iqkgvgsxmszpai53dbip7sf2igic39s4dby29dbqf1h9bnwzqcj")
@@ -680,11 +675,9 @@
      ("utf8-zero" "0.8.1" "0vjsmwd1k2wwlsn1phi7mrcjxn4bv8fzk24caxyaw2slr51s1h5q")
      ("utf8_iter" "1.0.4" "1gmna9flnj8dbyd8ba17zigrp9c4c3zclngf5lnb5yvz1ri41hdn")
      ("uuid" "1.27.0" "16h5h6bf5ybh1lj97lcdl41g7fqbiczpavpsb0zf3b63p4v7s9wp")
-     ("vello_common" "0.2.0" "1p95lf8z01ysxn3q38nnm8hf1n7fsz8x87s7ircnsvna5cd19cmv")
-     ("vello_cpu" "0.2.0" "1ach125l7gwqwqg7k2749ljxijmi9vlkna1wrxprcj258750drdc")
+     ("vello_common" "0.4.0" "0rpinbdp4sr9yrmndplp7jbzlzy6viqm90mxq5hlh8iqhl0lg53d")
+     ("vello_cpu" "0.4.0" "1grywgpxdxh5j3f45xyh1gvjs53pi8nh876bhf3smly542vksssx")
      ("version_check" "0.9.5" "0nhhi4i5x89gm911azqbn7avs9mdacw2i3vcz3cnmz3mv4rqz4hb")
-     ("vswhom" "0.1.0" "12v0fjjzxdc3y5c0lcwycfhphz7zf2s06hl5krwhawah0xzrp5xy")
-     ("vswhom-sys" "0.1.3" "0l0i4fijapsybmfckfqh53yqxsg0bm5ikja6vz8ngw0zpm67w1pv")
      ("walkdir" "2.5.0" "0jsy7a710qv8gld5957ybrnc07gavppp963gs32xk4ag8130jy99")
      ("wasi" "0.11.1+wasi-snapshot-preview1" "0jx49r7nbkbhyfrfyhz0bm4817yrnxgd3jiwwwfv0zl439jyrwyc")
      ("wasip2" "1.0.4+wasi-0.2.12" "11wl7lqwq4pbmlmzr6n7bwz0hzy1z6sxc4554bkmrr86w4vznzmn")
@@ -731,15 +724,6 @@
      ("webbrowser" "1.2.4" "151gb2nnp2hbn7898hh0q1vffly811lw4brnpi6j26l2f3kmphv2")
      ("webpki-root-certs" "1.0.10" "1jzy361hdpb4p7mbpmfnj2lvsj2kqxa5aqfry1xzbfnq7zkq1v2q")
      ("weezl" "0.1.12" "122a1dhha6cib5az4ihcqlh60ns2bi6rskdv875p94lbvj6wk2m2")
-     ("wgpu" "30.0.2" "03l12dlddhb6ykf87pvhdj4bq8f66iswhrhsj83n43i5akbc6vql")
-     ("wgpu-core" "30.0.2" "06igqs7814jm479g5paq4fzvid9a9cl8bdch031hiwlrxsi1srmd")
-     ("wgpu-core-deps-apple" "30.0.2" "05nzakbhzypl00bsmzgfxmc8qhmpyvd00wsjxzlzyfg0mqj2ygvx")
-     ("wgpu-core-deps-emscripten" "30.0.2" "1l856p539k0i54x2ky394lgsq4smcwz2kpwn9zffjni1pn9z1k2m")
-     ("wgpu-core-deps-wasm" "30.0.2" "0mnv0gpgi10k6rzcmm3rx421pfi75rz73jrw3vk0abcnp6p463xj")
-     ("wgpu-core-deps-windows-linux-android" "30.0.2" "1p1bbx0w9gxd23ih16jnxb7yq0agds749i6c9r2msb1nla7v0c8k")
-     ("wgpu-hal" "30.0.2" "1zqki18jldyziliiidgs0n44kyla0bhrvc7xm90y2n1n8pz54x55")
-     ("wgpu-naga-bridge" "30.0.2" "17w66nvvhx7vp4lz8r97mpxjvwv4xjwd4b4ymi0cvmxad2njx9j4")
-     ("wgpu-types" "30.0.2" "1rjrhq2nf2bskj8aajxg6kq2cwdjmwrkypn2p2gvfnhgsl5yxxm9")
      ("widestring" "1.2.1" "0wg4qdbs70xqnlbm8wb0bs4idm2mxk3b6kaqwllsncmb2cqrq1kj")
      ("winapi" "0.3.9" "06gl025x418lchw1wxj64ycr7gha83m44cjr5sarhynd9xkrm0sw")
      ("winapi-i686-pc-windows-gnu" "0.4.0" "1dmpa6mvcvzz16zg6d5vrfy4bxgg541wxrcip7cnshi06v38ffxc")
@@ -839,7 +823,11 @@
 
 ;;; Git checkouts, by index.
 (define %git-checkouts
-  (vector))
+  (vector
+   ;; wgpu-b658cd0-checkout
+   (git-checkout "wgpu" "https://github.com/gfx-rs/wgpu"
+                 "b658cd09d1bbf66c65bd7cdcbd74647982ed9930"
+                 "00yhiyj8arlsypfpwhc99pxnh584wlb7m1g2hv40pad3ww67sbg8")))
 
 (define solidcraft-cargo-inputs
   (crate-selection
@@ -849,7 +837,7 @@
      52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
      76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99
      100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117
-     119 118 120 121 122 124 123 125 126 127 128 129 130 131 132 133 134 135
+     118 120 119 121 122 123 125 124 126 127 128 129 130 131 132 133 134 135
      136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153
      154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171
      172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189
@@ -861,7 +849,7 @@
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
      316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333
-     334 335 337 336 338 339 340 341 342 343 344 345 346 347 348 349 350 351
+     335 334 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
      388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405
@@ -869,7 +857,7 @@
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
-     478 479 480 481 482 483 485 484 486 488 487 489 490 491 492 493 494 495
+     478 479 481 480 482 484 483 485 486 487 488 489 490 491 492 493 494 495
      496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
      514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
@@ -887,7 +875,19 @@
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
      766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
      784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801
-     802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 818 819
-     820 821 822 823 824 825 826 827 828)))
+     802 803 804 805 806 807 808 809 810 811 812)))
 
-(define solidcraft-git-crates '())
+(define solidcraft-git-crates
+  (git-crate-selection
+   %git-checkouts
+   '(("naga" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "naga")
+     ("naga-types" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "naga-types")
+     ("wgpu" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu")
+     ("wgpu-core" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-core")
+     ("wgpu-core-deps-apple" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-core/platform-deps/apple")
+     ("wgpu-core-deps-emscripten" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-core/platform-deps/emscripten")
+     ("wgpu-core-deps-wasm" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-core/platform-deps/wasm")
+     ("wgpu-core-deps-windows-linux-android" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-core/platform-deps/windows-linux-android")
+     ("wgpu-hal" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-hal")
+     ("wgpu-naga-bridge" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-naga-bridge")
+     ("wgpu-types" "30.0.2" "git+https://github.com/gfx-rs/wgpu?rev=b658cd09d1bbf66c65bd7cdcbd74647982ed9930#b658cd09d1bbf66c65bd7cdcbd74647982ed9930" 0 "wgpu-types"))))
