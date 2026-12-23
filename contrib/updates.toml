@@ -226,8 +226,8 @@ url = "https://github.com/FAForeverRustClient/FAForeverRustClient"
 file = "hyperguix/packages/faforever.scm"
 pin = '\(define-public {name}\s+\(let \(\(commit "(?P<commit>[0-9a-f]{40})"\).*?\(version "(?P<version>[^"]+)"\).*?\(base32 "(?P<hash>[0-9a-z]{52})"'
 # The module pins the helper programs these scripts download.
-unchanged = ["scripts/ensure-faf-uid.mjs", "scripts/ensure-faf-pioneer.mjs", "scripts/ensure-java-ice-adapter.mjs", "scripts/ensure-exp-java-ice-adapter.mjs"]
-unchanged-hint = "move faf-uid-binary, faf-pioneer-binary and the ICE adapters in faforever.scm to the versions the scripts name, then update the package by hand"
+unchanged = ["scripts/ensure-faf-uid.mjs", "scripts/ensure-faf-pioneer.mjs", "scripts/ensure-exp-java-ice-adapter.mjs"]
+unchanged-hint = "move faf-uid-binary, faf-pioneer-binary and faf-exp-java-ice-adapter in faforever.scm to the versions the scripts name, then update the package by hand"
 
 [group.unsloth]
 file = "hyperguix/packages/unsloth.scm"

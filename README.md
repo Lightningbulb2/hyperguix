@@ -32,7 +32,7 @@ The channel depends on nonguix (`.guix-channel`): several packages use its
 | `solidcraft.scm` | `solidcraft` 0.69.2 (with `solidcraft-cli`) | Tangency Labs' parametric 3D CAD; crates in `solidcraft-crates.scm` |
 | `ladybird.scm` | `ladybird` 2026.49.2 (alpha releases), plus private Skia 148, ANGLE, ffmpeg 9, LLVM libc headers, curl+OpenSSL | Qt 6 UI; its sandbox needs Landlock (`lsm=landlock,...` kernel argument) |
 | `scrcpy.scm`, `scrcpy-gui.scm` | `scrcpy` 5.2, `scrcpy-gui` 4.1.0 | Android mirroring |
-| `faforever.scm` | `faforever-client` 1.0.2 | Rust/Tauri FAF client |
+| `faforever.scm` | `faforever-client` 1.1.0 | Rust/Tauri FAF client |
 | `pandora-launcher.scm` | `pandora-launcher` 6.0.0 | Minecraft launcher on Guix JDKs |
 | `r2modman.scm` | `r2modman` 3.2.22 | built from source, runs on nonguix's Electron 38 |
 | `radmin-vpn.scm` | `radmin-vpn-linux`, `wine64-wow64`, `wine64-wow64/prefix-update` | Radmin VPN under Wine; the Wine variants are also used by `bfme.scm` |
@@ -231,6 +231,10 @@ config (the owner's is `latitude.scm` in MyGuixConfig).
   0.9.5's own Linux runtime (GE-Proton in Valve's Steam Linux Runtime,
   downloaded on first start): it needs an FHS host and would bypass
   wine64-wow64's fixes, so the default launch command counts as your own.
+  The ICE adapter: since 1.1.0 the client downloads FAForever's newest Java
+  adapter itself (checked against GitHub's SHA-256) and runs it on Guix's
+  OpenJDK; `FAF_ICE_ADAPTER_JAR` names a jar of your own instead.  The
+  experimental adapter (4.0.1) is bundled.
 - **r2modman**: also finds that sandboxed Steam library and launches games
   with `steam -applaunch`; mods need its profile directory shared into the
   Steam container (`GUIX_SANDBOX_EXTRA_SHARES`, set by the config).

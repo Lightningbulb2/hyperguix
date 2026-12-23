@@ -12,8 +12,12 @@
 ;;;                    key, so a self-built copy is rejected by the lobby;
 ;;;                    the prebuilt binary is the only one that works.
 ;;;   faf-pioneer      Go ICE adapter (experimental, selectable in Settings).
-;;;   faf-ice-adapter  Java ICE adapter (the default) + GodFuper's WebRTC
-;;;                    build as the "experimental" choice.
+;;;   faf-ice-adapter  GodFuper's WebRTC build of the Java ICE adapter, the
+;;;                    "experimental" choice.  The default one, FAForever's,
+;;;                    is not bundled since 1.1.0: the client downloads the
+;;;                    newest release when a game starts (checked against the
+;;;                    SHA-256 GitHub publishes), as the Java client does.
+;;;                    $FAF_ICE_ADAPTER_JAR names a jar of one's own instead.
 ;;;   libsteam_api.so  Valve Steamworks, for Steam "now playing" status; it
 ;;;                    lives in the client's own repository.
 ;;;
@@ -78,12 +82,6 @@
                         "faf-pioneer-0.2.2-linux-amd64"
                         "0azm1zx76p9rl6vni9gscklzsdf2nmzkhklfagrq80cwq32mv7wl"))
 
-(define faf-java-ice-adapter
-  ;; scripts/ensure-java-ice-adapter.mjs, 3.3.14
-  (github-release-asset "FAForever" "java-ice-adapter" "3.3.14"
-                        "faf-ice-adapter-3.3.14-linux.jar"
-                        "0mnn0x8zy10yhpc4dcq184704xc3mz7kk0zlxkdlska2d74c6mnp"))
-
 (define faf-exp-java-ice-adapter
   ;; scripts/ensure-exp-java-ice-adapter.mjs, 4.0.1
   (github-release-asset "GodFuper" "java-ice-adapter" "4.0.1"
@@ -91,10 +89,10 @@
                         "0yzxnd053bhm4jxqn92dy4xil9gpn9fm1zby7w8gvjzkh5s8wm7d"))
 
 (define-public faforever-client
-  (let ((commit "574055ed05a970d500d04017a611cd787097b13f")) ;tag v1.0.2
+  (let ((commit "c942e414e2d8ea4d66126ef3592cf8b8d8611f68")) ;tag v1.1.0
     (package
       (name "faforever-client")
-      (version "1.0.2")
+      (version "1.1.0")
       (source
        (origin
          (method git-fetch)
@@ -103,7 +101,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "1jg5f2mzgv05zapbvs375ha4qjznb70914pp3zcjdp0na5mysv9n"))))
+          (base32 "0412m8jv32gdr353wccglz3fjg40mxl76wq8jb9l2154bbl3v494"))))
       (build-system cargo-build-system)
       (arguments
        (list
@@ -185,17 +183,13 @@ fn guix_sandbox_home() -> Option<PathBuf> {
 
 " all)))))
             (add-after 'unpack 'xdg-data-home
-              ;; FAF's own copy of the game (and replay install) goes to
-              ;; $XDG_DATA_HOME/faforever instead of ~/.faforever.  An
-              ;; existing ~/.faforever (the Java client's) is still found.
+              ;; FAF's own copy of the game goes to $XDG_DATA_HOME/faforever
+              ;; by itself (unless ~/.faforever, the Java client's, exists).
+              ;; The map/mod vault defaults to "Documents/My Games/...", but
+              ;; without an XDG Documents directory that became the relative
+              ;; "./My Games/..." -- i.e. ~/My Games when started from the
+              ;; desktop.  Use $XDG_DATA_HOME/faforever/vault.
               (lambda _
-                (substitute* "crates/faf-app/src/infra/game.rs"
-                  (("directories::BaseDirs::new\\(\\)\\.map\\(\\|dirs\\| dirs\\.home_dir\\(\\)\\.join\\(\"\\.faforever\"\\)\\)")
-                   "directories::BaseDirs::new().map(|dirs| dirs.data_dir().join(\"faforever\"))"))
-                ;; The map/mod vault defaults to "Documents/My Games/...", but
-                ;; without an XDG Documents directory that became the
-                ;; relative "./My Games/..." -- i.e. ~/My Games when started
-                ;; from the desktop.  Use $XDG_DATA_HOME/faforever/vault.
                 (substitute* "crates/faf-app/src/infra/faf_content.rs"
                   (("vec!\\[vault\\(documents\\.unwrap_or\\(Path::new\\(\"\\.\"\\)\\)\\)\\]")
                    "vec![documents.map(|d| vault(d)).unwrap_or_else(|| {
@@ -263,10 +257,12 @@ fn guix_sandbox_home() -> Option<PathBuf> {
               ;; The client offers its own AppImage/.deb/.rpm as updates,
               ;; including a "required" update gate; none of that can replace
               ;; a store item.  Release notes ("What's new") still load.
+              ;; Picking from no releases offers none.
               (lambda _
                 (substitute* "crates/faf-app/src/infra/client_update.rs"
-                  (("Ok\\(pick_release\\(&releases, channel\\)\\)")
-                   "Ok(pick_release(&releases, channel).filter(|_| false))"))))
+                  (("^( *)Ok\\(pick_release\\($" all indent)
+                   (string-append indent "let releases: &[Value] = &[];\n"
+                                  all)))))
             (add-after 'unpack 'quit-argument
               ;; `faforever-client --quit' asks a running client to quit,
               ;; as the tray menu's Quit does (asking first during a game).
@@ -342,9 +338,6 @@ fn guix_sandbox_home() -> Option<PathBuf> {
                                   (string-append natives "/faf-uid"))
                   (install-native #$faf-pioneer-binary
                                   (string-append natives "/faf-pioneer"))
-                  (install-native #$faf-java-ice-adapter
-                                  (string-append natives
-                                                 "/java-ice-adapter/faf-ice-adapter.jar"))
                   (install-native #$faf-exp-java-ice-adapter
                                   (string-append natives
                                                  "/exp-java-ice-adapter/faf-ice-adapter.jar"))
@@ -394,7 +387,6 @@ fn guix_sandbox_home() -> Option<PathBuf> {
                       (format port "#!~a
 export FAF_JAVA_PATH=\"${FAF_JAVA_PATH:-~a}\"
 export FAF_UID_PATH=\"${FAF_UID_PATH:-~a/faf-uid}\"
-export FAF_ICE_ADAPTER_JAR=\"${FAF_ICE_ADAPTER_JAR:-~a/java-ice-adapter/faf-ice-adapter.jar}\"
 export FAF_EXP_JAVA_ICE_ADAPTER_JAR=\"${FAF_EXP_JAVA_ICE_ADAPTER_JAR:-~a/exp-java-ice-adapter/faf-ice-adapter.jar}\"
 export FAF_ICE_ADAPTER_PATH=\"${FAF_ICE_ADAPTER_PATH:-~a/faf-pioneer}\"
 export FAF_STEAM_API_PATH=\"${FAF_STEAM_API_PATH:-~a/steam/libsteam_api.so}\"
@@ -408,7 +400,7 @@ export FAF_REPLAYS_DIR=\"${FAF_REPLAYS_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}
 exec -a faforever-client ~a \"$@\"~%"
                               (search-input-file inputs "bin/bash")
                               (search-input-file inputs "bin/java")
-                              natives natives natives natives natives
+                              natives natives natives natives
                               (string-append libdir "/faf-wine")
                               (string-append libdir "/faf-steam-presence")
                               real)))

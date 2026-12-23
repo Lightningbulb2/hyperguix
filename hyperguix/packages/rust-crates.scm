@@ -48,8 +48,8 @@
   (crate "async-broadcast" "0.7.2" "0ckmqcwyqwbl2cijk1y4r0vy60i89gqc86ijrxzz5f2m4yjqfnj3"))
 (define rust-async-channel-2.5.0
   (crate "async-channel" "2.5.0" "1ljq24ig8lgs2555myrrjighycpx2mbjgrm3q7lpa6rdsmnxjklj"))
-(define rust-async-executor-1.14.0
-  (crate "async-executor" "1.14.0" "0al1rmxjy7p7r6h50z698q5lwssqs5a2vzmqbazm1z2sv1rgjsy9"))
+(define rust-async-executor-1.14.1
+  (crate "async-executor" "1.14.1" "0dsg3ijjbrky4qas8g7nyjpryg1646jsfpmwjxi14df74q8s69pl"))
 (define rust-async-io-2.6.0
   (crate "async-io" "2.6.0" "1z16s18bm4jxlmp6rif38mvn55442yd3wjvdfhvx4hkgxf7qlss5"))
 (define rust-async-lock-3.4.2
@@ -150,6 +150,8 @@
   (crate "cfg-if" "1.0.4" "008q28ajc546z5p2hcwdnckmg0hia7rnx52fni04bwqkzyrghc4k"))
 (define rust-cfg_aliases-0.2.1
   (crate "cfg_aliases" "0.2.1" "092pxdc1dbgjb6qvh83gk56rkic2n2ybm4yvy76cgynmzi3zwfk1"))
+(define rust-chacha20-0.10.2
+  (crate "chacha20" "0.10.2" "01hvvbgdmqkcgs2s4f12s9wa5h2gbq05rqvypv61azlwd55mxhv5"))
 (define rust-chrono-0.4.44
   (crate "chrono" "0.4.44" "1c64mk9a235271j5g3v4zrzqqmd43vp9vki7vqfllpqf5rd0fwy6"))
 (define rust-chrono-0.4.45
@@ -178,6 +180,8 @@
   (crate "convert_case" "0.4.0" "03jaf1wrsyqzcaah9jf8l1iznvdw5mlsca2qghhzr9w27sddaib2"))
 (define rust-cookie-0.18.1
   (crate "cookie" "0.18.1" "0iy749flficrlvgr3hjmf3igr738lk81n5akzf4ym4cs6cxg7pjd"))
+(define rust-cookie-0.18.3
+  (crate "cookie" "0.18.3" "12jzc4ihcd1dabk7xfga55b8kcdbsjal7gcqdxf7vv7f61n2spym"))
 (define rust-core-foundation-0.10.1
   (crate "core-foundation" "0.10.1" "1xjns6dqf36rni2x9f47b65grxwdm20kwdg9lhmzdrrkwadcv9mj"))
 (define rust-core-foundation-0.9.4
@@ -338,6 +342,8 @@
   (crate "foreign-types-shared" "0.3.1" "0nykdvv41a3d4py61bylmlwjhhvdm0b3bcj9vxhqgxaxnp5ik6ma"))
 (define rust-form_urlencoded-1.2.2
   (crate "form_urlencoded" "1.2.2" "1kqzb2qn608rxl3dws04zahcklpplkd5r1vpabwga5l50d2v4k6b"))
+(define rust-form_urlencoded-1.2.3
+  (crate "form_urlencoded" "1.2.3" "0vph40jb1qvkvl52aigslr0hvbg1dhiwdwaxg48i5yxgkqcqk95g"))
 (define rust-futf-0.1.5
   (crate "futf" "0.1.5" "0hvqk2r7v4fnc34hvc3vkri89gn52d5m9ihygmwn75l1hhp0whnz"))
 (define rust-futures-channel-0.3.32
@@ -570,6 +576,8 @@
   (crate "log" "0.4.29" "15q8j9c8g5zpkcw0hnd6cf2z7fxqnvsjh3rw5mv5q10r83i34l2y"))
 (define rust-log-0.4.32
   (crate "log" "0.4.32" "0fmdg0cxig7i4fwf1sw7fmg4d1gdbfzniawcfpwydy1q7320fgwm"))
+(define rust-lru-slab-0.1.2
+  (crate "lru-slab" "0.1.2" "0m2139k466qj3bnpk66bwivgcx3z88qkxvlzk70vd65jq373jaqi"))
 (define rust-lzma-rust2-0.16.2
   (crate "lzma-rust2" "0.16.2" "1binbd4v550sgyp1larz3dy1c0rz5lj33m0afb7pkdvgisc1xfs7"))
 (define rust-lzma-rust2-0.22.0
@@ -808,12 +816,20 @@
   (crate "quick-xml" "0.39.2" "0z86jkw618p0d7q3zqp7pzh7cnf7wwlanzx8gyma3dffwzl233wm"))
 (define rust-quick-xml-0.39.4
   (crate "quick-xml" "0.39.4" "0plfhnna58ad2hlym3q02zrmmh7xdpikzs7hll4x6w7nwba8vk6d"))
+(define rust-quinn-0.11.11
+  (crate "quinn" "0.11.11" "1a60yxn03zr07ll7zianby2mrs18w4frgm1c6y4x9fxn6zj426hc"))
+(define rust-quinn-proto-0.11.19
+  (crate "quinn-proto" "0.11.19" "1gpg5d36v8wrm1hjrrz8jfcyflcnv8lva2sxl4wh8kzyap50qx8f"))
+(define rust-quinn-udp-0.5.16
+  (crate "quinn-udp" "0.5.16" "05phk0ragk1655pxkbfvjxxb5i5b1i4nbjjnvgsdqfc6y5yr0rmg"))
 (define rust-quote-1.0.45
   (crate "quote" "1.0.45" "095rb5rg7pbnwdp6v8w5jw93wndwyijgci1b5lw8j1h5cscn3wj1"))
 (define rust-r-efi-5.3.0
   (crate "r-efi" "5.3.0" "03sbfm3g7myvzyylff6qaxk4z6fy76yv860yy66jiswc2m6b7kb9"))
 (define rust-r-efi-6.0.0
   (crate "r-efi" "6.0.0" "1gyrl2k5fyzj9k7kchg2n296z5881lg7070msabid09asp3wkp7q"))
+(define rust-rand-0.10.4
+  (crate "rand" "0.10.4" "04cv998yj3apwm1hcizych49yl6bhbzc613g8s8aavkyqrvs4vwg"))
 (define rust-rand-0.7.3
   (crate "rand" "0.7.3" "00sdaimkbz491qgi6qxkv582yivl32m2jd401kzbn94vsiwicsva"))
 (define rust-rand-0.8.6
@@ -826,6 +842,8 @@
   (crate "rand_chacha" "0.3.1" "123x2adin558xbhvqb8w4f6syjsdkmqff8cxwhmjacpsl1ihmhg6"))
 (define rust-rand_chacha-0.9.0
   (crate "rand_chacha" "0.9.0" "1jr5ygix7r60pz0s1cv3ms1f6pd1i9pcdmnxzzhjc3zn3mgjn0nk"))
+(define rust-rand_core-0.10.1
+  (crate "rand_core" "0.10.1" "0s9wiacxrr100icl7i41308gcj85nlcclrc5jx1jd6p10dhigf33"))
 (define rust-rand_core-0.5.1
   (crate "rand_core" "0.5.1" "06bdvx08v3rkz451cm7z59xwwqn1rkfh6v9ay77b14f8dwlybgch"))
 (define rust-rand_core-0.6.4
@@ -834,6 +852,8 @@
   (crate "rand_core" "0.9.5" "0g6qc5r3f0hdmz9b11nripyp9qqrzb0xqk9piip8w8qlvqkcibvn"))
 (define rust-rand_hc-0.2.0
   (crate "rand_hc" "0.2.0" "0g31sqwpmsirdlwr0svnacr4dbqyz339im4ssl9738cjgfpjjcfa"))
+(define rust-rand_pcg-0.10.2
+  (crate "rand_pcg" "0.10.2" "0sp817pvwb3d2nxb1ww1y0f8x3kc4w198j2iqvs742hwgq9z986a"))
 (define rust-rand_pcg-0.2.1
   (crate "rand_pcg" "0.2.1" "0ab4h6s6x3py833jk61lwadq83qd1c8bih2hgi6yps9rnv0x1aqn"))
 (define rust-raw-window-handle-0.6.2
@@ -876,6 +896,8 @@
   (crate "rustc_version" "0.4.1" "14lvdsmr5si5qbqzrajgb6vfn69k0sfygrvfvr2mps26xwi3mjyg"))
 (define rust-rustix-1.1.4
   (crate "rustix" "1.1.4" "14511f9yjqh0ix07xjrjpllah3325774gfwi9zpq72sip5jlbzmn"))
+(define rust-rustix-1.1.6
+  (crate "rustix" "1.1.6" "1ajqv2zxmfms30hhvp5bdzpixn5xqnz7s871vpa56h99wm16grz5"))
 (define rust-rustls-0.23.46
   (crate "rustls" "0.23.46" "1pwg7i8drr70374amj96952cils9mpwyijd5rx1mqdp9q3c3pqa8"))
 (define rust-rustls-pki-types-1.14.1
@@ -926,8 +948,8 @@
   (crate "serde_derive_internals" "0.29.1" "04g7macx819vbnxhi52cx0nhxi56xlhrybgwybyy7fb9m4h6mlhq"))
 (define rust-serde_json-1.0.149
   (crate "serde_json" "1.0.149" "11jdx4vilzrjjd1dpgy67x5lgzr0laplz30dhv75lnf5ffa07z43"))
-(define rust-serde_json-1.0.150
-  (crate "serde_json" "1.0.150" "1ffgfhy9kndjnrz8lmy95pr758p2zk8dxv6yi99x0vkkni24w0g8"))
+(define rust-serde_json-1.0.157
+  (crate "serde_json" "1.0.157" "1k5rgrb1glikgq6gqn0lb9zgmj6v6gc1wp5px74xyn2bhpbhgg6y"))
 (define rust-serde_repr-0.1.20
   (crate "serde_repr" "0.1.20" "1755gss3f6lwvv23pk7fhnjdkjw7609rcgjlr8vjg6791blf6php"))
 (define rust-serde_spanned-0.6.9
@@ -1244,6 +1266,8 @@
   (crate "untrusted" "0.9.0" "1ha7ib98vkc538x0z60gfn0fc5whqdd85mb87dvisdcaifi6vjwf"))
 (define rust-url-2.5.8
   (crate "url" "2.5.8" "1v8f7nx3hpr1qh76if0a04sj08k86amsq4h8cvpw6wvk76jahrzz"))
+(define rust-url-2.5.9
+  (crate "url" "2.5.9" "06ivkcv3ljdrp34vlr8n2byyzk7m43q4r3g8ggqhwb5lgd0d437h"))
 (define rust-urlpattern-0.3.0
   (crate "urlpattern" "0.3.0" "0vds6wyawgap069q34wl0yf8w5qdmpi6r2ffxv10nid1787d7b3h"))
 (define rust-utf-8-0.7.6
@@ -1314,12 +1338,18 @@
   (crate "web-sys" "0.3.102" "0786aybrnwsgdmcynhc2k5ii291a02rq9zk054j35csyvxr0lhx6"))
 (define rust-web-sys-0.3.97
   (crate "web-sys" "0.3.97" "00knh8cizgb01bmh362f3f19b11f8zl1y3gj6h47pk95233vmb9f"))
+(define rust-web-time-1.1.0
+  (crate "web-time" "1.1.0" "1fx05yqx83dhx628wb70fyy10yjfq1jpl20qfqhdkymi13rq0ras"))
 (define rust-web_atoms-0.2.4
   (crate "web_atoms" "0.2.4" "0f65zxzg1g8xra01kg7im614s11nyhpkl3i5zls1ipqmz3pgdkyp"))
 (define rust-webkit2gtk-2.0.2
   (crate "webkit2gtk" "2.0.2" "14s7zkrdcqayjz443ia5ba0y86j6i3ghhr40mwpgnc1m058720m1"))
 (define rust-webkit2gtk-sys-2.0.2
   (crate "webkit2gtk-sys" "2.0.2" "19affdnf0x698fcjxfzxb59mdm635q59d5gnzw9gw3ggq9jmysli"))
+(define rust-webpki-roots-0.26.11
+  (crate "webpki-roots" "0.26.11" "1agpayg5zzf7m1a01q30jahlgmn5nwggbabdhq0in008pf5c66sj"))
+(define rust-webpki-roots-1.0.10
+  (crate "webpki-roots" "1.0.10" "1na80y0p8a3dk62brj7fx1kscjhf52vlxrxzbbbcg3x3r0h8w70w"))
 (define rust-webview2-com-0.38.2
   (crate "webview2-com" "0.38.2" "0sn9bdm9mvfq3j3bbmssigh3s4wyd8p88m2f8i5cacsvg8x28c3i"))
 (define rust-webview2-com-macros-0.8.1
@@ -2140,7 +2170,7 @@
         rust-anyhow-1.0.104
         rust-async-broadcast-0.7.2
         rust-async-channel-2.5.0
-        rust-async-executor-1.14.0
+        rust-async-executor-1.14.1
         rust-async-io-2.6.0
         rust-async-lock-3.4.2
         rust-async-process-2.5.0
@@ -2184,6 +2214,7 @@
         rust-cfg-expr-0.15.8
         rust-cfg-if-1.0.4
         rust-cfg_aliases-0.2.1
+        rust-chacha20-0.10.2
         rust-chrono-0.4.45
         rust-cipher-0.4.4
         rust-cipher-0.5.2
@@ -2192,7 +2223,7 @@
         rust-concurrent-queue-2.5.0
         rust-const-oid-0.10.2
         rust-constant_time_eq-0.6.1
-        rust-cookie-0.18.1
+        rust-cookie-0.18.3
         rust-core-foundation-0.9.4
         rust-core-foundation-0.10.1
         rust-core-foundation-sys-0.8.7
@@ -2263,7 +2294,7 @@
         rust-foreign-types-macros-0.2.3
         rust-foreign-types-shared-0.1.1
         rust-foreign-types-shared-0.3.1
-        rust-form_urlencoded-1.2.2
+        rust-form_urlencoded-1.2.3
         rust-futures-channel-0.3.32
         rust-futures-core-0.3.32
         rust-futures-executor-0.3.32
@@ -2363,6 +2394,7 @@
         rust-litemap-0.8.2
         rust-lock_api-0.4.14
         rust-log-0.4.32
+        rust-lru-slab-0.1.2
         rust-lzma-rust2-0.22.0
         rust-mac-notification-sys-0.6.15
         rust-markup5ever-0.38.0
@@ -2450,15 +2482,21 @@
         rust-proc-macro-error-attr-1.0.4
         rust-proc-macro2-1.0.106
         rust-quick-xml-0.39.4
+        rust-quinn-0.11.11
+        rust-quinn-proto-0.11.19
+        rust-quinn-udp-0.5.16
         rust-quote-1.0.45
         rust-r-efi-5.3.0
         rust-r-efi-6.0.0
         rust-rand-0.8.6
         rust-rand-0.9.5
+        rust-rand-0.10.4
         rust-rand_chacha-0.3.1
         rust-rand_chacha-0.9.0
         rust-rand_core-0.6.4
         rust-rand_core-0.9.5
+        rust-rand_core-0.10.1
+        rust-rand_pcg-0.10.2
         rust-raw-window-handle-0.6.2
         rust-redox_syscall-0.5.18
         rust-redox_users-0.4.6
@@ -2474,7 +2512,7 @@
         rust-ring-0.17.14
         rust-rustc-hash-2.1.2
         rust-rustc_version-0.4.1
-        rust-rustix-1.1.4
+        rust-rustix-1.1.6
         rust-rustls-0.23.46
         rust-rustls-pki-types-1.14.1
         rust-rustls-webpki-0.103.16
@@ -2498,7 +2536,7 @@
         rust-serde_core-1.0.228
         rust-serde_derive-1.0.228
         rust-serde_derive_internals-0.29.1
-        rust-serde_json-1.0.150
+        rust-serde_json-1.0.157
         rust-serde_repr-0.1.20
         rust-serde_spanned-0.6.9
         rust-serde_spanned-1.1.1
@@ -2619,7 +2657,7 @@
         rust-unicode-segmentation-1.13.3
         rust-unicode-xid-0.2.6
         rust-untrusted-0.9.0
-        rust-url-2.5.8
+        rust-url-2.5.9
         rust-urlpattern-0.3.0
         rust-utf-8-0.7.6
         rust-utf8_iter-1.0.4
@@ -2646,9 +2684,12 @@
         rust-wasm-streams-0.5.0
         rust-wasmparser-0.244.0
         rust-web-sys-0.3.102
+        rust-web-time-1.1.0
         rust-web_atoms-0.2.4
         rust-webkit2gtk-2.0.2
         rust-webkit2gtk-sys-2.0.2
+        rust-webpki-roots-0.26.11
+        rust-webpki-roots-1.0.10
         rust-webview2-com-0.38.2
         rust-webview2-com-macros-0.8.1
         rust-webview2-com-sys-0.38.2
