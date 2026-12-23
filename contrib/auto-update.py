@@ -134,6 +134,32 @@ def replace_groups(text, match, values):
     return text
 
 
+# A commit that names a fetch of its own: `(define %foo-commit "C")',
+# `(commit "C")', `(let ((commit "C"))'.
+OWN_PIN = re.compile(r'\((?:define\s+(?P<name>[^\s()]+)|commit|let\s*\(\(commit)'
+                     r'\s+"$')
+
+
+def move_commit_copies(text, start, end, old, new):
+    """Replace OLD by NEW in TEXT: everywhere between START and END (the pin
+    just rewritten), and elsewhere where it is a copy of that pin, not a pin
+    of its own.  Such a pin (another fetch of the same repository, which
+    happened to be at the same commit) has its own hash, so it stays at OLD.
+    Return the new text and the names of the pins left alone."""
+    kept = []
+
+    def copy(found):
+        if start <= found.start() < end:
+            return new
+        own = OWN_PIN.search(text, max(0, found.start() - 80), found.start())
+        if own:
+            kept.append(own.group("name") or "a (commit ...) further on")
+            return old
+        return new
+
+    return re.sub(re.escape(old), copy, text), kept
+
+
 def unique_match(pattern, path, what):
     found = list(re.compile(pattern, re.S).finditer(read(path)))
     if len(found) != 1:
@@ -467,17 +493,22 @@ def apply(group, package, name, tgt):
         values["commit"] = tgt["commit"]
     if "version" in groups and tgt["version"]:
         values["version"] = tgt["version"]
-    text = replace_groups(read(file), match, values)
+    old_text = read(file)
+    text = replace_groups(old_text, match, values)
+    notes, readme = [], []
     # The commit also appears where a build can't read it from .git, and
     # the tag in comments.
     if tgt["old_commit"]:
-        text = text.replace(tgt["old_commit"], tgt["commit"])
+        text, kept = move_commit_copies(
+            text, match.start(), match.end() + len(text) - len(old_text),
+            tgt["old_commit"], tgt["commit"])
+        notes += [f"left {pin} at {tgt['old_commit'][:10]} (a pin of its "
+                  "own)" for pin in kept]
     if tgt["old_version"] and tgt["version"]:
         text = text.replace(f";tag v{tgt['old_version']}",
                             f";tag v{tgt['version']}")
     write(file, text)
 
-    notes, readme = [], []
     if "version" in values:
         readme.append((name, tgt["old_version"], tgt["version"]))
 
