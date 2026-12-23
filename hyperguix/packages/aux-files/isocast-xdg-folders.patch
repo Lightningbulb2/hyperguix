@@ -21,7 +21,7 @@ index b2657cb..b6a3084 100644
          .join(format!("{executable}.json"))
  }
 diff --git a/crates/isocast-diagnostics/src/lib.rs b/crates/isocast-diagnostics/src/lib.rs
-index c79c242..27cf755 100644
+index ce0552d..553f187 100644
 --- a/crates/isocast-diagnostics/src/lib.rs
 +++ b/crates/isocast-diagnostics/src/lib.rs
 @@ -78,7 +78,9 @@ pub fn logs_folder() -> PathBuf {
@@ -36,10 +36,10 @@ index c79c242..27cf755 100644
      } else {
          home.join(".isocast/logs")
 diff --git a/crates/isocast-protocol/src/api.rs b/crates/isocast-protocol/src/api.rs
-index fec09be..ff0c0c1 100644
+index a4f851f..2a57e71 100644
 --- a/crates/isocast-protocol/src/api.rs
 +++ b/crates/isocast-protocol/src/api.rs
-@@ -1953,7 +1953,7 @@ fn linux_socket_path(
+@@ -2210,7 +2210,7 @@ fn linux_socket_path(
  /// its files beside it.
  pub fn daemon_file(extension: &str) -> PathBuf {
      if cfg!(target_os = "linux") && std::env::var_os("ISOCAST_SOCKET").is_none() {
@@ -48,7 +48,7 @@ index fec09be..ff0c0c1 100644
      }
      socket_path().with_extension(extension)
  }
-@@ -1984,7 +1984,7 @@ pub fn setup_path() -> PathBuf {
+@@ -2241,7 +2241,7 @@ pub fn setup_path() -> PathBuf {
              .unwrap_or_else(|| "isocastd".into());
          return socket.with_file_name(format!("{stem}.setup.toml"));
      }
@@ -57,7 +57,7 @@ index fec09be..ff0c0c1 100644
  }
  
  /// Where the daemon keeps installed plugins: `$ISOCAST_PLUGINS`; else, for
-@@ -2064,6 +2064,37 @@ fn linux_support_folder(
+@@ -2321,6 +2321,37 @@ fn linux_support_folder(
          .join("isocast")
  }
  
@@ -95,16 +95,16 @@ index fec09be..ff0c0c1 100644
  /// A per-user Windows folder: its environment variable when set (so
  /// isolated engines and tests can point it elsewhere), else the known
  /// folder, else `home`/`fallback`. Only meaningful on Windows.
-diff --git a/crates/isocast-ui/src/prefs.rs b/crates/isocast-ui/src/prefs.rs
-index 2acac3c..ef5c1d0 100644
---- a/crates/isocast-ui/src/prefs.rs
-+++ b/crates/isocast-ui/src/prefs.rs
-@@ -19,7 +19,7 @@ pub fn path() -> PathBuf {
-     // Beside the engine's own files: ~/Library/Application Support/Isocast
-     // on macOS, %LOCALAPPDATA%\Isocast on Windows (which has no HOME, so a
-     // HOME-based path was relative to the install folder), ~/.isocast else.
--    isocast_protocol::api::support_folder().join("isocast-ui.json")
-+    isocast_protocol::api::config_folder().join("isocast-ui.json")
+diff --git a/crates/isocast-rune/src/desktop/layout.rs b/crates/isocast-rune/src/desktop/layout.rs
+index 3a21947..958f841 100644
+--- a/crates/isocast-rune/src/desktop/layout.rs
++++ b/crates/isocast-rune/src/desktop/layout.rs
+@@ -64,7 +64,7 @@ impl Default for Layout {
+ pub(crate) fn path() -> PathBuf {
+     std::env::var_os("ISOCAST_UI_PREFS")
+         .map(PathBuf::from)
+-        .unwrap_or_else(|| isocast_protocol::api::support_folder().join("isocast-ui.json"))
++        .unwrap_or_else(|| isocast_protocol::api::config_folder().join("isocast-ui.json"))
  }
  
- /// Put the saved layout on the window (anything missing keeps its default).
+ pub(crate) fn read_prefs(path: &Path) -> std::io::Result<Value> {

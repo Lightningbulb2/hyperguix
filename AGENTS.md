@@ -91,6 +91,10 @@ Support modules:
   lockfiles take from git, as `cargo vendor` would, so cargo builds offline.
   It drops `[dev-dependencies]` and the feature entries that name them, and
   `contrib/cargo-lock-to-guix.py` also vendors `[[patch.unused]]` git crates.
+  `#:in-checkouts? #t` keeps each vendored crate inside a copy of its whole
+  checkout (the vendor entry is a symlink), for crates that read files of a
+  sibling folder by a relative path (Isocast's Rune: fonts, shaders); it is
+  opt-in so that the other packages' derivations stay as they are.
   It also holds the phases every Rust package splices in:
   `fast-cargo-release-phases` (cargo's release defaults, mold) and
   `cargo-progress-phases`, which puts a `cargo` wrapper on PATH so the

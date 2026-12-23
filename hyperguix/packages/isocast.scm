@@ -1,15 +1,11 @@
 ;;; hyperguix --- Isocast, a screen recorder that records every
 ;;; source as its own file
 ;;;
-;;; A Rust workspace: the engine (isocastd), its media helper, the CLI, the
-;;; Slint app (isocast-ui) and the WebKitGTK helper for browser sources, the
-;;; same five programs as upstream's Arch PKGBUILD.  Its crates.io
-;;; dependencies come from isocast-crates.scm.
-;;;
-;;; Slint draws with Skia through rust-skia (skia-bindings), which normally
-;;; downloads a prebuilt Skia.  Here it builds rust-skia's own Skia fork
-;;; (the tag skia-bindings names in its Cargo.toml) offline, against Guix's
-;;; libraries (SKIA_USE_SYSTEM_LIBRARIES), with Guix's gn and ninja.
+;;; A Rust workspace: the engine (isocastd) and its VST2 plug-in host, its
+;;; media helper, the CLI, the app (isocast-rune, drawn with Anomaly's Rune
+;;; toolkit on wgpu, installed as isocast-ui) and the WebKitGTK helper for
+;;; browser sources, the same programs as upstream's Arch PKGBUILD.  Its
+;;; crates.io and git dependencies come from isocast-crates.scm.
 ;;;
 ;;; At run time OpenH264 (libopenh264.so.8, the app's software decoder),
 ;;; PipeWire (upstream's pipewire-sys resolves it with dlopen()) and the
@@ -25,7 +21,6 @@
   #:use-module (gnu packages)
   #:use-module (gnu packages admin)
   #:use-module (gnu packages audio)
-  #:use-module (gnu packages build-tools)
   #:use-module (gnu packages cmake)
   #:use-module (gnu packages compression)
   #:use-module (gnu packages elf)
@@ -54,41 +49,17 @@
   #:use-module (hyperguix packages cargo-git)
   #:use-module (hyperguix packages isocast-crates))
 
-;; skia-bindings 0.153.3: [package.metadata] skia = "m153-0.101.2".
-(define %isocast-skia
-  (origin
-    (method git-fetch)
-    (uri (git-reference
-          (url "https://github.com/rust-skia/skia")
-          (commit "61e7ca4e99062cdd0ab69445d5963fb3365778f6")))
-    (file-name "rust-skia-m153-0.101.2-checkout")
-    (sha256
-     (base32 "0spgffglblrv1q41b4bq8j8gl92dn4scymd7pi5wj00k1ays9864"))))
-
-;; Skia's DEPS: third_party/externals/vulkanmemoryallocator.  Guix's
-;; vulkan-memory-allocator (3.3.0) lacks members Skia uses (minAlignment).
-;; Header-only.
-(define %isocast-skia-vma
-  (origin
-    (method git-fetch)
-    (uri (git-reference
-          (url "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator")
-          (commit "eb744ea7a2b17040121b4bbb4d6f9e8a77e3cae7")))
-    (file-name "skia-vulkanmemoryallocator-eb744ea-checkout")
-    (sha256
-     (base32 "1wyh7wym8dyr42wpxsxj04kh150hjmbm2afw2ydbj6xvi5r4j5ic"))))
-
 ;; Libraries dlopen()ed at run time; added to RUNPATH.
 (define %isocast-runtime-libraries
   (list libx11 libxcb libxcursor libxi libxrandr libxkbcommon mesa
         openh264 pipewire vulkan-loader wayland))
 
 (define-public isocast
-  (let ((commit "60d13ab971f6d2580c1b4883563867b1f676170e")
+  (let ((commit "bdb6d64d0d510e5e4424b1f7a9e37ea217b0b0c9")
         (revision "0")
-        (base-version "0.0.12")
+        (base-version "0.0.16")
         (binaries '("isocast" "isocastd" "isocast-ui" "isocast-browser"
-                    "isocast-media")))
+                    "isocast-media" "isocast-vst2")))
     (package
       (name "isocast")
       (version (git-version base-version revision commit))
@@ -100,7 +71,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0q54p6rl22qrw8lsd70vdk5lj8dj5kmq20pa5i12i7nw95789rss"))
+          (base32 "0h2y965nh8wl9jpqi7aw3f8mfiiw1znirycgb6xaqp1j4psaw3lz"))
          (patches
           (list
            ;; Settings in $XDG_CONFIG_HOME, logs in $XDG_STATE_HOME.
@@ -117,57 +88,45 @@
         #:cargo-build-flags
         ''("--release"
            "--package" "isocast-media" "--package" "isocast-cli"
-           "--package" "isocast-daemon" "--package" "isocast-ui"
+           "--package" "isocast-daemon" "--package" "isocast-rune"
            "--package" "isocast-browser")
         #:modules '((guix build cargo-build-system)
                     (guix build utils)
                     (ice-9 match))
         #:phases
         #~(modify-phases %standard-phases
-            #$@(vendor-git-crates-phases isocast-git-crates)
+            #$@(vendor-git-crates-phases isocast-git-crates
+                                         #:in-checkouts? #t)
             #$@(fast-cargo-release-phases)
             #$@(cargo-progress-phases)
+            (add-after 'vendor-git-crates-in-checkouts 'rune-for-rust-1.98
+              ;; Rune pins Rust 1.99, Guix has 1.98: Option::map_or_default
+              ;; is the one newer call it makes.
+              (lambda _
+                (let ((file (string-append "guix-vendor/rune-0.0.1-git/src/"
+                                           "runtime/scroll/drag_edge.rs")))
+                  (substitute* file
+                    (("\\.map_or_default\\(\\|\\(px, py\\)\\| self\\.drag_edges_at\\(px, py\\)\\);")
+                     ".map(|(px, py)| self.drag_edges_at(px, py)).unwrap_or_default();"))
+                  (when (string-contains (call-with-input-file file
+                                           (@ (ice-9 textual-ports)
+                                              get-string-all))
+                                         "map_or_default")
+                    (error "rune-for-rust-1.98: the pattern no longer matches")))))
             (add-after 'unpack 'use-system-opus
               (lambda _
                 ;; The bundled libopus is built with cmake; link Guix's.
                 (substitute* '("crates/isocast-daemon/Cargo.toml"
-                               "crates/isocast-engine/Cargo.toml"
-                               "crates/isocast-ui/Cargo.toml")
+                               "crates/isocast-engine/Cargo.toml")
                   (("(opus2 = \\{ version = \"=0.4.0\"), features = \\[\"bundled\"\\]"
                     _ head)
                    head))))
-            (add-before 'build 'configure-skia
+            (add-before 'build 'find-libclang
+              ;; For bindgen (pipewire-sys and others).
               (lambda* (#:key inputs #:allow-other-keys)
-                (let ((skia (string-append (getcwd) "/../rust-skia")))
-                  (copy-recursively #$%isocast-skia skia)
-                  (for-each make-file-writable (find-files skia))
-                  ;; As in Guix's skia: the zlib target is built even
-                  ;; when the system zlib is used, and fails.
-                  (substitute* (string-append skia "/BUILD.gn")
-                    (("deps = \\[ \"//third_party/zlib\" ]")
-                     "deps = []"))
-                  (setenv "SKIA_SOURCE_DIR" skia)
-                  (setenv "SKIA_USE_SYSTEM_LIBRARIES" "1")
-                  (setenv "SKIA_GN_COMMAND" (which "gn"))
-                  (setenv "SKIA_NINJA_COMMAND" (which "ninja"))
-                  ;; skia-bindings passes clang options (--target).
-                  (setenv "CLANGCC" (which "clang"))
-                  (setenv "CLANGCXX" (which "clang++"))
-                  (setenv "LIBCLANG_PATH"
-                          (dirname (search-input-file inputs
-                                                      "lib/libclang.so")))
-                  (setenv "SKIA_GN_ARGS"
-                          (string-append
-                           "skia_use_wuffs=false "
-                           "skia_vulkan_memory_allocator_dir=\""
-                           #$%isocast-skia-vma
-                           "\" "
-                           (format #f "extra_cflags+=[\"-I~a\",\"-I~a\",~
-\"-Wno-psabi\"]"
-                                   (search-input-directory inputs
-                                                           "include/harfbuzz")
-                                   (search-input-directory
-                                    inputs "include/freetype2")))))))
+                (setenv "LIBCLANG_PATH"
+                        (dirname (search-input-file inputs
+                                                    "lib/libclang.so")))))
             (add-before 'build 'set-build-info
               (lambda _
                 ;; Upstream's build scripts read these from .git, which a
@@ -180,12 +139,16 @@
                        (share (string-append #$output "/share"))
                        (doc (string-append share "/doc/isocast-"
                                            #$(package-version this-package))))
-                  ;; As packaging/arch/PKGBUILD does.
+                  ;; As packaging/arch/PKGBUILD does: the app is
+                  ;; isocast-rune (scripts/native-app-target.sh), which the
+                  ;; launchers and the .desktop file call isocast-ui.
                   (for-each (lambda (program)
                               (install-file
                                (string-append "target/release/" program)
                                bin))
-                            '#$binaries)
+                            (delete "isocast-ui" '#$binaries))
+                  (copy-file "target/release/isocast-rune"
+                             (string-append bin "/isocast-ui"))
                   (install-file "packaging/linux/dev.isocast.Isocast.desktop"
                                 (string-append share "/applications"))
                   (copy-recursively "packaging/linux/icons/hicolor"
@@ -218,7 +181,8 @@
                    '#$binaries)))))))
       (native-inputs
        ;; cmake: libxaac-sys builds its bundled libxaac (not in Guix).
-       (list clang cmake-minimal gn ninja patchelf pkg-config python))
+       ;; python: the vendor-git-crates phase.
+       (list clang cmake-minimal patchelf pkg-config python))
       (inputs
        (append
         (list alsa-lib

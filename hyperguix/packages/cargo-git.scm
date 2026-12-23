@@ -89,36 +89,89 @@ CHECKOUT (an origin) under SUBDIR."
 (define %vendor-git-crates-script
   (local-file "aux-files/vendor-git-crates.py"))
 
-(define (vendor-git-crates-phases crates)
+(define* (vendor-git-crates-phases crates #:key in-checkouts?)
   "Return modify-phases clauses vendoring CRATES (built with `git-crate').
-Needs python (3.11 or later) among the native inputs."
+Needs python (3.11 or later) among the native inputs.
+
+With IN-CHECKOUTS?, each vendored crate is then moved back into a copy of
+its whole checkout, and its vendor entry becomes a symlink to it: for crates
+that use files outside their own folder (a font or a shader of a sibling
+crate, by a relative path), which cargo finds when it builds from the
+checkout, as it does for a git dependency."
   (if (null? crates)
       '()
-      (list
-       #~(add-before 'configure 'save-cargo-lock
-           (lambda _
-             (copy-file "Cargo.lock" ".guix-Cargo.lock")))
-       #~(add-after 'patch-cargo-checksums 'vendor-git-crates
-           (lambda _
-             (rename-file ".guix-Cargo.lock" "Cargo.lock")
-             (call-with-output-file ".guix-git-crates.tsv"
-               (lambda (port)
-                 (for-each
-                  (lambda (entry)
-                    (format port "~{~a~^\t~}~%" entry))
-                  (list #$@(map (lambda (c)
-                                  (apply (lambda (name version source
-                                                  checkout subdir)
-                                           #~(list #$name #$version #$source
-                                                   #$checkout #$subdir))
-                                         c))
-                                crates)))))
-             (invoke "python3" #$%vendor-git-crates-script
-                     ".guix-git-crates.tsv" "guix-vendor"
-                     (if (file-exists? ".cargo/config")
-                         ".cargo/config"
-                         ".cargo/config.toml")
-                     "Cargo.lock"))))))
+      (append
+       (vendor-git-crates-clauses crates)
+       (if in-checkouts?
+           (list (vendor-git-crates-in-checkouts-clause crates))
+           '()))))
+
+(define (vendor-git-crates-in-checkouts-clause crates)
+  #~(add-after 'vendor-git-crates 'vendor-git-crates-in-checkouts
+      (lambda _
+        (define (writable dir)
+          (for-each (lambda (file)
+                      (unless (symbolic-link? file)
+                        (make-file-writable file)))
+                    (find-files dir (const #t) #:directories? #t)))
+        (for-each
+         (lambda (entry)
+           (apply
+            (lambda (name version checkout subdir)
+              (let* ((crate (string-append "guix-vendor/" name "-" version
+                                           "-git"))
+                     (copy (string-append ".checkouts/" (basename checkout)))
+                     (place (string-append copy "/" subdir)))
+                ;; Crates that clashed with another source's are vendored
+                ;; elsewhere (see vendor-git-crates.py) and left alone.
+                (when (and (file-exists? crate) (not (symbolic-link? crate)))
+                  ;; Cargo skips dot folders in a directory source.
+                  (unless (file-exists? (string-append "guix-vendor/" copy))
+                    (mkdir-p "guix-vendor/.checkouts")
+                    (copy-recursively checkout
+                                      (string-append "guix-vendor/" copy))
+                    (writable (string-append "guix-vendor/" copy)))
+                  ;; The vendored copy (normalized Cargo.toml, checksum
+                  ;; file) replaces the crate's folder in the checkout.
+                  (delete-file-recursively
+                   (string-append "guix-vendor/" place))
+                  (rename-file crate (string-append "guix-vendor/" place))
+                  (symlink place crate))))
+            entry))
+         (list #$@(map (lambda (c)
+                         (apply (lambda (name version source checkout subdir)
+                                  #~(list #$name #$version #$checkout
+                                          #$subdir))
+                                c))
+                       crates))))))
+
+(define (vendor-git-crates-clauses crates)
+  "The clauses that vendor CRATES (see vendor-git-crates-phases)."
+  (list
+   #~(add-before 'configure 'save-cargo-lock
+       (lambda _
+         (copy-file "Cargo.lock" ".guix-Cargo.lock")))
+   #~(add-after 'patch-cargo-checksums 'vendor-git-crates
+       (lambda _
+         (rename-file ".guix-Cargo.lock" "Cargo.lock")
+         (call-with-output-file ".guix-git-crates.tsv"
+           (lambda (port)
+             (for-each
+              (lambda (entry)
+                (format port "~{~a~^\t~}~%" entry))
+              (list #$@(map (lambda (c)
+                              (apply (lambda (name version source
+                                              checkout subdir)
+                                       #~(list #$name #$version #$source
+                                               #$checkout #$subdir))
+                                     c))
+                            crates)))))
+         (invoke "python3" #$%vendor-git-crates-script
+                 ".guix-git-crates.tsv" "guix-vendor"
+                 (if (file-exists? ".cargo/config")
+                     ".cargo/config"
+                     ".cargo/config.toml")
+                 "Cargo.lock")))))
 
 ;; mold behind Guix's ld-wrapper, which adds the -rpath flags that let
 ;; binaries (cargo's build scripts too) find their libraries; mold called
