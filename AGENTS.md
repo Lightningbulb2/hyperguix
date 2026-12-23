@@ -70,6 +70,12 @@ config is the only description of the machine.
 - `hyperguix/packages/*.scm`: package modules (see the README table).
 - `hyperguix/packages/aux-files/`: patches, launcher scripts and other
   files the packages install.
+- `gnu/bootloader/hyperguix.scm`: re-exports the channel's bootloaders
+  (`grub-efi-usb-keyboard`). `guix system delete-generations`,
+  `switch-generation` and `roll-back` look a system's bootloader up by name
+  only in the `(gnu bootloader ...)` modules of the pulled channels; without
+  it they stop before rewriting the boot menu. Re-export a new bootloader
+  there too.
 - `contrib/`: generators for the dependency modules, and the updater.
 - `.github/workflows/`: automated updates and checks.
 
@@ -94,7 +100,9 @@ Support modules:
   `#:in-checkouts? #t` keeps each vendored crate inside a copy of its whole
   checkout (the vendor entry is a symlink), for crates that read files of a
   sibling folder by a relative path (Isocast's Rune: fonts, shaders); it is
-  opt-in so that the other packages' derivations stay as they are.
+  opt-in so that the other packages' derivations stay as they are
+  (`craft-app` takes it as `#:git-crates-in-checkouts?`: wordcraft's
+  harfbuzz-subset-sys). Crates at a checkout's root are left out of it.
   It also holds the phases every Rust package splices in:
   `fast-cargo-release-phases` (cargo's release defaults, mold) and
   `cargo-progress-phases`, which puts a `cargo` wrapper on PATH so the
