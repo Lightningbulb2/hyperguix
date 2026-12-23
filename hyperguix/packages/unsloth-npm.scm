@@ -969,8 +969,8 @@
                      "0g5c35bbdbvi87aq0gjh6sd9qwjmbvpwiankw5g6plkfwz8jp4d2")
         (npm-tarball "make-event-props/-/make-event-props-2.0.0.tgz"
                      "0fqp1wdjqdm0b5z4vclqxcc5bji1rwwsl8r23cv4vjlbh4g0bnmx")
-        (npm-tarball "mammoth/-/mammoth-1.12.0.tgz"
-                     "0g333s57k3n331pgn597lln305h60v1lymb7iyjbc8l4kzn9f32w")
+        (npm-tarball "mammoth/-/mammoth-1.12.3.tgz"
+                     "177s5k6ssqxh81jmkn30zax2315bg4ks9bfzf2dqcb7x49jg9fr7")
         (npm-tarball "markdown-table/-/markdown-table-3.0.4.tgz"
                      "0n6f3gasd4j6wy6lmp74lad0h6wrxmhjaz1hp8n8ggmh273vgs0l")
         (npm-tarball "marked/-/marked-16.4.2.tgz"
@@ -1259,8 +1259,8 @@
                      "13wmb23w5srjpn9xx1c85yk5jbc5z9ypg0iz33h6nv5jdnmapnzy")
         (npm-tarball "shiki/-/shiki-3.23.0.tgz"
                      "0vk5z074q5dnwbgd15q6jh43zx5wrqnnqb8siy17f5w36sn682rf")
-        (npm-tarball "sonner/-/sonner-2.0.7.tgz"
-                     "13yflz7rhk8l9y8sl0icr5fg9363k8p286xsvkl3h3c9bp9ms3zb")
+        (npm-tarball "sonner/-/sonner-2.0.8.tgz"
+                     "0y82j2s4jppbqqfjpmdk2wx0rqf3n6cc8hr3mjwy8dmn8m27j4i9")
         (npm-tarball "source-map-js/-/source-map-js-1.3.0.tgz"
                      "13g0xqd41d66rshgp40jp5nn8r7jvcc95yj146275w1xwf72rd4k")
         (npm-tarball "space-separated-tokens/-/space-separated-tokens-2.0.2.tgz"

@@ -57,7 +57,7 @@
 (define-public unsloth
   (package
     (name "unsloth")
-    (version "0.1.940-beta")
+    (version "0.1.941-beta")
     (source
      (origin
        (method git-fetch)
@@ -66,7 +66,7 @@
              (commit (string-append "v" version))))
        (file-name (git-file-name name version))
        (sha256
-        (base32 "1csfx3vhdbc0qgf9q38zfz0r7zpa17l0ymjxjh2gppn983hc891f"))))
+        (base32 "03bmjigk4kxsqvbj6vifz4lybjf54qrgl1a5ra4j5y03pdi7ljgq"))))
     (build-system cargo-build-system)
     (arguments
      (list
