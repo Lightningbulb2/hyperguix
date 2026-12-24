@@ -65,6 +65,11 @@
                             "@ant/claude-native/claude-native-binding.node")
             ,(string-append lib "resources/app.asar.unpacked/node_modules/"
                             "node-pty/prebuilds/linux-x64/pty.node")))
+      #:modules '((nonguix build chromium-binary-build-system)
+                  (guix build utils)
+                  (nonguix build utils)
+                  (ice-9 rdelim)
+                  (ice-9 regex))
       #:phases
       #~(modify-phases %standard-phases
           (add-after 'binary-unpack 'setup-cwd
@@ -104,7 +109,40 @@
                 ;; inherited from another Chromium/Electron program.
                 `("CHROME_DESKTOP" = ("com.anthropic.Claude.desktop"))
                 ;; Set in e.g. VS Code's terminals; would start plain Node.js.
-                `("ELECTRON_RUN_AS_NODE" = (""))))))))
+                `("ELECTRON_RUN_AS_NODE" = ("")))))
+          (add-after 'wrap-more 'keep-library-path-private
+            ;; The build system's wrapper exports LD_LIBRARY_PATH, which every
+            ;; program started from a Claude Code session inherits and which
+            ;; beats those programs' own RUNPATH: Blender got a FreeType
+            ;; without Brotli, could not read its WOFF2 fonts and crashed.
+            ;; Give the executable the same directories as RUNPATH instead.
+            (lambda* (#:key inputs #:allow-other-keys)
+              (let ((wrapper (string-append #$output "/bin/claude-desktop"))
+                    (exe (string-append #$output "/lib/claude-desktop/"
+                                        "claude-desktop"))
+                    (exported "^export LD_LIBRARY_PATH="))
+                (define (exports-library-path?)
+                  (call-with-input-file wrapper
+                    (lambda (port)
+                      (let loop ((line (read-line port)))
+                        (cond ((eof-object? line) #f)
+                              ((string-match exported line) #t)
+                              (else (loop (read-line port))))))))
+                ;; A `substitute*' that matches nothing is not an error.
+                (unless (exports-library-path?)
+                  (error "the wrapper no longer sets LD_LIBRARY_PATH" wrapper))
+                (substitute* wrapper
+                  (((string-append exported ".*")) ""))
+                (when (exports-library-path?)
+                  (error "the wrapper still sets LD_LIBRARY_PATH" wrapper))
+                (invoke "patchelf" "--add-rpath"
+                        (string-join
+                         (cons (string-append (assoc-ref inputs "nss")
+                                              "/lib/nss")
+                               (search-path-as-list '("lib")
+                                                    (map cdr inputs)))
+                         ":")
+                        exe)))))))
     (inputs
      ;; Beyond the Electron libraries chromium-binary-build-system adds:
      ;; libraries of the bundled native modules and virtiofsd, plus the
