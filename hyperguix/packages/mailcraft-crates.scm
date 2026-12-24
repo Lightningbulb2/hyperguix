@@ -188,7 +188,7 @@
      ("dunce" "1.0.5" "04y8wwv3vvcqaqmqzssi6k0ii9gs6fpz96j5w9nky2ccsl23axwj")
      ("eax" "0.5.0" "0a5cpzk577f1lw3wkk20iqvavnbdr5yzjrcglvbvk0ivj2yzlm4r")
      ("ecdsa" "0.16.9" "1jhb0bcbkaz4001sdmfyv8ajrv8a1cg7z7aa5myrd4jjbhmz69zf")
-     ("ecdsa" "0.17.0" "1q3alixk3kpqlk610ima509gk6lmpbgxha4p6a2p0xjcq97ils60")
+     ("ecdsa" "0.17.1" "0lrdhcf4cnf7bjhqvs3pq75gahbnc4mkdxqlqqfbxf5nbs23a5mk")
      ("ecolor" "0.37.0" "1qp644z94a6r0zhnhd1kw5f064qnf5flx0y46bmn6fi6skqbxg1i")
      ("ed25519" "2.2.3" "0lydzdf26zbn82g7xfczcac9d7mzm3qgx934ijjrd5hjpjx32m8i")
      ("ed25519-dalek" "2.2.0" "1agcwij1z687hg26ngzwhnmpz29b2w56m8z1ap3pvrnfh709drvh")
@@ -228,7 +228,7 @@
      ("flagset" "0.4.7" "1zplx30g76kl5la3ayl9ns5p3diqd9zphbcggqcm4nm7411q5b5p")
      ("flate2" "1.1.11" "1i44w2j9sw5lqvkrw0d0d3dnn84zrz3nzlsyyrq6wr3b68l4jvb2")
      ("float-cmp" "0.9.0" "1i799ksbq7fj9rm9m82g1yqgm6xi3jnrmylddmqknmksajylpplq")
-     ("fmv-macos-events" "0.1.0" "0mgy4cp53vw351s35f3iyllkl3vxnibzwbdlr1fj0zyydpv2qr4h")
+     ("fmv-macos-events" "0.2.0" "1cjkqpgckiqqgw4h9qfjcz1qvwxkhg343yvm2khzfy0dxgjyz1l3")
      ("fnv" "1.0.7" "1hc2mcqha06aibcaza94vbi81j6pr9a1bbxrxjfhc91zin8yr7iz")
      ("foldhash" "0.1.5" "1wisr1xlc2bj7hk4rgkcjkz3j2x4dhd1h9lwk7mj8p71qpdgbi6r")
      ("foldhash" "0.2.0" "1nvgylb099s11xpfm1kn2wcsql080nqmnhj1l25bp3r2b35j9kkp")
@@ -358,8 +358,6 @@
      ("moxcms" "0.8.1" "0jz4fd5f7pdn1rngqc96lxriqjkym1lswdhdbjr037s8p9ac31dv")
      ("muda" "0.22.0" "1ap0lybkf8f5qpk2blzxgps9g2zapgrvvvsn9jj2141qwmdnfxd7")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
-     ("naga" "30.0.1" "0c71da763r85ngb1nxpddc27d1f1srliyn1sfb16llc9ikxx45m6")
-     ("naga-types" "30.0.1" "0jcdfqnw4ds5jp69kwydl6plp131h13g9kym7j3n4kvgibszn2jr")
      ("ndk" "0.9.0" "1m32zpmi5w1pf3j47k6k5fw395dc7aj8d0mdpsv53lqkprxjxx63")
      ("ndk-context" "0.1.1" "12sai3dqsblsvfd1l1zab0z6xsnlha3xsfl7kagdnmj3an3jvc17")
      ("ndk-sys" "0.6.0+11769913" "0wx8r6pji20if4xs04g73gxl98nmjrfc73z0v6w1ypv6a4qdlv7f")
@@ -529,7 +527,7 @@
      ("rustc_version" "0.4.1" "14lvdsmr5si5qbqzrajgb6vfn69k0sfygrvfvr2mps26xwi3mjyg")
      ("rusticata-macros" "4.1.0" "0ch67lljmgl5pfrlb90bl5kkp2x6yby1qaxnpnd0p5g9xjkc9w7s")
      ("rustix" "0.38.44" "0m61v0h15lf5rrnbjhcb9306bgqrhskrqv7i1n0939dsw8dbrdgx")
-     ("rustix" "1.1.5" "17b2srw7rcqmrs1shj89g8i3r1447lihv7qrbxvp11j1psxgl7l9")
+     ("rustix" "1.1.6" "1ajqv2zxmfms30hhvp5bdzpixn5xqnz7s871vpa56h99wm16grz5")
      ("rustls" "0.23.46" "1pwg7i8drr70374amj96952cils9mpwyijd5rx1mqdp9q3c3pqa8")
      ("rustls-native-certs" "0.8.5" "1i5f916arhb4gc5qipmn6d8p81q87fv549xda969i7s6qxfky1sa")
      ("rustls-pki-types" "1.15.1" "15hakk4pcvr5278cazgw9qf2r7gdg09rg5pivbyd3dbyih12aj9g")
@@ -695,15 +693,6 @@
      ("web-time" "1.1.0" "1fx05yqx83dhx628wb70fyy10yjfq1jpl20qfqhdkymi13rq0ras")
      ("webpki-root-certs" "1.0.11" "0apn96djpc8yj1cp9scvqd8a5wd93ncxla4liwp18360mdjhx7g4")
      ("weezl" "0.1.12" "122a1dhha6cib5az4ihcqlh60ns2bi6rskdv875p94lbvj6wk2m2")
-     ("wgpu" "30.0.1" "17mbapmx4v6bknbc2w2vp2hv1fz2037896gddrkyicnm7pscsz2j")
-     ("wgpu-core" "30.0.1" "050z285mdj2qxbj5gmsbac9ng6ff7ipxbzf20fi0l9xnx7y1ih0l")
-     ("wgpu-core-deps-apple" "30.0.1" "0s3brp68wfhaa3rrv181zvkd88gyi4xw7hpcn409vls0k8qks7q6")
-     ("wgpu-core-deps-emscripten" "30.0.1" "11hb3wdljc4fnh88yz44x4mgq21zdb51hpyk5n84llmz9b7qd2yr")
-     ("wgpu-core-deps-wasm" "30.0.1" "1bksb7ggh590jkb06y7qsfwgaiqbmhybysd82gsm9imdm0nclq6j")
-     ("wgpu-core-deps-windows-linux-android" "30.0.1" "0kq0nrzik2kqv70kyzl3y70b5akc1ps73fz4kk5q3n7nsmgid1km")
-     ("wgpu-hal" "30.0.1" "0n1gspk030pdnl9my57yzqcf8b9k5rws12v26z12ny8sarcgpdxn")
-     ("wgpu-naga-bridge" "30.0.1" "10f0ap8d4sg2is02li66crjkz0la8d0mhnlwzlmsddvv25rjxxnj")
-     ("wgpu-types" "30.0.1" "11lj4r0178s6b808vxyxxdf8ys24kl2qnl56g31b9gfvzgqxdnlr")
      ("winapi" "0.3.9" "06gl025x418lchw1wxj64ycr7gha83m44cjr5sarhynd9xkrm0sw")
      ("winapi-i686-pc-windows-gnu" "0.4.0" "1dmpa6mvcvzz16zg6d5vrfy4bxgg541wxrcip7cnshi06v38ffxc")
      ("winapi-util" "0.1.11" "08hdl7mkll7pz8whg869h58c1r9y7in0w0pk8fm24qc77k0b39y2")
@@ -806,6 +795,10 @@
 ;;; Git checkouts, by index.
 (define %git-checkouts
   (vector
+   ;; wgpu-13897ba-checkout
+   (git-checkout "wgpu" "https://github.com/UCSLabs/wgpu"
+                 "13897ba1a96323e7d77317a232e242d81d2ac67d"
+                 "0x9524yn7n5zhd2qvkqhpm6cnvzgj4k8v349dw4sn6as5vw7v4vz")
    ;; winit-1477b12-checkout
    (git-checkout "winit" "https://github.com/UCSLabs/winit"
                  "1477b126a8c3d3d2add446c93492454ba833074d"
@@ -839,9 +832,9 @@
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
-     478 479 480 481 482 484 483 485 487 486 488 489 490 491 492 493 494 495
-     496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
-     514 516 515 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
+     478 479 480 482 481 483 485 484 486 487 488 489 490 491 492 493 494 495
+     496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 514
+     513 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
      550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567
      568 569 570 571 572 573 574 575 576 577 578 579 580 581 582 583 584 585
@@ -850,16 +843,26 @@
      622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639
      640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657
      658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675
-     676 677 678 679 680 681 682 683 684 685 686 687 688 689 690 691 692 693
-     694 695 696 697 698 699 700 702 703 701 705 704 707 708 709 706 711 710
-     713 714 715 712 717 718 719 716 721 720 722 724 723 725 727 728 726 729
-     731 730 732 733 734 735 737 736 738 739 740 741 742 743 744 745 746 747
+     676 677 678 679 680 681 682 683 684 685 686 687 688 689 691 692 690 694
+     693 696 697 698 695 700 699 702 703 704 701 706 707 708 705 710 709 711
+     713 712 714 716 717 715 718 720 719 721 722 723 724 726 725 727 728 729
+     730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
-     766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
-     784 785 786 787 788 789 790 791 792 793 794)))
+     766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783)))
 
 (define mailcraft-git-crates
   (git-crate-selection
    %git-checkouts
-   '(("dpi" "0.1.1" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "dpi")
-     ("winit" "0.30.13" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 0 "."))))
+   '(("dpi" "0.1.1" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 1 "dpi")
+     ("naga" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "naga")
+     ("naga-types" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "naga-types")
+     ("wgpu" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu")
+     ("wgpu-core" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-core")
+     ("wgpu-core-deps-apple" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-core/platform-deps/apple")
+     ("wgpu-core-deps-emscripten" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-core/platform-deps/emscripten")
+     ("wgpu-core-deps-wasm" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-core/platform-deps/wasm")
+     ("wgpu-core-deps-windows-linux-android" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-core/platform-deps/windows-linux-android")
+     ("wgpu-hal" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-hal")
+     ("wgpu-naga-bridge" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-naga-bridge")
+     ("wgpu-types" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-types")
+     ("winit" "0.30.13" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 1 "."))))

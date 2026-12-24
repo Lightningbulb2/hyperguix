@@ -35,9 +35,9 @@
         vulkan-loader wayland))
 
 (define-public mailcraft
-  (let ((commit "b7136c823e071d14ec82e07ce69a17a5c9c366a6")
+  (let ((commit "04be4d35179ec6f015729dfd952b5d5ad43f08c3")
         (revision "0")
-        (base-version "0.18.0")
+        (base-version "0.19.0")
         (binaries '("mailcraft" "mailcraft-cli")))
     (package
       (name "mailcraft")
@@ -50,7 +50,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0sszs14p5qm5n9qxal5fpya8n64h2cyl60fhspgb3p53h16xhhgb"))))
+          (base32 "03axl45z9yqdim9dlrj6v1200728l81hhn7l1qi157w91258cxgb"))))
       (build-system cargo-build-system)
       (arguments
        (list
