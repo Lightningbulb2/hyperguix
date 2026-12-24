@@ -326,8 +326,8 @@ are kept.  @command{pdfcraft-cli} inspects and renders PDF files from the
 command line."))
 
 (define-public wordcraft
-  (craft-app "wordcraft" "0.21.0" "261c6192c03d90fe6de6ca2ccd4beae37f865159"
-             "03wjajlxlfp1h3b3v3jn9inw73zbv0pqvpbacpy3bq4ap6z3i2s2"
+  (craft-app "wordcraft" "0.22.0" "e059dd7ec2d5477a367195d7789ad085a39a8368"
+             "1mm8zgiwz2ln1nzv882hmh6dgz98dfj5zgm9pgwnjs6v54014g0w"
              #:cargo-inputs wordcraft-cargo-inputs
              #:git-crates wordcraft-git-crates
              ;; harfbuzz-subset-sys compiles ../../src of its checkout.
