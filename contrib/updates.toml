@@ -98,6 +98,12 @@ url = "https://github.com/storytold/texturecraft"
 url = "https://github.com/storytold/materialcraft"
 [group.craft.packages.anicraft]
 url = "https://github.com/storytold/anicraft"
+[group.craft.packages.loopcraft]
+url = "https://github.com/storytold/loopcraft"
+# No release tag yet, only nightlies, so there is nothing to follow (the
+# updater would report a failure every day).  Remove `frozen' once upstream
+# tags a release.
+frozen = true
 [group.craft.packages.craft-anything]
 url = "https://github.com/storytold/craft-anything"
 [group.craft.packages.craft-launcher]

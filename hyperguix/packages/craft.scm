@@ -16,6 +16,7 @@
 ;;;   texturecraft    texture painting    (... on Substance Painter)
 ;;;   materialcraft   procedural materials (... on Substance Designer)
 ;;;   anicraft        2D vector animation (... on Animate)
+;;;   loopcraft       pattern-based music workstation
 ;;;   craft-anything  explains how a program works, and helps rebuild it
 ;;;   craft-launcher  installer/launcher for the suite
 ;;;
@@ -245,6 +246,10 @@ command line."))
              "1vd4xb5q131nshlm5pc939zr83f486pvlc9cgjc6mzrq1xcv8abj"
              #:cargo-inputs filmcraft-cargo-inputs
              #:git-crates filmcraft-git-crates
+             ;; Local speech recognition (Transcribe, automatic captions).
+             ;; Upstream leaves it out of its releases.  Models are
+             ;; downloaded per user, on request.
+             #:features '("whisper")
              #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
                                   "0ix1yqh09iwmrzlqi14j33ix6lp6jmhyq4pv8rxg18a3082db7cd")
              ;; cpal (audio playback).
@@ -254,8 +259,9 @@ command line."))
              "FilmCraft is a non-linear video editor: a multi-track timeline,
 color correction and grading, audio mixing, titles and transitions, with its
 own codecs for common formats (H.264, HEVC, AV1, VP9, ProRes, DNx, AAC, Opus)
-and containers.  @command{filmcraft-cli} renders and converts projects from
-the command line."))
+and containers.  It can transcribe speech to captions on the local machine,
+with a Whisper model it downloads on request.  @command{filmcraft-cli} renders
+and converts projects from the command line."))
 
 (define-public lightcraft
   (craft-app "lightcraft" "0.23.0" "4ddea79fae78d10b3d2b86ac108a26fa9ed01581"
@@ -474,6 +480,26 @@ Animate: a timeline with layers and keyframes, classic and shape tweens,
 onion skinning and a vector drawing stage.  @command{anicraft-cli} renders
 and converts animations from the command line."))
 
+(define-public loopcraft
+  ;; No release yet, only nightly tags: this is the commit of
+  ;; v0.1.1-nightly.20261224.51526445406.1 (see updates.toml).
+  (craft-app "loopcraft" "0.1.1" "d09ce4e774e9264fe04874a373c79982f4e74fa7"
+             "1y8gs3wmbr91047p5qnv749vffpaq18zyy8v2pbgv8rl8zcy415b"
+             #:cargo-inputs loopcraft-cargo-inputs
+             #:git-crates loopcraft-git-crates
+             #:fonts (craft-fonts "b076417b5880bd4154bd22f00695b1d28c6bea83"
+                                  "0ix1yqh09iwmrzlqi14j33ix6lp6jmhyq4pv8rxg18a3082db7cd")
+             ;; cpal (audio input and output) and midir (MIDI input).
+             #:extra-inputs (list alsa-lib)
+             #:synopsis "Pattern-based music workstation"
+             #:description
+             "LoopCraft is a pattern-based music workstation: a step sequencer
+and piano roll for writing parts, a playlist for arranging them, and a mixer
+with automation and effects.  It has built-in synthesizers and a sampler,
+hosts CLAP and VST3 plug-ins, reads and writes MIDI files, and exports WAV,
+FLAC and MP3.  @command{loopcraft-cli} renders, inspects and edits songs from
+the command line and includes an MCP server."))
+
 (define-public craft-anything
   (craft-app "craft-anything" "0.7.0" "147ae6fec8af767c5e90dc190794c2610431d52e"
              "16cdjd2fimgv6bsx4z49avms2bxrhdnfz58j08sdi68zbzzy39gx"
@@ -559,10 +585,10 @@ on Guix System; prefer the Guix packages of the apps."))
 ;; figcraft, moved off Rust 1.97; pdfcraft, which pins winprint at two git
 ;; revisions).
 (define %craft-suite-order
-  '("craft-launcher" "materialcraft" "anicraft" "figcraft" "pdfcraft"
-    "photocraft" "effectcraft" "filmcraft" "lightcraft" "vectorcraft"
-    "designcraft" "wordcraft" "gridcraft" "soundcraft" "cadcraft" "deckcraft"
-    "texturecraft" "craft-anything"))
+  '("craft-launcher" "loopcraft" "materialcraft" "anicraft" "figcraft"
+    "pdfcraft" "photocraft" "effectcraft" "filmcraft" "lightcraft"
+    "vectorcraft" "designcraft" "wordcraft" "gridcraft" "soundcraft"
+    "cadcraft" "deckcraft" "texturecraft" "craft-anything"))
 
 (define (craft-app? x)
   (and (package? x) (assq-ref (package-properties x) 'craft-app?)))
@@ -638,8 +664,8 @@ operating system" x))))
 ;;; of the apps they install.
 (define-public craft-suite
   (cargo-suite "craft-suite"
-               (list materialcraft anicraft figcraft pdfcraft photocraft
-                     effectcraft filmcraft lightcraft vectorcraft designcraft
-                     wordcraft gridcraft soundcraft cadcraft deckcraft
-                     texturecraft craft-launcher)
+               (list loopcraft materialcraft anicraft figcraft pdfcraft
+                     photocraft effectcraft filmcraft lightcraft vectorcraft
+                     designcraft wordcraft gridcraft soundcraft cadcraft
+                     deckcraft texturecraft craft-launcher)
                #:rust rust-1.95))
