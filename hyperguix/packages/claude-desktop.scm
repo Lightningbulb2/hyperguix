@@ -30,7 +30,7 @@
 (define-public claude-desktop
   (package
     (name "claude-desktop")
-    (version "19.56994.1")
+    (version "20.3155.1")
     (source
      (origin
        (method url-fetch)
@@ -38,7 +38,7 @@
              "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/"
              "c/claude-desktop/claude-desktop_" version "_amd64.deb"))
        (sha256
-        (base32 "1c47x07lkcnk5fgjavdjbrxg1n5qx0b6sb5zhlsxb7k6d6cdy8bf"))))
+        (base32 "10ka4z20xvl76h55kp7rjilyr5xglps7img0925s964alcvjq65l"))))
     (supported-systems '("x86_64-linux"))
     (build-system chromium-binary-build-system)
     (arguments
