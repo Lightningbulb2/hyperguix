@@ -264,8 +264,8 @@ with a Whisper model it downloads on request.  @command{filmcraft-cli} renders
 and converts projects from the command line."))
 
 (define-public lightcraft
-  (craft-app "lightcraft" "0.23.0" "4ddea79fae78d10b3d2b86ac108a26fa9ed01581"
-             "03x08004s4dh7y9bwq1h3hp89813fjqycflhyi2sczifn5b66wmp"
+  (craft-app "lightcraft" "0.24.0" "3fce8cc399e982319f362c7d819221fd1b379562"
+             "0rcnr5l6bqaj7jf1i615zc0sx7w7f2zyyr7w44h4j7svcdiwqjn7"
              #:cargo-inputs lightcraft-cargo-inputs
              #:git-crates lightcraft-git-crates
              ;; As in upstream's release builds: open HEIC/HEIF photos.
