@@ -93,6 +93,12 @@ Support modules:
   sorted by `%craft-suite-order` so the config's order changes nothing. Add
   a new Craft app to that list (the newest near the front, so a failure
   shows early).
+  The owner's config builds the apps separately: most updates change one to
+  three of them, and the suite rebuilds all. A shared cache of compiled
+  third-party crates was tried instead (2026-12-25) and saved only 72 s of
+  photocraft's 523 s build and 63 s of materialcraft's 322 s: with it, the
+  time left is a chain of `craft-libs` and app crates, and `craft-libs`
+  changes with nearly every update.
 - `cargo-git.scm` with `aux-files/vendor-git-crates.py` vendors crates that
   lockfiles take from git, as `cargo vendor` would, so cargo builds offline.
   It drops `[dev-dependencies]` and the feature entries that name them, and

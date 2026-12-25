@@ -122,12 +122,13 @@ is covered in [AGENTS.md](AGENTS.md).
 
 ### Craft apps
 
-Each Craft app is an ordinary package: installing one builds that one.
-Several Craft apps share most of their libraries (egui, wgpu, image
-codecs), so a config that installs more than one should build them
-together, which compiles those libraries once instead of once per app.
-Wrap the home environment (or the operating system) in `with-craft-suite`
-from `(hyperguix packages craft)`, as with nonguix's NVIDIA transformation:
+Each Craft app is an ordinary package: installing one builds that one, in
+roughly 3 to 10 minutes on an 8-core machine, and updating one rebuilds
+only that one.
+
+The apps share many of their libraries. To compile those once, all the apps
+you install can be built together, by wrapping the home environment (or the
+operating system) in `with-craft-suite` from `(hyperguix packages craft)`:
 
 ```scheme
 (with-craft-suite
@@ -135,8 +136,9 @@ from `(hyperguix packages craft)`, as with nonguix's NVIDIA transformation:
    (packages (list photocraft filmcraft ...))))
 ```
 
-Only the Craft apps listed go into that build. Changing any of them
-rebuilds that build. (`craft-suite` is all of them at once.)
+That makes installing many apps at once faster, but changing any of them
+rebuilds all of them, so it takes longer when you update often.
+(`craft-suite` is all of them at once.)
 
 ### Wine packages (`radmin-vpn-linux`, `bfme-aio-launcher`)
 
