@@ -415,8 +415,8 @@ WebP and PDF, and opens Figma files.  @command{figcraft-cli} exports,
 converts and renders files from the command line."))
 
 (define-public deckcraft
-  (craft-app "deckcraft" "0.20.0" "99f845c691382f9d6e38d224cd19b617ac49096d"
-             "0s8075v93y0bp2z0qgkiyjvrxw6cv8lnpbnvy8rpa1pnaay5sz2n"
+  (craft-app "deckcraft" "0.21.0" "fc21937dcc043c6bff4f3e393521539db1ef3edc"
+             "11isxha277pa17gjlrym9y68nr15sgyj4x21hlass1lfi7h4y7dg"
              #:cargo-inputs deckcraft-cargo-inputs
              #:git-crates deckcraft-git-crates
              #:fonts (craft-fonts "37827adc41fd165f9a9234ac40f94dbad353aa69"
