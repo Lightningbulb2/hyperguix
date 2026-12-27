@@ -89,10 +89,10 @@
                         "0yzxnd053bhm4jxqn92dy4xil9gpn9fm1zby7w8gvjzkh5s8wm7d"))
 
 (define-public faforever-client
-  (let ((commit "c942e414e2d8ea4d66126ef3592cf8b8d8611f68")) ;tag v1.1.0
+  (let ((commit "7749c95c0a5307ea8da7d9d969849929926006b4")) ;tag v1.2.0
     (package
       (name "faforever-client")
-      (version "1.1.0")
+      (version "1.2.0")
       (source
        (origin
          (method git-fetch)
@@ -101,7 +101,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0412m8jv32gdr353wccglz3fjg40mxl76wq8jb9l2154bbl3v494"))))
+          (base32 "0s20qi4y183f179yccj7qxcli8kynwzga0g4dhkw98zi6i5y31fw"))))
       (build-system cargo-build-system)
       (arguments
        (list
