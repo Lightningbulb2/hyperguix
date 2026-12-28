@@ -362,6 +362,8 @@
                      "0c24bxxv7a6fpliiclz4zk0nykpkg0z9nmbwr53fifjyf96kamab")
         (npm-tarball "@types/yauzl/-/yauzl-2.10.3.tgz"
                      "0y1mkflnfxxrk8vf4a5yxsj4jb6sf7mhgqja39bc8d72k6ylm0xp")
+        (npm-tarball "@types/yauzl/-/yauzl-3.4.0.tgz"
+                     "17pr456z99irjwmyyzhqxyllf913792hd04x9q2v7ryr4047n2gc")
         (npm-tarball "@vitejs/plugin-vue/-/plugin-vue-6.0.5.tgz"
                      "19liq1vv8648z7dv6jsfq1my0y4jq6xlyl2nymkchrq31ra537z0")
         (npm-tarball "@vitest/expect/-/expect-3.2.4.tgz"
@@ -2034,6 +2036,8 @@
                      "0l1khnsh11sn05kwkbiar743rjxrc3mna0h4wwfx1iqnmzahp04r")
         (npm-tarball "yauzl/-/yauzl-2.10.0.tgz"
                      "1cbcq82bafcifhliglwjzp6b898qawrzng8315rh0r3vbn1k23sm")
+        (npm-tarball "yauzl/-/yauzl-3.4.0.tgz"
+                     "125sm0gm7404v1pna0plmklapc4j0jyvxhqgky2fajsx42ijz5pc")
         (npm-tarball "yocto-queue/-/yocto-queue-0.1.0.tgz"
                      "1w99c4y6vl1q5dmw9hnkbiqxnmaz72x22qdc13mg084glpnbqwn7")
         (npm-tarball "yoctocolors/-/yoctocolors-2.1.2.tgz"

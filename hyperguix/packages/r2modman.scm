@@ -31,10 +31,10 @@
   #:use-module (hyperguix packages r2modman-deps))
 
 (define-public r2modman
-  (let ((commit "b2b4cbde5829e6d4319e333293aef65c7537a4ec")) ;tag v3.2.22
+  (let ((commit "6b4162cde1b914716c3d36a55c742b7415b1d962")) ;tag v3.2.23
     (package
       (name "r2modman")
-      (version "3.2.22")
+      (version "3.2.23")
       (source
        (origin
          (method git-fetch)
@@ -43,7 +43,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0rima7n0n6zsjnk7i45mzvsjxhnij44b9rhn69jnrd204lhhr5ni"))))
+          (base32 "1rzb1r5d6pk95w1xdjfwr7ha4np1zh8nsghdvgga19zflk2ngzk5"))))
       (build-system gnu-build-system)
       (arguments
        (list
