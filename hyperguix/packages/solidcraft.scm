@@ -31,12 +31,12 @@
         vulkan-loader wayland))
 
 (define-public solidcraft
-  (let ((commit "8f9948ec54b5a52ad995b8f15257ccefb335c2a6")
+  (let ((commit "3aa20ac35a1bfc89460ce4aa8a596d3f2159d798")
         (revision "0")
         (binaries '("solidcraft" "solidcraft-cli")))
     (package
       (name "solidcraft")
-      (version (git-version "0.75.0" revision commit))
+      (version (git-version "0.76.0" revision commit))
       (source
        (origin
          (method git-fetch)
@@ -45,7 +45,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "1h6d86acpndz3p51qwx4f3vax4jxn972mhv4ck6f9lzbjqv9x6h8"))))
+          (base32 "03jfqq3whc0cj57n12hg5mzk3bc4s1ypv8vks6v3ni1jj0lin3nl"))))
       (build-system cargo-build-system)
       (arguments
        (list
