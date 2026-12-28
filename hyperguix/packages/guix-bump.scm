@@ -26,7 +26,7 @@
   #:use-module (gnu packages python)
   #:use-module (gnu packages version-control))
 
-(define %guix-manager-commit "6e72b717c6d7fc285b735f35e32d8bc25e80cb81")
+(define %guix-manager-commit "0bb937b8c9288843a63ed1f138609c11a5e66e9e")
 (define %guix-manager-version "2.6")
 
 (define %guix-manager-source
@@ -37,7 +37,7 @@
           (commit %guix-manager-commit)))
     (file-name (git-file-name "guix-manager" %guix-manager-version))
     (sha256
-     (base32 "03ymar4lx89d2ijn04q1ps8iyqs59i9kzx5vm5brl3iglp2zjsac"))))
+     (base32 "1293w96xa59rbal3j2ggxpfh88nrvf6qp6hwsrn9qgnvcw2rg1ay"))))
 
 (define-public guix-bump
   (package
