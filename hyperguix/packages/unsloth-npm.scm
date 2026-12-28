@@ -621,8 +621,6 @@
                      "1a3dvq3j34y1lcfrawn6gylqjzqvxbp4cj6aihaxrwmp60dcjbk1")
         (npm-tarball "cross-spawn/-/cross-spawn-7.1.2.tgz"
                      "00f1cipnj5w6kf3q2qziv4gaq5w2h16kqq33ml62ahrqxwx5a404")
-        (npm-tarball "cssesc/-/cssesc-3.0.0.tgz"
-                     "0hqp21y2h4089cwrfk6c2hszimk7k4nn74ciwx2hhmk4nwirb99i")
         (npm-tarball "csstype/-/csstype-3.2.3.tgz"
                      "18r7fhq1k5apllflcqljwmkh8b0n649c28nbzrl7agy7w671yl7k")
         (npm-tarball "cytoscape-cose-bilkent/-/cytoscape-cose-bilkent-4.1.0.tgz"
@@ -745,8 +743,8 @@
                      "0q32g5wx0ixh57n0r566fbx8xgxwwr0dlhr0jywvll1c0j62i4ms")
         (npm-tarball "entities/-/entities-6.0.1.tgz"
                      "17a7nnk35mxs5w3c7qdny025m8nmrq0616p5xa8nqbw5n1x9bpm4")
-        (npm-tarball "es-toolkit/-/es-toolkit-1.46.1.tgz"
-                     "17l7480hs4813nzmds0j7dhgjbsir54di742lg27cwjgihlfbfq4")
+        (npm-tarball "es-toolkit/-/es-toolkit-1.54.0.tgz"
+                     "00l62d7pkxws51w14r2s62dvs72akwipyiw1ik0brbja1askbbr5")
         (npm-tarball "escalade/-/escalade-3.2.0.tgz"
                      "1rxy0388xsgxam8limnbxhksa1z1xccd47vi4r9p1ip6q2pma9xs")
         (npm-tarball "escape-string-regexp/-/escape-string-regexp-4.0.0.tgz"
@@ -1023,8 +1021,8 @@
                      "12igdzmqg6da9z1v8hzvl7g3zpprcdv3jql0yjmxvr7g8638bfd1")
         (npm-tarball "micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz"
                      "0qn7s4b9mxllhavgnpnw0krk9fx5j8j1glimk32c8iaxxswfgng3")
-        (npm-tarball "micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.1.tgz"
-                     "11paq2m2m82v3xlsgnj9da4hwf0gzh1mh69ws15qikw0w3mppjv1")
+        (npm-tarball "micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.2.tgz"
+                     "1qb3181xdb5p09hic8qagnvx94d4p41l4fg6vw3mr5fbailf5643")
         (npm-tarball "micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz"
                      "0a21g21fszxj41i8ci5m2fic21fxgyy84i08iqvmrcjlq3kinvjp")
         (npm-tarball "micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz"
@@ -1143,8 +1141,8 @@
                      "1gyxwmr66dfgvk5zl1v1ywllbpgqnqpq45m3mqaw6078b96hzh5d")
         (npm-tarball "points-on-path/-/points-on-path-0.2.1.tgz"
                      "0i3fmvdn7arlr7w87iwxpy50vkkacqdnwhfrr35p6kkd2nxxsmzb")
-        (npm-tarball "postcss-selector-parser/-/postcss-selector-parser-7.1.6.tgz"
-                     "1djpnvs1n97ng6d20if6fja4ad9lrgaqkwqndz9di4amikwh7ja8")
+        (npm-tarball "postcss-selector-parser/-/postcss-selector-parser-7.2.1.tgz"
+                     "0mj9b2w65bd6fiv4n7xanak6s0y5pfp1858vpx6cx3zhvkb8qksc")
         (npm-tarball "postcss/-/postcss-8.5.35.tgz"
                      "1w0gz6bbgpgry57h4m9fr7x114kxlxmwc6nx75arfg64xl89kdl8")
         (npm-tarball "prelude-ls/-/prelude-ls-1.2.1.tgz"
