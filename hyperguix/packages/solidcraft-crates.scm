@@ -551,6 +551,7 @@
      ("schemars_derive" "1.2.3" "0sgwpzi91y6ibw7ns4wpqzgm9ddnmi7q8ia62am62zgsjhhakhz1")
      ("scoped-tls" "1.0.1" "15524h04mafihcvfpgxd8f4bgc3k95aclz8grjkg9a0rxcvn9kz1")
      ("scopeguard" "1.2.0" "0jcz9sd47zlsgcnm1hdw0664krxwb5gczlif4qngj2aif8vky54l")
+     ("scx-cadir-model" "0.1.0" "1nylj8kczcsx5nqvidq8azx3ji1masxsfcx24hm6ggpina94484g")
      ("sec1" "0.7.3" "1p273j8c87pid6a1iyyc7vxbvifrw55wbxgr0dh3l8vnbxb7msfk")
      ("secret-service" "4.0.0" "1m5zkmmhg1wv67g4lr6pqjyqg3yrh3b8bgpw1ykf06qqkbcmmlz4")
      ("security-framework" "2.11.1" "00ldclwx78dm61v7wkach9lcx76awlrv0fdgjdwch4dmy12j4yw9")
@@ -875,7 +876,7 @@
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
      766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
      784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801
-     802 803 804 805 806 807 808 809 810 811 812)))
+     802 803 804 805 806 807 808 809 810 811 812 813)))
 
 (define solidcraft-git-crates
   (git-crate-selection
