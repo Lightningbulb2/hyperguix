@@ -1091,8 +1091,8 @@
                      "1y5kq5k3h80h7lwqwx2gfhnacmlc61mb1rljg9hzkj76r6yrrzfk")
         (npm-tarball "natural-compare/-/natural-compare-1.4.0.tgz"
                      "1vkrwxgc7w81923739lrnqklmpnin52qmhd868vgfr10s7n6jmay")
-        (npm-tarball "node-forge/-/node-forge-1.4.4.tgz"
-                     "0wy2psv3425s6k752wmj313lb7spj03qxg9b51mi8mhaih1ifz4k")
+        (npm-tarball "node-forge/-/node-forge-1.4.5.tgz"
+                     "1irzmp0w75rxk5a0sas3rwvjmx9mnpcbhaf2k62xhx2p96xsblgz")
         (npm-tarball "node-releases/-/node-releases-2.0.57.tgz"
                      "063drwnz1zdaa0i83030i3pp3z9pg4npy2if4zk0r85hw475x7ry")
         (npm-tarball "object-assign/-/object-assign-4.1.1.tgz"
@@ -1241,10 +1241,10 @@
                      "15ahpkgc65b3mal36m3szvlmhcz1rysbpifgg15z0cj0rqsww9mb")
         (npm-tarball "secure-json-parse/-/secure-json-parse-4.1.0.tgz"
                      "1ss2z2mfazvijkanl5xqcc6g5m9ki5av3pd0r2avcmmx3k4442f6")
-        (npm-tarball "semver/-/semver-6.3.1.tgz"
-                     "0c0jxgjhgpxx7hdbmwghndq2mdpg58295mwv1b8cp6g070m096rw")
-        (npm-tarball "semver/-/semver-7.7.4.tgz"
-                     "1321x4pnc5cvfxkmlinc013kn43rn0yxrf69j1khwc7yik87l9h9")
+        (npm-tarball "semver/-/semver-6.3.2.tgz"
+                     "1h9z2dz63ra58s1zcvav5wj7z3cbp8zp0fpkqvh63pcrky8sxbrz")
+        (npm-tarball "semver/-/semver-7.8.6.tgz"
+                     "1gvirlhhqd90i2jlj11zq5kibmjxnbi6xhf60c25s7lb9qr4qn66")
         (npm-tarball "seroval-plugins/-/seroval-plugins-1.6.8.tgz"
                      "0jvi4lpbbpp3a1mv2njc6jl9hdjv3342ilmhs8dncwsvhznwq61n")
         (npm-tarball "seroval/-/seroval-1.7.5.tgz"
