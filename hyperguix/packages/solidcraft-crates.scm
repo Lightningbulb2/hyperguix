@@ -95,9 +95,7 @@
      ("cadmpeg-registry" "0.7.13" "15fxml6qjdz9pb5qb5yrisnf2ln5cc3bfz33ndg68ww8riajx758")
      ("cadmpeg-tessellate" "0.7.13" "1zm8grmy2gmf8sbfk6yph81zb2a8wn4312b6vnwwfxkj0kd5xwhz")
      ("calloop" "0.13.0" "1v5zgidnhsyml403rzr7vm99f8q6r5bxq5gxyiqkr8lcapwa57dr")
-     ("calloop" "0.14.5" "0pjf9fmgq3zf3fnbcb3w9cml19lr0vv9pvhpklf75j1px49j7cs3")
      ("calloop-wayland-source" "0.3.0" "086x5mq16prrcwd9k6bw9an0sp8bj9l5daz4ziz5z4snf2c6m9lm")
-     ("calloop-wayland-source" "0.4.1" "1yi1c23naqhd8m94q3v366s4cak8l50zy7ldrkqfn0hajkqgr3hk")
      ("camellia" "0.1.0" "0c6f61rf0gzq7x9d2qmp0330pb397aldwdpmwqybbwly9rby4r1j")
      ("cap-primitives" "4.0.3" "060bjj8vfi57hnnvl0hgxkcwrcyd0vllgsx8s40lgx6jkxr78pwb")
      ("cap-std" "4.0.3" "1f4idhxrdhyipha795w6fz4sc583q3nc4yl0fvicz8ng8bi7iv61")
@@ -551,7 +549,33 @@
      ("schemars_derive" "1.2.3" "0sgwpzi91y6ibw7ns4wpqzgm9ddnmi7q8ia62am62zgsjhhakhz1")
      ("scoped-tls" "1.0.1" "15524h04mafihcvfpgxd8f4bgc3k95aclz8grjkg9a0rxcvn9kz1")
      ("scopeguard" "1.2.0" "0jcz9sd47zlsgcnm1hdw0664krxwb5gczlif4qngj2aif8vky54l")
-     ("scx-cadir-model" "0.1.0" "1nylj8kczcsx5nqvidq8azx3ji1masxsfcx24hm6ggpina94484g")
+     ("scx-algo" "0.5.0" "12kd4nzvnblyjmjf884fwyjk9kscijmx9yh3r8mpmjvr9x9xf4gr")
+     ("scx-base" "0.5.0" "0g1by7d9811k47l3j2x6qg3q3z2jwz3pyv5g80iqlkzj0kp81d9p")
+     ("scx-bodyq" "0.5.0" "0asl5qxx525z5wcbp8gxas0qcazsldiymbw629d4syv4h56kcw53")
+     ("scx-boolean" "0.5.0" "0v8bhcw2qiz7axqbpm2lfz4h0d4b5m0fxghi3rbr3q959pidc4d5")
+     ("scx-brep" "0.5.0" "1f3s4gfm77fsl98x958mlbi8v1p9a4ww3g5h64js94824rv863h9")
+     ("scx-cadir" "0.5.0" "0l30bl08kpv2fnvmw2yh3phz2pjkw8hyppl5isl4p2xys6a99m45")
+     ("scx-cadir-model" "0.5.0" "1kyw25gz1b1sx7vqhrd8vzacrkr0q9jijm0g7c4ndj06l5c4sizp")
+     ("scx-check" "0.5.0" "10ywjgk28s2y979hvv18hfk086h5dbzbv55acy34gwzihnrr8jj6")
+     ("scx-curve" "0.5.0" "0lv5m8h0kd47sasvf48cqzzm4p2p67wv8arp4ny3j06xfiy7md78")
+     ("scx-forms" "0.5.0" "01xdasq4sbn430x3l0xr248ik376rigy0jxrv24xq61v29kqffni")
+     ("scx-forms-model" "0.5.0" "119alhwnlr5364hndgwzlrzyxwdwp2y2apgslciz8pcq99bix6sc")
+     ("scx-hlr" "0.5.0" "183hzxl11r6k1bhqsr2mvmk7j1jz7gkq7mk443sciay94i67ycfj")
+     ("scx-make" "0.5.0" "0fxdnn3syd9ipb1b6x71d229axkxgbky1pappvgvhbwnpqvzmz9f")
+     ("scx-mass" "0.5.0" "0kxkigh78p9xjfvc5krbd0679l8hqh8ci958d9b2mrchnylvfjw3")
+     ("scx-mesh" "0.5.0" "147kh0zjhlph5w4525b8a1r6sih8i3p786c0pvbm7930n9dhjw5z")
+     ("scx-num" "0.5.0" "1njkm015czb7g4cvlr166dlj77fhjfwr1n41mb46z4ysmr5kqphj")
+     ("scx-nurbs" "0.5.0" "11xappdz5msdmfih6ya3nq4xian6s88qrzkypk7qcx4zph42s539")
+     ("scx-nurbs-surface" "0.5.0" "0qdfcm9zphx30kicr2smkridaxnql8skz0hr3zlh0iqpz0p9yl0h")
+     ("scx-p21" "0.5.0" "1fxmzinjdscnhxjydg5l5a3q51m4rvqvxb0qw7v54n0zqb5cmqws")
+     ("scx-planar" "0.5.0" "1hjmw15vi1i258zw4a9vvqlwv3hlh0v19ak8rb9dy8pv34i4pcaz")
+     ("scx-profile" "0.5.0" "18kb88l5v3cpxf1ac751s7vpx699kyb526xig782gpa0dkqy3qic")
+     ("scx-record" "0.5.0" "1h5zd5k0lf8sv9lrvw814f9xzlssrbcq6365qydm93grph2vixxi")
+     ("scx-repair" "0.5.0" "13pdrk0siwav523r8srsg83zbnnjpnl2drh89v2bvzsh0q17m6z9")
+     ("scx-ssi" "0.5.0" "16jqng30r4cgv0vfzf5x0ndm1fraxggj50f2lyj95nxa42jsrjh7")
+     ("scx-step" "0.5.0" "1123j0ad6abvh5x7ac1n1c91rrdbs0547z30h38jxqyfhy0bgigj")
+     ("scx-stitch" "0.5.0" "0z21wj88789ilffhqig98arhk5bk1yn7b0dx2pr56nknnimkid7v")
+     ("scx-surface" "0.5.0" "0plwhy0vjhv06pb456w4qqx0s02sfmzfigax1qhfqidbga65m8gf")
      ("sec1" "0.7.3" "1p273j8c87pid6a1iyyc7vxbvifrw55wbxgr0dh3l8vnbxb7msfk")
      ("secret-service" "4.0.0" "1m5zkmmhg1wv67g4lr6pqjyqg3yrh3b8bgpw1ykf06qqkbcmmlz4")
      ("security-framework" "2.11.1" "00ldclwx78dm61v7wkach9lcx76awlrv0fdgjdwch4dmy12j4yw9")
@@ -595,8 +619,7 @@
      ("smawk" "0.3.3" "006id1vx7vv7vdnmj0ss5dla34ggymlavv9b5wb4vfws947zpqp8")
      ("smed-client" "0.2.1" "0w777q5yhh9a51rj23j2w2jd30hpwh8ikx8ham39whd25a489m28")
      ("smithay-client-toolkit" "0.19.2" "05h05hg4dn3v6br5jbdbs5nalk076a64s7fn6i01nqzby2hxwmrl")
-     ("smithay-client-toolkit" "0.20.0" "1h2cacmsh9zpw6sgmap49zx7cqhksfwas91mm40i5cz2ylwdl4h5")
-     ("smithay-clipboard" "0.7.3" "09hjm3dyjq4s3nxfzi65bg95hv540fi5zr5xad879xrryw1lqw3i")
+     ("smithay-clipboard" "0.7.2" "0inqnr4x458nqz0wdcanbgn77dad3bj0m7pjj074lrv3qkp1d0nc")
      ("smol_str" "0.2.2" "1bfylqf2vnqaglw58930vpxm2rfzji5gjp15a2c0kh8aj6v8ylyx")
      ("snafu" "0.9.2" "1dx44pj4nid04lv64rjbhwihz3bd4arqg637df97pfwa0c2bcp74")
      ("snafu-derive" "0.9.2" "0whyc1bp26laq8sczsfkr13cq6kccrnij0rvbv7xgw08000mjzr8")
@@ -714,9 +737,6 @@
      ("wayland-csd-frame" "0.3.0" "0zjcmcqprfzx57hlm741n89ssp4sha5yh5cnmbk2agflvclm0p32")
      ("wayland-cursor" "0.31.14" "0kdk7xwj465idk54jf1f24024gdp63wyagca68a176xyh23x2lja")
      ("wayland-protocols" "0.32.13" "1dn4injzx1lnmacnhl3q60m743lvshxmmy0aabb2xaixvq9wil13")
-     ("wayland-protocols-experimental" "20250721.0.1" "1cfbimd2qbbcgv21i3l7kq3pm6lvrjbb7d6pj33sxjld29izi8a0")
-     ("wayland-protocols-misc" "0.3.12" "1j19dg8h98s153rj2fvbqkghjicdfgjjkr6nvaw0jgpjkrcng5bf")
-     ("wayland-protocols-plasma" "0.3.12" "14adi3xgkldbih60705gshlq2lskds5chhsn3znk271cxgqqqv9b")
      ("wayland-protocols-wlr" "0.3.12" "0d424vn2hj27r4gjlshm6hy8fcqysr805jkqdjbwgmrng0pya17b")
      ("wayland-scanner" "0.31.11" "1h0al3271l2w124sxlh77s1kmjg0z24ns2mk1vbnfars3d3313ik")
      ("wayland-sys" "0.31.11" "1gp3hlkxx13i55lyyi794vnw9a780z3skx0xhj71zr69xwzv5snq")
@@ -787,11 +807,11 @@
      ("yoke" "0.8.4" "1cs06ci8h7pdhr3wzwrnslmc0cb9fhd571awsbdvf063yvyg6zj1")
      ("yoke-derive" "0.8.4" "0wbdvvdv9birwxrr9ynxj0k7as0f0ci7ihhck34yi09nvgibv3pc")
      ("zbus" "4.4.0" "09f7916lp7haxv1y5zgcg99ny15whi6dn3waf1afcafxx8mh35xv")
-     ("zbus" "5.19.0" "01sram5sgwsg3x8mghx77cjbsfa2c10mar7fnzj23d2w0xybxd2x")
+     ("zbus" "5.19.2" "0yzxkzxl7qz4fbm2cz128nxzs6fr4z9chk2gxdzdwgfk1gvlybxb")
      ("zbus-lockstep" "0.5.2" "0qsqsk67c2vpg26rp0x0ya0cv92fs11r92kjg1sln23s442xx639")
      ("zbus-lockstep-macros" "0.5.2" "1853gk2fymvr2yaird9jpvz4mdp6ms8zmy6dr19payrsgwv0bnhh")
      ("zbus_macros" "4.4.0" "0glqn6ddgv4ra734p343a41rrxb0phy1v13dljzhpsc1f10bjz96")
-     ("zbus_macros" "5.19.0" "0h4gr26kyhdyn503rgg8h44sjxm8d6n8qbzpd0cdzrmd15fn7419")
+     ("zbus_macros" "5.19.2" "1g87agf0if3di2axdi1df3zb8sgancwlhay529vm36ii6bb3vh67")
      ("zbus_names" "3.0.0" "0v1f0ajwafj47bf11yp0xdgp26r93lslr9nb2v6624h2gppiz6sb")
      ("zbus_names" "4.3.4" "0kk250s3x1fxpz9fvhdr64ydbacpn8ah23hy021yhlzzlfs8igyq")
      ("zbus_xml" "5.2.1" "0ak849z0h42zrfvgmddsbim1abiq8vjp9n6w2s90mjh13816qn6i")
@@ -816,11 +836,11 @@
      ("zune-core" "0.5.3" "12v5zdwcmjwzlfz61ajchzdaab75cxasqnmwf2hq929n8vypfqym")
      ("zune-jpeg" "0.5.15" "15kjpn6pywxlwb8w5irfd68x31wi3mb4y1da8bqh7havh5drvg17")
      ("zvariant" "4.2.0" "1zl1ika7zd9bxkd0bqc78h9bykvk6xc98965iz1p3i51p452k110")
-     ("zvariant" "5.15.0" "0iwihslxshfhalihp6kv7xz7nbv1p3b9sl97hi2izpbcrhklrly1")
+     ("zvariant" "5.15.2" "0ik3frnjy0fijd2xbzrawb9yzbhgwpd61k2sl1kqpm41iirdh3z0")
      ("zvariant_derive" "4.2.0" "0jf408h0s83krxwm7wl62fnssin1kcklmb1bcn83ls6sddabmqkk")
      ("zvariant_derive" "5.15.0" "15y4z1rkcpvrz7dv7j2rfv8wiq6i8nzifj9pgw6dnlj3kgk5ahc6")
      ("zvariant_utils" "2.1.0" "0h43h3jcw8rmjr390rdqnhkb9nn3913pgkvb75am1frxrkvwy6y5")
-     ("zvariant_utils" "4.2.0" "18q80094ci64myzvcp0g2l3c6mnx7b3hsii8lfabc853c51jkl5s"))))
+     ("zvariant_utils" "4.2.1" "1nh7nl3j1msmw3wk7hsahspccjp4a39nxcxm1wkydhgnnqp85ysg"))))
 
 ;;; Git checkouts, by index.
 (define %git-checkouts
@@ -837,8 +857,8 @@
      28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
      52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
      76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99
-     100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117
-     118 120 119 121 122 123 125 124 126 127 128 129 130 131 132 133 134 135
+     100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 118
+     117 119 120 121 123 122 124 125 126 127 128 129 130 131 132 133 134 135
      136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153
      154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171
      172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189
@@ -849,8 +869,8 @@
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
-     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333
-     335 334 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
+     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 333 332
+     334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
      388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405
@@ -858,7 +878,7 @@
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
-     478 479 481 480 482 484 483 485 486 487 488 489 490 491 492 493 494 495
+     479 478 480 482 481 483 484 485 486 487 488 489 490 491 492 493 494 495
      496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 513
      514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
@@ -876,7 +896,8 @@
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
      766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
      784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801
-     802 803 804 805 806 807 808 809 810 811 812 813)))
+     802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 818 819
+     820 821 822 823 824 825 826 827 828 829 830 831 832 833)))
 
 (define solidcraft-git-crates
   (git-crate-selection
