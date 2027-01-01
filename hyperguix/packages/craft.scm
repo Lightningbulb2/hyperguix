@@ -501,8 +501,8 @@ FLAC and MP3.  @command{loopcraft-cli} renders, inspects and edits songs from
 the command line and includes an MCP server."))
 
 (define-public craft-anything
-  (craft-app "craft-anything" "0.7.0" "147ae6fec8af767c5e90dc190794c2610431d52e"
-             "16cdjd2fimgv6bsx4z49avms2bxrhdnfz58j08sdi68zbzzy39gx"
+  (craft-app "craft-anything" "0.8.0" "44739ae05c389cf6e0b525b67f5353c00d1f69bc"
+             "0lkzamffcspcjkrsi4i2rqdk7mrfwb13l6rgiccryn0cnncxcs2f"
              #:cargo-inputs craft-anything-cargo-inputs
              #:git-crates craft-anything-git-crates
              ;; Its oxc crates (JavaScript analysis) use APIs stabilized in
