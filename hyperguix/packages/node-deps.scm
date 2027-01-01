@@ -101,14 +101,14 @@
                      "15sjvi1qy9s4pvbxy91phxkbhs1rkd5qpmbmaagfc16i8il3qkp5")
         (npm-tarball "@tailwindcss/postcss/-/postcss-4.2.4.tgz"
                      "1jqqy2rcng7dybprgkql0h2h5lxg9i729lwv39qp6hpmkdfaiivk")
-        (npm-tarball "@tauri-apps/api/-/api-2.10.1.tgz"
-                     "1hygkrir7iqgkspwdk0pynp6z5qicja6g43jv98nmvv5za4xzvy6")
-        (npm-tarball "@tauri-apps/cli-linux-x64-gnu/-/cli-linux-x64-gnu-2.10.1.tgz"
-                     "101lg49m623cgbnw8fcynzl60a24w184h94ahwd2s6jg0wpxhblm")
-        (npm-tarball "@tauri-apps/cli-linux-x64-musl/-/cli-linux-x64-musl-2.10.1.tgz"
-                     "1kgizbxyrbw7hy39bykzyq94270p4c6567b31zd1iniwa8dys3i1")
-        (npm-tarball "@tauri-apps/cli/-/cli-2.10.1.tgz"
-                     "0pnzicjkni825l3j03a43byh16mp4rqv75w3r44nva37sdlrhjg5")
+        (npm-tarball "@tauri-apps/api/-/api-2.12.4.tgz"
+                     "0yimx7skmak9a58h8xl2rx288703y1mmy6hijlrlgk1xvw4l8dga")
+        (npm-tarball "@tauri-apps/cli-linux-x64-gnu/-/cli-linux-x64-gnu-2.12.4.tgz"
+                     "08ckjlzpi3iyc43067k34a3hp42kwp5cdi709vr15rkm52sg5cns")
+        (npm-tarball "@tauri-apps/cli-linux-x64-musl/-/cli-linux-x64-musl-2.12.4.tgz"
+                     "068sjvqacrb4i5k62x65whd5qjshmpkn7fjiqxm9k395f43bgb9j")
+        (npm-tarball "@tauri-apps/cli/-/cli-2.12.4.tgz"
+                     "0ivlpdps507h4999y5p2h5a3xbkybg4k4gjnsfvjwc9gn02k0q88")
         (npm-tarball "@tauri-apps/plugin-dialog/-/plugin-dialog-2.7.0.tgz"
                      "1jkzsfk3a0kdz215sgqnq4slrx96pz4dcpbm8i6kgc1lawbqfkpv")
         (npm-tarball "@testing-library/dom/-/dom-10.4.1.tgz"
@@ -301,6 +301,8 @@
                      "19whda1if07mb56pyqw7y750xclqnaqld82qn92a6rjvz4n3gr9x")
         (npm-tarball "postcss/-/postcss-8.5.12.tgz"
                      "0dd20gxb2rmsm3n6bx4829qm8kk9983v626ki784gbdjn4dpw7sm")
+        (npm-tarball "prettier/-/prettier-3.9.6.tgz"
+                     "0br1zcjrbqgjn5zda6f6ybii5p78lqig37n7mwy0b0dfy9fajzcr")
         (npm-tarball "pretty-format/-/pretty-format-27.5.1.tgz"
                      "00s1ld3k7zxx8mxfq8zq49hbnf69z43ggyxjhgipc8f53p4y42zr")
         (npm-tarball "pretty-format/-/pretty-format-30.3.0.tgz"

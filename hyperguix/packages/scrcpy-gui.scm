@@ -37,11 +37,11 @@
   #:use-module (hyperguix packages scrcpy))
 
 (define-public scrcpy-gui
-  (let ((commit "7fbeee9224288739f2cdb01bad8f5cf852c257a1")
+  (let ((commit "5ee835621a002b45cc24fb9d4cb106c0e632346d")
         (revision "0"))
     (package
       (name "scrcpy-gui")
-      (version (git-version "4.1.0" revision commit))
+      (version (git-version "5.0.0" revision commit))
       (source
        (origin
          (method git-fetch)
@@ -50,7 +50,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0rzvi8qnbbpams3sgjq0j2l92m6r6l7h71h3l71hj5nzrjzflzd0"))))
+          (base32 "1d915vfcryp6pikihjv5yqbhp2q0yqrx1kf9wqvxz59cfv5jiqyl"))))
       (build-system cargo-build-system)
       (arguments
        (list
