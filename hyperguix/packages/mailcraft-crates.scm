@@ -32,7 +32,6 @@
      ("anyhow" "1.0.104" "0w34jjcm02p5g9kvsjr1dvpw0zs2fi7igi6nr414fkm5gz85w2ik")
      ("apple-native-keyring-store" "1.0.3" "1lqxfi919xjshv595hqvkg2jijhqfns7xawxrpvsdzbq9r2nbr02")
      ("arboard" "3.7.0" "05vr0gvk5fgs6xqf38c6b7mvpa3xdpy594lplmb8fb1ic8z5bfdf")
-     ("arc-swap" "1.9.5" "199jy040f53mq2a2mr13i2l8vjqa68yv781p7pl6v7r0a5fjp8l4")
      ("argon2" "0.5.3" "0wn0kk97k49wxidfigmz1pdqmygqzi4h6w72ib7cpq765s4i0diw")
      ("arrayref" "0.3.9" "1jzyp0nvp10dmahaq9a2rnxqdd5wxgbvp8xaibps3zai8c9fi8kn")
      ("arrayvec" "0.7.8" "0mmd8lrijbvg1qp4c5zis5dq41a3mjv2rb6bxkyj9kwaw2k6gyyk")
@@ -43,7 +42,7 @@
      ("asn1-rs-impl" "0.2.0" "1xv56m0wrwix4av3w86sih1nsa5g1dgfz135lz1qdznn5h60a63v")
      ("async-broadcast" "0.7.2" "0ckmqcwyqwbl2cijk1y4r0vy60i89gqc86ijrxzz5f2m4yjqfnj3")
      ("async-channel" "2.5.0" "1ljq24ig8lgs2555myrrjighycpx2mbjgrm3q7lpa6rdsmnxjklj")
-     ("async-executor" "1.14.0" "0al1rmxjy7p7r6h50z698q5lwssqs5a2vzmqbazm1z2sv1rgjsy9")
+     ("async-executor" "1.14.1" "0dsg3ijjbrky4qas8g7nyjpryg1646jsfpmwjxi14df74q8s69pl")
      ("async-io" "2.6.0" "1z16s18bm4jxlmp6rif38mvn55442yd3wjvdfhvx4hkgxf7qlss5")
      ("async-lock" "3.4.2" "04c3xrrdrfrvh9v0ajxrangpy38qi76qq268zslphnxxjqjpy3r9")
      ("async-process" "2.5.0" "0xfswxmng6835hjlfhv7k0jrfp7czqxpfj6y2s5dsp05q0g94l7w")
@@ -89,7 +88,7 @@
      ("bytemuck_derive" "1.12.1" "17379imphax0d85jzkc50acw746mw89hjbrxqxlw1wmnhxjqj7va")
      ("byteorder" "1.5.0" "0jzncxyf404mwqdbspihyzpkndfgda450l0893pz5xj685cg5l0z")
      ("byteorder-lite" "0.1.0" "15alafmz4b9az56z6x7glcbcb6a8bfgyd109qc3bvx07zx4fj7wg")
-     ("bytes" "1.12.1" "017z19dpg4f942h051m7bpnzcgng042hhcpd7bmg7bjjqd42lrgw")
+     ("bytes" "1.12.2" "0z6xjs7a66qmhag9nlvv8m4wnk370c8cg8l4qqr8fbay06yzwvbp")
      ("cairo-rs" "0.18.5" "1qjfkcq3mrh3p01nnn71dy3kn99g21xx3j8xcdvzn8ll2pq6x8lc")
      ("cairo-sys-rs" "0.18.2" "0lfsxl7ylw3phbnwmz3k58j1gnqi6kc2hdc7g3bb7f4hwnl9yp38")
      ("calloop" "0.13.0" "1v5zgidnhsyml403rzr7vm99f8q6r5bxq5gxyiqkr8lcapwa57dr")
@@ -109,7 +108,7 @@
      ("chacha20" "0.10.2" "01hvvbgdmqkcgs2s4f12s9wa5h2gbq05rqvypv61azlwd55mxhv5")
      ("cipher" "0.4.4" "1b9x9agg67xq5nq879z66ni4l08m6m3hqcshk37d4is4ysd3ngvp")
      ("cipher" "0.5.2" "0v7sic43nmz4rgql62wmxq0z63s80gnmd0w5q1vlhw6djcn2mkz8")
-     ("clipboard-win" "5.4.1" "1m44gqy11rq1ww7jls86ppif98v6kv2wkwk8p17is86zsdq3gq5x")
+     ("clipboard-win" "5.5.1" "0k7l2xiad1s75rahbxs1d4mnji58cjhpdm1zzccnqcfd1zbajwk9")
      ("cmac" "0.7.2" "1an1vcala24grlyhvk71ikxk2kmgcbal9kgrzzpjcl9z7i74ahw5")
      ("cmov" "0.5.4" "0yh22sqdvcdrfbhvnja4kaq5dyklpb4s70w5r6rplfdw4jna17hc")
      ("cms" "0.3.0-rc.2" "139vaf4qjv78jwqnwjzhbafh23gslrkp6hpizj14v62wibffv2fh")
@@ -311,9 +310,9 @@
      ("is-wsl" "0.4.0" "19bs5pq221d4bknnwiqqkqrnsx2in0fsk8fylxm1747iim4hjdhp")
      ("itertools" "0.15.0" "1p412hriqm4kxn7x1539vz2p5c5s1v2m36m4kis2ai4dyn9syjwb")
      ("itoa" "1.0.18" "10jnd1vpfkb8kj38rlkn2a6k02afvj3qmw054dfpzagrpl6achlg")
-     ("jiff" "1.1.0" "14pgfai2p12lyljg2dy0ylp9b84wnxw3laqf2qk3jvg1si5x97ip")
-     ("jiff-core" "1.1.0" "0ycb0fy6qr6j8yfkbahkfiiv6v7dfs3cvbqlwsp5ix5l2k1nzx0d")
-     ("jiff-static" "1.1.0" "1wy185brcq17zs1764ha6db0v1g1ivpb101wbf2vbvyk972jkdr7")
+     ("jiff" "1.1.1" "1v62fx52glmbljghkjqwg3nxgwfbkzc5hbh8sjs2fm7x9ml96lwx")
+     ("jiff-core" "1.1.1" "0b76pj63743n0rk8vm7r4xs77bya43fm32znd44jayby5bq1iydi")
+     ("jiff-static" "1.1.1" "06w5pdblwggrf66sgbg4050b9kcps6mbfv6x00qgh5npag9l74xm")
      ("jiff-tzdb" "1.0.0" "1z1srzss9rngld9aarrkb8a7gjwj8gc1symv6d5a8xd8d0dimrqj")
      ("jni" "0.22.4" "161lza8gz071h22pgyqyx4n91ixd691z2dbb1pq2g97k5i49mzay")
      ("jni-macros" "0.22.4" "18v02mcn5c7mb2yw6r930xg6ynsn7hwkxv8z2kdhn3qprjn0j0d0")
@@ -330,7 +329,7 @@
      ("khronos-egl" "6.0.0" "0xnzdx0n1bil06xmh8i1x6dbxvk7kd2m70bbm6nw1qzc43r1vbka")
      ("khronos_api" "3.1.0" "1p0xj5mlbagqyvvnv8wmv3cr7l9y1m153888pxqwg3vk3mg5inz2")
      ("kittest" "0.5.0" "0xcbly4ynrhz2j74pjjn9s88dxq40lcfnpglnyas0sm73dr1mf0b")
-     ("ksni" "0.3.8" "10559wq33qqgqnzznqyx47k2la4fghzaqsszsw0pz4akk347m6nl")
+     ("ksni" "0.4.0" "1q3n5hh36bnzq7h782rlzci0y7x5512pkh1sb8pzlg3ln38dx6ch")
      ("kurbo" "0.11.3" "0qiwq4l83fy9v5d1piywvh44yg9ha3rl04d2kdcqlvvm8jp2c866")
      ("kurbo" "0.13.1" "1qjhhjgwr9admlz6r1s7kp38dl8nbd95abhryrnr4av55z1xyq2b")
      ("lazy_static" "1.5.1" "1yqaqmp510xw2ldpw88mx9b5s5qj8flb4rw0wd9ks1zpk9j0z1r0")
@@ -356,7 +355,7 @@
      ("ml-dsa" "0.0.4" "1nyn59m0802vl7bwbajpa3a75ssrqhgh6dycxfpiw07j79j4cjmc")
      ("ml-kem" "0.2.3" "13x1jcwsaixbr1ln2yg22gwqk4szx2vin0rj0a64jdacywyrpr4d")
      ("moxcms" "0.8.1" "0jz4fd5f7pdn1rngqc96lxriqjkym1lswdhdbjr037s8p9ac31dv")
-     ("muda" "0.22.0" "1ap0lybkf8f5qpk2blzxgps9g2zapgrvvvsn9jj2141qwmdnfxd7")
+     ("muda" "0.22.2" "0wqaj2w7jfp67diw06wcjxx2jy076w9q53hmyv7lzx2zsv7hjxiy")
      ("multiversion_no_op" "1.0.0" "03d2k7xk7vky38q48h08miw4jca34ymckggnrqggn60vlddvagvl")
      ("ndk" "0.9.0" "1m32zpmi5w1pf3j47k6k5fw395dc7aj8d0mdpsv53lqkprxjxx63")
      ("ndk-context" "0.1.1" "12sai3dqsblsvfd1l1zab0z6xsnlha3xsfl7kagdnmj3an3jvc17")
@@ -499,7 +498,7 @@
      ("raw-window-metal" "1.1.0" "0dg1ghsngiwhp0g42hls9h8zipblw0q76g112j9ca7azb92i7lj0")
      ("rayon" "1.12.0" "0vcj63xgnk72c30vdrak7dhl53snnaqv9x2faf1d94hzg1kb2fgv")
      ("rayon-core" "1.13.0" "14dbr0sq83a6lf1rfjq5xdpk5r6zgzvmzs5j6110vlv2007qpq92")
-     ("rcgen" "0.14.10" "1n4aig4zp79qidnxhsfm9rhq4jv9f5zgwa3airc19q8dgmdf0x47")
+     ("rcgen" "0.14.12" "0kkjivdbygj54jj5h79q3nfq3v0k5ar2z9lqyx19paaglb148g2q")
      ("read-fonts" "0.41.0" "02c7q458gz6cfsyryiss5w6xp0k8dl2n4l1gncjrhidg9mkpssh4")
      ("read-fonts" "0.47.0" "15rqjpiqkvik44p1lh2izlx3khjsfxl8agngpfyafc0hd27jz7d3")
      ("redox_syscall" "0.4.1" "1aiifyz5dnybfvkk4cdab9p2kmphag1yad6iknc7aszlxxldf8j7")
@@ -538,22 +537,22 @@
      ("rusty-fork" "0.3.1" "1qkf9rvz2irb1wlbkrhrns8n9hnax48z1lgql5nqyr2fyagzfsyc")
      ("ryu" "1.0.23" "0zs70sg00l2fb9jwrf6cbkdyscjs53anrvai2hf7npyyfi5blx4p")
      ("same-file" "1.0.6" "00h5j1w87dmhnvbv9l8bic3y7xxsnjmssvifw2ayvgx9mb1ivz4k")
-     ("schannel" "0.1.30" "1das969n0zgq630zx56mcw062aky4g57fdl19nxl3s4f9m13rclw")
+     ("schannel" "0.1.31" "0y30aam7anmk8ldhhnq7h921lxp06c0piz4mzdgmja8z27h5wslx")
      ("scoped-tls" "1.0.1" "15524h04mafihcvfpgxd8f4bgc3k95aclz8grjkg9a0rxcvn9kz1")
      ("scopeguard" "1.2.0" "0jcz9sd47zlsgcnm1hdw0664krxwb5gczlif4qngj2aif8vky54l")
      ("sctk-adwaita" "0.10.1" "1v14vqp7k39jk7pgaibwc06qq9vcmi82k7zlv3qpfvq52w17y9xn")
      ("sec1" "0.7.3" "1p273j8c87pid6a1iyyc7vxbvifrw55wbxgr0dh3l8vnbxb7msfk")
      ("sec1" "0.8.1" "0k8fm3c0j2hb9bs5mgnksk9g75ny65w50bhjyzjkq80r5xy46vfm")
      ("secrecy" "0.10.3" "0nmfsf9qm8921v2jliz08bj8zrryqar4gj3d6irqfc3kaj2az4g8")
-     ("secret-service" "5.2.0" "1f3dpjwbxzavvia26aap46a40cmn0wc8l9cs8jmd4pa4j55v41si")
+     ("secret-service" "6.0.0" "1n141idbzhhgzp8bklyv2c0gw3hr3zqx1qidj8dq98lrsi35mkh2")
      ("security-framework" "3.7.0" "07fd0j29j8yczb3hd430vwz784lx9knb5xwbvqna1nbkbivvrx5p")
      ("security-framework-sys" "2.17.0" "1qr0w0y9iwvmv3hwg653q1igngnc5b74xcf0679cbv23z0fnkqkc")
      ("self_cell" "1.3.0" "04x883z7awzkmn5lqb67n51xynrj2pa9339jgq4j1qa94yh2rd1a")
      ("semver" "1.0.28" "1kaimrpy876bcgi8bfj0qqfxk77zm9iz2zhn1hp9hj685z854y4a")
      ("send_wrapper" "0.6.0" "0wrxzsh9fzgkkkms621ydnz8mj30ilyq299a8cf65jn1y72hw2yd")
-     ("serde" "1.0.229" "1fp04fq4a79bpm61xz1zy0pbz4kpc7d771zii1k3inmszq55jj21")
-     ("serde_core" "1.0.229" "0j1ajiha76h3nmd976il9li6975k121xa7jb39ws8n0yqp4s5p37")
-     ("serde_derive" "1.0.229" "0j4k63i7h1bikxwz2c89ig0hrwbnl9mz1czn85xx99x5cc9dg9g7")
+     ("serde" "1.0.230" "1agphjlp1ay4cakcyjnniwpyc3kn3k980d3p1k771rqyc2sahdw4")
+     ("serde_core" "1.0.230" "0a4xgplrx7pi5c4bhr68cgkfw90n9xg6jscnv78kin5hv7sbil8h")
+     ("serde_derive" "1.0.230" "0pmqrwi79ni485v1cm8pai5qyvg9kcydapahy2qij7rx9akprbmh")
      ("serde_json" "1.0.157" "1k5rgrb1glikgq6gqn0lb9zgmj6v6gc1wp5px74xyn2bhpbhgg6y")
      ("serde_repr" "0.1.21" "01l987ghc17h1y9cf9xbzmcs77575mbrjf4ca2h70g15vqlicfwd")
      ("serde_spanned" "0.6.9" "18vmxq6qfrm110caszxrzibjhy2s54n1g5w1bshxq9kjmz7y0hdz")
@@ -650,7 +649,7 @@
      ("unicode-general-category" "1.1.0" "0zv7q4fdnlawjxd75bpxfll33sf3db09xd13sv85pblkq7fkp68b")
      ("unicode-ident" "1.0.26" "0m3915ipi4zz7isncf5k1dz47ys0nq9j7l4l2n2rm03zaxwg8ifj")
      ("unicode-properties" "0.1.4" "07fpm3sqq7lm9gmgpxa93z31q933h3c3ypfwy4cdh6l42g3miw3x")
-     ("unicode-segmentation" "1.13.3" "1a47zaq83p386r3baq4m018xd5q4q0grdg56i1x042dzn71x7xf6")
+     ("unicode-segmentation" "1.14.0" "1p4dvyvlrnr8fpsbzmbgw9vz3h29ijdzx2vj42rwkj58yz5rnc4d")
      ("unicode-width" "0.2.2" "0m7jjzlcccw716dy9423xxh0clys8pfpllc5smvfxrzdf66h9b5l")
      ("unicode-xid" "0.2.6" "0lzqaky89fq0bcrh6jj6bhlz37scfd8c7dsj5dq7y32if56c1hgb")
      ("uniffi" "0.33.0" "06w467yfb71hsqlzfk2l7iairha1dghg0aim9028n57cc2ls8p2m")
@@ -728,8 +727,8 @@
      ("windows-strings" "0.1.0" "042dxvi3133f7dyi2pgcvknwkikk47k8bddwxbq5s0l6qhjv3nac")
      ("windows-strings" "0.101.0" "15bz9yjg2hdfnijvlnp1ydj0hcdihhk29r2gx3h030rh5aff409k")
      ("windows-strings" "0.5.1" "14bhng9jqv4fyl7lqjz3az7vzh8pw0w4am49fsqgcz67d67x0dvq")
+     ("windows-sys" "0.101.0" "0b01sbrijg62hhmnpxiv8c35n24k1n7pbxipfk4691j5bygxzlpf")
      ("windows-sys" "0.52.0" "0gd3v4ji88490zgb6b5mq5zgbvwv7zx1ibn8v3x83rwcdbryaar8")
-     ("windows-sys" "0.59.0" "0fw5672ziw8b3zpmnbp9pdv1famk74f1l9fcbc3zsrzdg56vqf0y")
      ("windows-sys" "0.61.2" "1z7k3y9b6b5h52kid57lvmvm05362zv1v8w0gc7xyv5xphlp44xf")
      ("windows-targets" "0.52.6" "0wwrx625nwlfp7k93r2rra568gad1mwd888h1jwnl0vfg5r4ywlv")
      ("windows-threading" "0.101.0" "14lmjg3w6ka2da0q8fv887ap3z5c33cpwj5rrgifnr055bbl27jf")
@@ -768,14 +767,17 @@
      ("yasna" "0.6.0" "10l2y33yga5f05lhppmwg67fl72dsvj46s57wb44v6rbhmg7dxmm")
      ("yoke" "0.8.4" "1cs06ci8h7pdhr3wzwrnslmc0cb9fhd571awsbdvf063yvyg6zj1")
      ("yoke-derive" "0.8.4" "0wbdvvdv9birwxrr9ynxj0k7as0f0ci7ihhck34yi09nvgibv3pc")
-     ("zbus" "5.19.0" "01sram5sgwsg3x8mghx77cjbsfa2c10mar7fnzj23d2w0xybxd2x")
+     ("zbus" "5.19.3" "0nq86qan10xhvs2l8zhd1hwf09zz399jcwc63qpl5vrn76a1gzh2")
+     ("zbus" "6.12.0" "13y2znl53a7qgk2h55kl5dnxpgfcxzb398rsyb8b86jb5x73q87x")
      ("zbus-lockstep" "0.5.2" "0qsqsk67c2vpg26rp0x0ya0cv92fs11r92kjg1sln23s442xx639")
      ("zbus-lockstep-macros" "0.5.2" "1853gk2fymvr2yaird9jpvz4mdp6ms8zmy6dr19payrsgwv0bnhh")
-     ("zbus-secret-service-keyring-store" "1.0.1" "16kx2cbh9xxcicyslja78bnmy64qndkmp0pinjnjjxwy3c01v03l")
-     ("zbus_macros" "5.19.0" "0h4gr26kyhdyn503rgg8h44sjxm8d6n8qbzpd0cdzrmd15fn7419")
+     ("zbus-secret-service-keyring-store" "2.0.0" "0rfg4q89prkn0xf2d7mvxjqmj28jibl1hln526dy0sbmv6q7l9gg")
+     ("zbus_macros" "5.19.3" "1ky7l88l41v4fvqdxbbvjmy0bbvbf6ac42ldylnl089aqgrahj9x")
+     ("zbus_macros" "6.12.0" "1ib503rsni8n9k5av1a9gqdqlaa87cwbp8wzilhhs32j6vrdwjmv")
      ("zbus_names" "4.3.4" "0kk250s3x1fxpz9fvhdr64ydbacpn8ah23hy021yhlzzlfs8igyq")
+     ("zbus_utils" "6.3.0" "1d67wwmimqyg6pfpnp4g0jh1986knjx12v1gd7vcvhfbdab7mprw")
      ("zbus_xml" "5.2.1" "0ak849z0h42zrfvgmddsbim1abiq8vjp9n6w2s90mjh13816qn6i")
-     ("zcheapstr" "1.1.0" "0wwlv70bi2rydvvzfq249q6i51mjx85c4m2wxcx1hra5c18yrbyi")
+     ("zcheapstr" "1.4.0" "01q9pmgvra3m4l4cawnlzc3431qvyrn6xf4p64y80pdpciqlx8rd")
      ("zerocopy" "0.7.35" "1w36q7b9il2flg0qskapgi9ymgg7p985vniqd09vi0mwib8lz6qv")
      ("zerocopy" "0.8.62" "17asjqfdkqmxsx42myw1x5jlb28m5axlf9ifldqpbiy7dbsjnl46")
      ("zerocopy-derive" "0.7.35" "0gnf2ap2y92nwdalzz3x7142f2b83sni66l39vxp2ijd6j080kzs")
@@ -786,11 +788,14 @@
      ("zeroize_derive" "1.5.0" "0a7kq8srk81pn23xqn7c9jw1jpnfy41ffn802x1zrqqgpdf6al1w")
      ("zlib-rs" "0.6.8" "04j158293bx73kv5pj1i89ai411q7fxc9zwk3wkpqgb9gj7fas5j")
      ("zmij" "1.0.23" "06zwri21nnrl34rwinmvbciap8yk1mrl8qfg9pff7lgspc56sri9")
+     ("zocket" "0.3.0" "14djbiyfy127qvy6lph4ibsa824a5zrnvkhlg0lv8vkgsnkaz3my")
+     ("zruntime" "0.2.5" "08zb934fpy3vyhk80rmi79jm2cvl2mr5d6l39dgjknz1v1yndh28")
+     ("zruntime" "0.3.1" "0kqfq8g3kizrfjshfsvfgjwnzn12byhp42a5b5zxzsz3sqzqmkg2")
      ("zune-core" "0.5.3" "12v5zdwcmjwzlfz61ajchzdaab75cxasqnmwf2hq929n8vypfqym")
      ("zune-jpeg" "0.5.15" "15kjpn6pywxlwb8w5irfd68x31wi3mb4y1da8bqh7havh5drvg17")
-     ("zvariant" "5.15.0" "0iwihslxshfhalihp6kv7xz7nbv1p3b9sl97hi2izpbcrhklrly1")
+     ("zvariant" "5.15.2" "0ik3frnjy0fijd2xbzrawb9yzbhgwpd61k2sl1kqpm41iirdh3z0")
      ("zvariant_derive" "5.15.0" "15y4z1rkcpvrz7dv7j2rfv8wiq6i8nzifj9pgw6dnlj3kgk5ahc6")
-     ("zvariant_utils" "4.2.0" "18q80094ci64myzvcp0g2l3c6mnx7b3hsii8lfabc853c51jkl5s"))))
+     ("zvariant_utils" "4.2.1" "1nh7nl3j1msmw3wk7hsahspccjp4a39nxcxm1wkydhgnnqp85ysg"))))
 
 ;;; Git checkouts, by index.
 (define %git-checkouts
@@ -799,21 +804,21 @@
    (git-checkout "wgpu" "https://github.com/UCSLabs/wgpu"
                  "13897ba1a96323e7d77317a232e242d81d2ac67d"
                  "0x9524yn7n5zhd2qvkqhpm6cnvzgj4k8v349dw4sn6as5vw7v4vz")
-   ;; winit-1477b12-checkout
+   ;; winit-56160e8-checkout
    (git-checkout "winit" "https://github.com/UCSLabs/winit"
-                 "1477b126a8c3d3d2add446c93492454ba833074d"
-                 "0flfbsawq1kh3cbr5rw6d3pki1daq35z6j9hgikqymv0nx9xmfkr")))
+                 "56160e8212de82ed4e30a4418235f786d75c27a7"
+                 "16mcl20zbmfax1hyaad8wqd62z2gimsma83gchaa0kl4mqd0bj3c")))
 
 (define mailcraft-cargo-inputs
   (crate-selection
    %crates
    '(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
      28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
-     52 53 54 55 56 57 59 58 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
+     52 53 54 55 56 58 57 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75
      76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99
-     100 101 102 103 104 105 106 107 108 109 110 111 113 112 114 116 115 117
+     100 101 102 103 104 105 106 107 108 109 110 112 111 113 115 114 116 117
      118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135
-     136 137 138 139 140 142 141 143 144 145 146 147 148 149 150 151 152 153
+     136 137 138 139 141 140 142 143 144 145 146 147 148 149 150 151 152 153
      154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171
      172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189
      190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207
@@ -823,7 +828,7 @@
      262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279
      280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297
      298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315
-     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 333 332
+     316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 332 331 333
      334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351
      352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369
      370 371 372 373 374 375 376 377 378 379 380 381 382 383 384 385 386 387
@@ -832,9 +837,9 @@
      424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441
      442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459
      460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477
-     478 479 480 482 481 483 485 484 486 487 488 489 490 491 492 493 494 495
-     496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 512 514
-     513 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
+     478 479 481 480 482 484 483 485 486 487 488 489 490 491 492 493 494 495
+     496 497 498 499 500 501 502 503 504 505 506 507 508 509 510 511 513 512
+     514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531
      532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 548 549
      550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567
      568 569 570 571 572 573 574 575 576 577 578 579 580 581 582 583 584 585
@@ -843,17 +848,18 @@
      622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639
      640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657
      658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675
-     676 677 678 679 680 681 682 683 684 685 686 687 688 689 691 692 690 694
-     693 696 697 698 695 700 699 702 703 704 701 706 707 708 705 710 709 711
-     713 712 714 716 717 715 718 720 719 721 722 723 724 726 725 727 728 729
+     676 677 678 679 680 681 682 683 684 685 686 687 688 690 691 689 693 692
+     695 696 697 694 699 698 701 702 703 700 705 706 707 704 709 708 710 712
+     711 713 715 716 714 717 719 718 721 722 720 723 725 724 726 727 728 729
      730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747
      748 749 750 751 752 753 754 755 756 757 758 759 760 761 762 763 764 765
-     766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783)))
+     766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783
+     784 785 786 787 788)))
 
 (define mailcraft-git-crates
   (git-crate-selection
    %git-checkouts
-   '(("dpi" "0.1.1" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 1 "dpi")
+   '(("dpi" "0.1.1" "git+https://github.com/UCSLabs/winit?rev=56160e8212de82ed4e30a4418235f786d75c27a7#56160e8212de82ed4e30a4418235f786d75c27a7" 1 "dpi")
      ("naga" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "naga")
      ("naga-types" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "naga-types")
      ("wgpu" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu")
@@ -865,4 +871,4 @@
      ("wgpu-hal" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-hal")
      ("wgpu-naga-bridge" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-naga-bridge")
      ("wgpu-types" "30.0.1" "git+https://github.com/UCSLabs/wgpu?rev=13897ba1a96323e7d77317a232e242d81d2ac67d#13897ba1a96323e7d77317a232e242d81d2ac67d" 0 "wgpu-types")
-     ("winit" "0.30.13" "git+https://github.com/UCSLabs/winit?rev=1477b126a8c3d3d2add446c93492454ba833074d#1477b126a8c3d3d2add446c93492454ba833074d" 1 "."))))
+     ("winit" "0.30.13" "git+https://github.com/UCSLabs/winit?rev=56160e8212de82ed4e30a4418235f786d75c27a7#56160e8212de82ed4e30a4418235f786d75c27a7" 1 "."))))
